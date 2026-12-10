@@ -1,0 +1,9 @@
+{
+  "versionCode": 23,
+  "versionName": "1.5.7",
+  "changelog": "默认书架、课程包和应用内更新切换到腾讯云广州 COS。",
+  "apkUrl": "https://shelf.ouquansdiary.cn/downloads/MagicDream-v1.5.7-23.apk",
+  "sizeBytes": 28946880,
+  "sha256": "e51711cecbdff47122840b01eb0bd243197d86d857c6cd27f5f88f124e0a05bb",
+  "publishedAt": "2026-12-10T22:08:12+08:00"
+}

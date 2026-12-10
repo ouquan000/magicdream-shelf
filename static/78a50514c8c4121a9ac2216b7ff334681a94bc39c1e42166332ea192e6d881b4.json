@@ -1,0 +1,9 @@
+{
+  "versionCode": 22,
+  "versionName": "1.5.7",
+  "changelog": "接入双端云同步 V2 回放与墓碑防复活，支持无密钥纯本地静默模式，优化更新按钮显示。",
+  "apkUrl": "https://shelf.ouquansdiary.cn/downloads/MagicDream-v1.5.7-22.apk",
+  "sha256": "6671957f812c24ff429183d194bf8e938b6932cc4ce01dd8d0ce3d3a03043811",
+  "publishedAt": "2026-12-10T20:34:09+08:00",
+  "sizeBytes": 28946876
+}

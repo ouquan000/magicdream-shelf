@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>《习概》考前速背 & 刷题</title>
+<style>
+:root {
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --surface-2: #f0f3f9;
+  --text: #161b26;
+  --muted: #5b6475;
+  --border: #dfe4ee;
+  --accent: #b91c1c;
+  --accent-soft: #fef2f2;
+  --accent-text: #991b1b;
+  --mark-bg: #fef08a;
+  --mark-text: #713f12;
+  --ok: #15803d;
+  --ok-soft: #ecfdf5;
+  --bad: #dc2626;
+  --bad-soft: #fef2f2;
+  --warn: #b45309;
+  --warn-soft: #fffbeb;
+  --shadow: 0 4px 18px rgba(15, 23, 42, .06);
+}
+[data-theme="dark"] {
+  --bg: #0f131a;
+  --surface: #181e29;
+  --surface-2: #222a38;
+  --text: #edf1f7;
+  --muted: #98a3b8;
+  --border: #2c3648;
+  --accent: #ef4444;
+  --accent-soft: rgba(239, 68, 68, .16);
+  --accent-text: #fca5a5;
+  --mark-bg: rgba(250, 204, 21, .24);
+  --mark-text: #fde047;
+  --ok: #4ade80;
+  --ok-soft: rgba(34, 197, 94, .14);
+  --bad: #f87171;
+  --bad-soft: rgba(239, 68, 68, .15);
+  --warn: #fbbf24;
+  --warn-soft: rgba(245, 158, 11, .14);
+  --shadow: 0 4px 18px rgba(0, 0, 0, .35);
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; line-height: 1.65; }
+body { padding-bottom: 84px; }
+header {
+  position: sticky; top: 0; z-index: 20;
+  background: var(--surface); border-bottom: 1px solid var(--border);
+  padding: 10px 14px 8px;
+}
+.head-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; max-width: 760px; margin: 0 auto; }
+.brand h1 { margin: 0; font-size: 1.05rem; font-weight: 700; letter-spacing: .01em; }
+.brand .sub { font-size: .74rem; color: var(--muted); }
+.head-actions { display: flex; gap: 6px; align-items: center; }
+.icon-btn {
+  border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+  border-radius: 10px; padding: 6px 10px; font-size: .8rem; cursor: pointer; text-decoration: none;
+  display: inline-flex; align-items: center; gap: 4px; font-weight: 500;
+}
+.tabs {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
+  max-width: 760px; margin: 8px auto 0; background: var(--surface-2); padding: 4px; border-radius: 12px;
+}
+.tab-btn {
+  border: 0; background: transparent; color: var(--muted); font-size: .9rem; font-weight: 600;
+  padding: 8px 10px; border-radius: 9px; cursor: pointer; transition: .15s;
+}
+.tab-btn.active { background: var(--surface); color: var(--accent); box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+main { max-width: 760px; margin: 0 auto; padding: 12px 14px 20px; }
+.filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.chip {
+  border: 1px solid var(--border); background: var(--surface); color: var(--muted);
+  border-radius: 999px; padding: 5px 11px; font-size: .8rem; font-weight: 500; cursor: pointer;
+}
+.chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+.chip.warn-chip.active { background: var(--warn); border-color: var(--warn); }
+.toolbar {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  margin-bottom: 10px; font-size: .8rem; color: var(--muted);
+}
+.toolbar-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.mini-btn {
+  border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  border-radius: 8px; padding: 4px 9px; font-size: .78rem; cursor: pointer;
+}
+.mini-btn.active { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.progress-track { height: 4px; background: var(--surface-2); border-radius: 999px; overflow: hidden; margin-bottom: 12px; }
+.progress-fill { height: 100%; background: var(--accent); width: 0%; transition: width .2s ease; }
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  padding: 18px 16px; box-shadow: var(--shadow);
+}
+.meta-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+.badges { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.badge {
+  font-size: .74rem; font-weight: 600; padding: 2px 8px; border-radius: 6px;
+  background: var(--accent-soft); color: var(--accent-text);
+}
+.badge.sec { background: var(--surface-2); color: var(--muted); }
+.counter { font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.recite-title { font-size: 1.12rem; font-weight: 700; margin: 2px 0 12px; line-height: 1.45; }
+.recite-body { font-size: 1.05rem; line-height: 1.82; letter-spacing: .01em; margin: 0 0 14px; }
+.recite-body mark {
+  background: var(--mark-bg); color: var(--mark-text); font-weight: 700;
+  padding: 1px 4px; border-radius: 4px;
+}
+.exp-box {
+  background: var(--surface-2); border-left: 3px solid var(--accent);
+  border-radius: 8px; padding: 10px 12px; font-size: .88rem; color: var(--text); margin-top: 10px;
+}
+.exp-label { font-weight: 700; color: var(--accent-text); margin-right: 4px; }
+details.raw-q { margin-top: 12px; font-size: .85rem; color: var(--muted); }
+details.raw-q summary { cursor: pointer; user-select: none; font-weight: 500; }
+details.raw-q .raw-body { margin-top: 8px; padding: 10px 12px; background: var(--surface-2); border-radius: 10px; color: var(--text); }
+.passage-box {
+  background: var(--surface-2); border-radius: 10px; padding: 10px 12px; font-size: .84rem;
+  color: var(--muted); margin-bottom: 12px; white-space: pre-wrap;
+}
+.stem { font-size: 1.03rem; font-weight: 600; line-height: 1.68; margin: 0 0 14px; }
+.options { display: flex; flex-direction: column; gap: 9px; }
+.opt-btn {
+  display: flex; align-items: flex-start; gap: 10px; width: 100%; text-align: left;
+  border: 1.5px solid var(--border); background: var(--surface); color: var(--text);
+  border-radius: 12px; padding: 12px 13px; font-size: .96rem; line-height: 1.5; cursor: pointer;
+  transition: border-color .12s, background .12s;
+}
+.opt-btn:active { transform: scale(.992); }
+.opt-id {
+  flex: 0 0 26px; height: 26px; border-radius: 8px; background: var(--surface-2);
+  color: var(--muted); font-weight: 700; font-size: .84rem;
+  display: inline-flex; align-items: center; justify-content: center; margin-top: 1px;
+}
+.opt-btn.selected { border-color: var(--accent); background: var(--accent-soft); }
+.opt-btn.selected .opt-id { background: var(--accent); color: #fff; }
+.opt-btn.correct { border-color: var(--ok); background: var(--ok-soft); }
+.opt-btn.correct .opt-id { background: var(--ok); color: #fff; }
+.opt-btn.wrong { border-color: var(--bad); background: var(--bad-soft); }
+.opt-btn.wrong .opt-id { background: var(--bad); color: #fff; }
+.opt-btn.missed { border-color: var(--warn); background: var(--warn-soft); }
+.opt-btn.missed .opt-id { background: var(--warn); color: #fff; }
+.submit-row { margin-top: 14px; display: flex; gap: 10px; }
+.primary-btn {
+  flex: 1; border: 0; background: var(--accent); color: #fff; font-size: .96rem; font-weight: 700;
+  border-radius: 12px; padding: 12px 16px; cursor: pointer;
+}
+.primary-btn:disabled { opacity: .45; cursor: not-allowed; }
+.feedback {
+  margin-top: 14px; border-radius: 12px; padding: 12px 14px; font-size: .9rem;
+  border: 1px solid var(--border);
+}
+.feedback.ok { background: var(--ok-soft); border-color: var(--ok); }
+.feedback.bad { background: var(--bad-soft); border-color: var(--bad); }
+.feedback-title { font-weight: 700; margin-bottom: 4px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.bottom-bar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 25;
+  background: var(--surface); border-top: 1px solid var(--border);
+  padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+}
+.bottom-inner { max-width: 760px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.nav-btn {
+  border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+  border-radius: 12px; padding: 12px 14px; font-size: .96rem; font-weight: 700; cursor: pointer;
+}
+.nav-btn.next { background: var(--accent); color: #fff; border-color: var(--accent); }
+.nav-btn:disabled { opacity: .4; cursor: not-allowed; }
+.empty-state { text-align: center; padding: 36px 16px; color: var(--muted); }
+.hidden { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <div class="head-row">
+    <div class="brand">
+      <h1>《习概》考前速背 & 刷题</h1>
+      <div class="sub">共 172 题 · 作业一 / 期中 / 作业三 · 离线可用 · AI精讲 172 题</div>
+    </div>
+    <div class="head-actions">
+      <a class="icon-btn" href="index.html">书架</a>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗主题">🌙</button>
+    </div>
+  </div>
+  <div class="tabs" role="tablist">
+    <button class="tab-btn active" id="tabReciteBtn" type="button">考前速背</button>
+    <button class="tab-btn" id="tabQuizBtn" type="button">客观题刷题</button>
+  </div>
+</header>
+
+<main>
+  <!-- Tab 1: 考前速背 -->
+  <section id="recitePane">
+    <div class="filters" id="reciteChapters"></div>
+    <div class="toolbar">
+      <div class="toolbar-group">
+        <span id="reciteStats">第 1 / 172 张</span>
+      </div>
+      <div class="toolbar-group">
+        <button class="mini-btn" id="reciteJumpBtn" type="button">跳转题号</button>
+      </div>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="reciteProgress"></div></div>
+    <div class="card" id="reciteCard"></div>
+  </section>
+
+  <!-- Tab 2: 客观题刷题 -->
+  <section id="quizPane" class="hidden">
+    <div class="filters" id="quizChapters"></div>
+    <div class="filters" id="quizTypes"></div>
+    <div class="toolbar">
+      <div class="toolbar-group">
+        <span id="quizStats">0 / 0</span>
+        <span id="quizAcc"></span>
+      </div>
+      <div class="toolbar-group">
+        <button class="mini-btn" id="orderBtn" type="button">顺序</button>
+        <button class="mini-btn" id="retryWrongBtn" type="button">错题重刷</button>
+        <button class="mini-btn" id="resetQuizBtn" type="button">清空记录</button>
+      </div>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="quizProgress"></div></div>
+    <div class="card" id="quizCard"></div>
+  </section>
+</main>
+
+<div class="bottom-bar">
+  <div class="bottom-inner">
+    <button class="nav-btn" id="prevBtn" type="button">上一张</button>
+    <button class="nav-btn next" id="nextBtn" type="button">下一张</button>
+  </div>
+</div>
+
+<script id="bankData" type="application/json">[{"id":"t1-1","sk":"xigai_86061d4719ba22c5c1a495a6","ch":"作业一","sec":"单选题","t":"single_choice","stem":"( )是当代中国发展进步的根本制度保障，具有明显制度优势。","opts":[{"id":"A","text":"中国特色社会主义制度"},{"id":"B","text":"中国特色社会主义经济制度"},{"id":"C","text":"中国特色社会主义理论体系"},{"id":"D","text":"中国特色社会主义道路"}],"ans":["A"],"pas":"","rt":"中国特色社会主义制度是根本制度保障","rb":"**中国特色社会主义制度**是当代中国发展进步的根本制度保障，具有明显制度优势。","exp":"注意区分制度、道路、理论体系：制度提供根本制度保障，道路是实现途径。"},{"id":"t1-2","sk":"xigai_7c87e314cbb09e7d074ee018","ch":"作业一","sec":"单选题","t":"single_choice","stem":"维护党中央权威和集中统一领导，最关键的是( )。","opts":[{"id":"A","text":"坚决维护习近平同志党中央的核心、全党的核心地位"},{"id":"B","text":"实行民主集中制"},{"id":"C","text":"修改党章，加强党中央权力"},{"id":"D","text":"严明政治纪律"}],"ans":["A"],"pas":"","rt":"维护党中央权威最关键在核心","rb":"维护党中央权威和集中统一领导，最关键的是**坚决维护习近平同志党中央的核心、全党的核心地位**。","exp":"“最关键”指向领导核心，不是一般制度或纪律；核心地位关乎党和国家前途命运。"},{"id":"t1-3","sk":"xigai_d7a375c1b9795eccbc6af524","ch":"作业一","sec":"单选题","t":"single_choice","stem":"中国共产党是以( )为根本组织原则和领导制度。","opts":[{"id":"A","text":"群众路线"},{"id":"B","text":"民主集中制"},{"id":"C","text":"党章"},{"id":"D","text":"政治纪律"}],"ans":["B"],"pas":"","rt":"民主集中制是党的根本组织原则","rb":"中国共产党以**民主集中制**为根本组织原则和领导制度。","exp":"民主集中制是党的根本组织原则和领导制度，群众路线是根本工作路线，不可混淆。"},{"id":"t1-4","sk":"xigai_361f8bd2228ab20783ea7f79","ch":"作业一","sec":"单选题","t":"single_choice","stem":"党的领导制度是我国的( )。","opts":[{"id":"A","text":"根本领导制度"},{"id":"B","text":"重要制度"},{"id":"C","text":"基本制度"},{"id":"D","text":"政策策略"}],"ans":["A"],"pas":"","rt":"党的领导制度是根本领导制度","rb":"党的领导制度是我国的**根本领导制度**。","exp":"党的领导制度在我国制度体系中居于统领地位，是根本领导制度而非基本制度或重要制度。"},{"id":"t1-5","sk":"xigai_e1273acb8b41ef8e4c5a09d8","ch":"作业一","sec":"单选题","t":"single_choice","stem":"坚持党总揽全局、协调各方的领导核心地位，( )形象地说，这就像“众星捧月”，这个“月”就是中国共产党。","opts":[{"id":"A","text":"习近平"},{"id":"B","text":"邓小平"},{"id":"C","text":"毛泽东"},{"id":"D","text":"江泽民"}],"ans":["A"],"pas":"","rt":"习近平用众星捧月比喻党的领导","rb":"**习近平**形象地说，坚持党总揽全局、协调各方的领导核心地位就像“众星捧月”，这个“月”就是中国共产党。","exp":"“众星捧月”比喻党总揽全局、协调各方的核心地位，核心是中国共产党。"},{"id":"t1-6","sk":"xigai_b6e9b3bd4274e69c5837455a","ch":"作业一","sec":"单选题","t":"single_choice","stem":"中国共产党的性质决定了党的宗旨是( )。","opts":[{"id":"A","text":"立党为公、执政为民"},{"id":"B","text":"以人为本、执政为民"},{"id":"C","text":"全心全意为人民服务"},{"id":"D","text":"为实现共产主义而奋斗"}],"ans":["C"],"pas":"","rt":"党的宗旨是全心全意为人民服务","rb":"中国共产党的性质决定党的宗旨是**全心全意为人民服务**。","exp":"党的性质是中国工人阶级先锋队，同时是中国人民和中华民族先锋队，决定党的宗旨。"},{"id":"t1-7","sk":"xigai_1ac8597720b74534c423322e","ch":"作业一","sec":"单选题","t":"single_choice","stem":"( )居于统领地位。","opts":[{"id":"A","text":"党的组织原则"},{"id":"B","text":"党的政治原则"},{"id":"C","text":"党的领导制度"},{"id":"D","text":"党的性质宗旨"}],"ans":["C"],"pas":"","rt":"党的领导制度居于统领地位","rb":"**党的领导制度**在我国制度体系中居于统领地位。","exp":"党的领导制度是根本领导制度，在国家制度体系中居于统领地位，起统帅作用。"},{"id":"t1-8","sk":"xigai_fca70de6ed658b63b222da68","ch":"作业一","sec":"单选题","t":"single_choice","stem":"历史和现实证明，( )就没有中国特色社会主义的产生与发展。","opts":[{"id":"A","text":"没有中国共产党的指导"},{"id":"B","text":"没有中国共产党的组织"},{"id":"C","text":"没有中国共产党的领导"},{"id":"D","text":"没有中国共产党的监督"}],"ans":["C"],"pas":"","rt":"党的领导是中国特色社会主义前提","rb":"历史和现实证明，**没有中国共产党的领导**，就没有中国特色社会主义的产生与发展。","exp":"党的领导是中国特色社会主义产生和发展的根本前提，不能表述为指导、组织或监督。"},{"id":"t1-9","sk":"xigai_36c4f8f1c6cd759511ab0190","ch":"作业一","sec":"单选题","t":"single_choice","stem":"2018年3月，( )把习近平新时代中国特色社会主义思想载入宪法。","opts":[{"id":"A","text":"党的十九大"},{"id":"B","text":"党的十九届三中全会"},{"id":"C","text":"十三届全国人大一次会议"},{"id":"D","text":"党的十九届五中全会"}],"ans":["C"],"pas":"","rt":"习近平新时代中国特色社会主义思想入宪","rb":"二零一八年三月，**十三届全国人大一次会议**把习近平新时代中国特色社会主义思想载入宪法。","exp":"宪法修正由全国人大会议行使职权，习近平新时代中国特色社会主义思想载入宪法。"},{"id":"t1-10","sk":"xigai_e3fdb5510831b65fe7166be2","ch":"作业一","sec":"单选题","t":"single_choice","stem":"《中国共产党党章》明确规定，中国共产党是中国工人阶级的先锋队，同时是( )。","opts":[{"id":"A","text":"中国人民的先锋队"},{"id":"B","text":"中华民族的先锋队"},{"id":"C","text":"中国人民和中华民族的先锋队"},{"id":"D","text":"中国新阶层的先锋队"}],"ans":["C"],"pas":"","rt":"中国共产党是中国人民和中华民族先锋队","rb":"《中国共产党党章》明确规定，中国共产党是中国工人阶级的先锋队，同时是**中国人民和中华民族的先锋队**。","exp":"党的性质“两个先锋队”不可只写人民或中华民族，须完整表述两者。"},{"id":"t1-11","sk":"xigai_333b7ec3805cdb60360ba987","ch":"作业一","sec":"单选题","t":"single_choice","stem":"( )是中国特色社会主义最本质的特征。","opts":[{"id":"A","text":"以经济建设为中心"},{"id":"B","text":"以人为本"},{"id":"C","text":"“五位一体”总体布局"},{"id":"D","text":"中国共产党的领导"}],"ans":["D"],"pas":"","rt":"党的领导是中国特色社会主义最本质特征","rb":"**中国共产党的领导**是中国特色社会主义最本质的特征。","exp":"最本质特征强调党的领导，而非经济建设、以人为本或总体布局。"},{"id":"t1-12","sk":"xigai_23508bb5c95a06e6e9eb7733","ch":"作业一","sec":"单选题","t":"single_choice","stem":"面对新时代新挑战新要求，( )就是战胜艰难险阻，不断取得胜利的制胜法宝。","opts":[{"id":"A","text":"改进完善党的领导"},{"id":"B","text":"坚持和加强党的领导"},{"id":"C","text":"全面推进党的改革"},{"id":"D","text":"增加党员人数"}],"ans":["B"],"pas":"","rt":"坚持和加强党的领导是制胜法宝","rb":"面对新时代新挑战新要求，**坚持和加强党的领导**就是战胜艰难险阻、不断取得胜利的制胜法宝。","exp":"制胜法宝在坚持和加强党的领导，不是改进完善、党的改革或增加党员人数。"},{"id":"t1-13","sk":"xigai_5c7ead6c877b8000cf586c23","ch":"作业一","sec":"单选题","t":"single_choice","stem":"加强思想政治教育和理论武装是党内政治生活的( )任务。","opts":[{"id":"A","text":"首要"},{"id":"B","text":"重要"},{"id":"C","text":"主要"},{"id":"D","text":"次要"}],"ans":["A"],"pas":"","rt":"思想政治教育是党内政治生活首要任务","rb":"加强思想政治教育和理论武装是党内政治生活的**首要**任务。","exp":"“首要”不能写成重要、主要或次要；理论武装在党内政治生活中居首位。"},{"id":"t1-14","sk":"xigai_e00c1f5e347e1a82b2e72227","ch":"作业一","sec":"单选题","t":"single_choice","stem":"中国共产党区别于其他政党的显著标志是( )。","opts":[{"id":"A","text":"深化改革"},{"id":"B","text":"人民立场"},{"id":"C","text":"促进高质量发展"},{"id":"D","text":"实事求是"}],"ans":["B"],"pas":"","rt":"人民立场是党区别于其他政党的显著标志","rb":"中国共产党区别于其他政党的显著标志是**人民立场**。","exp":"人民立场是党的根本政治立场，不能误写为深化改革、高质量发展或实事求是。"},{"id":"t1-15","sk":"xigai_35ad82c8a126fa31a6c859f0","ch":"作业一","sec":"单选题","t":"single_choice","stem":"( )是社会主义的本质要求，是中国式现代化的重要特征。","opts":[{"id":"A","text":"共同富裕"},{"id":"B","text":"社会和谐"},{"id":"C","text":"人民主体地位"},{"id":"D","text":"解决社会主要矛盾"}],"ans":["A"],"pas":"","rt":"共同富裕是社会主义本质要求","rb":"**共同富裕**是社会主义的本质要求，是中国式现代化的重要特征。","exp":"共同富裕既是社会主义本质要求，也是中国式现代化重要特征，不能换成社会和谐。"},{"id":"t1-16","sk":"xigai_81fd31ce17cf13849be22bc7","ch":"作业一","sec":"单选题","t":"single_choice","stem":"党执政后的最大危险是( )。","opts":[{"id":"A","text":"消极腐败"},{"id":"B","text":"改革出问题"},{"id":"C","text":"没有坚持公有制的主体地位"},{"id":"D","text":"脱离群众"}],"ans":["D"],"pas":"","rt":"党执政后最大危险是脱离群众","rb":"党执政后的最大危险是**脱离群众**。","exp":"最大危险是脱离群众，不是消极腐败；脱离群众会动摇党的执政根基。"},{"id":"t1-17","sk":"xigai_e4ac84dd21dacfbb70ad1b4d","ch":"作业一","sec":"单选题","t":"single_choice","stem":"我们党讲宗旨，讲了很多话，但说到底还是( )这句话。","opts":[{"id":"A","text":"以人民为中心"},{"id":"B","text":"为人民服务"},{"id":"C","text":"坚持人民主体地位"},{"id":"D","text":"群众路线是根本工作路线"}],"ans":["B"],"pas":"","rt":"党的宗旨是全心全意为人民服务","rb":"我们党讲宗旨，说到底就是**为人民服务**，这是党的根本宗旨。","exp":"党的宗旨集中体现为全心全意为人民服务，以人民为中心是发展思想，群众路线是工作路线，不可混淆。"},{"id":"t1-18","sk":"xigai_75e712e1c05a9b524e1c0f42","ch":"作业一","sec":"单选题","t":"single_choice","stem":"( )是新时代全面深化改革开放的思想前提。","opts":[{"id":"A","text":"实事求是"},{"id":"B","text":"解放思想"},{"id":"C","text":"开拓创新"},{"id":"D","text":"贯彻新发展理念"}],"ans":["B"],"pas":"","rt":"解放思想是全面深化改革的思想前提","rb":"**解放思想**是新时代全面深化改革开放的思想前提，为改革创新提供观念先导。","exp":"解放思想重在破除思想观念障碍；实事求是是党的思想路线核心，开拓创新是时代要求，不能与思想前提相混。"},{"id":"t1-19","sk":"xigai_dc8297a24b3f01812d8d4c05","ch":"作业一","sec":"单选题","t":"single_choice","stem":"我国经济已由高速增长阶段转向( )，正处在转变发展方式、优化经济结构、转换增长动力的攻关期。","opts":[{"id":"A","text":"高质量发展阶段"},{"id":"B","text":"中高速阶段"},{"id":"C","text":"低速阶段"},{"id":"D","text":"高水平发展阶段"}],"ans":["A"],"pas":"","rt":"我国经济转向高质量发展阶段","rb":"我国经济已由高速增长阶段转向**高质量发展阶段**，正处在转变发展方式、优化经济结构、转换增长动力的攻关期。","exp":"高质量发展阶段不是单纯追求中高速或低速，而是以质量和效益为中心，推动经济发展方式深刻转变。"},{"id":"t1-20","sk":"xigai_784f77f818cb6becff30e558","ch":"作业一","sec":"单选题","t":"single_choice","stem":"党的十九大提出，到( )“各方面制度更加完善，国家治理体系和治理能力现代化基本实现”。","opts":[{"id":"A","text":"2035年"},{"id":"B","text":"2030年"},{"id":"C","text":"2025年"},{"id":"D","text":"2020年"}],"ans":["A"],"pas":"","rt":"二〇三五年基本实现国家治理现代化","rb":"党的十九大提出，到**二〇三五年**各方面制度更加完善，国家治理体系和治理能力现代化基本实现。","exp":"这一目标属于党的十九大两步走战略安排中的第一阶段，基本实现现代化与治理现代化相衔接，注意与二〇二〇年、本世纪中叶目标区分。"},{"id":"t1-21","sk":"xigai_3887fcc326dc5227f48327ca","ch":"作业一","sec":"单选题","t":"single_choice","stem":"“一带一路”建设，坚持( )原则，机会和成果属于全世界。","opts":[{"id":"A","text":"互利共赢"},{"id":"B","text":"共商共建共享"},{"id":"C","text":"共商共建"},{"id":"D","text":"平等互惠"}],"ans":["B"],"pas":"","rt":"一带一路坚持共商共建共享原则","rb":"“一带一路”建设坚持**共商共建共享**原则，机会和成果属于全世界。","exp":"共商共建共享强调有事商量、共同建设、成果共享；互利共赢是目标要求，不能替代这一建设原则。"},{"id":"t1-22","sk":"xigai_679adac1a1e0ed0274f92226","ch":"作业一","sec":"单选题","t":"single_choice","stem":"党的( )通过《中共中央关于全面深化改革若干重大问题的决定》。","opts":[{"id":"A","text":"十八届三中全会"},{"id":"B","text":"十九届三中全会"},{"id":"C","text":"二十届三中全会"},{"id":"D","text":"十九届二中全会"}],"ans":["A"],"pas":"","rt":"十八届三中全会通过全面深化改革决定","rb":"党的**十八届三中全会**通过《中共中央关于全面深化改革若干重大问题的决定》。","exp":"这次全会专题部署全面深化改革，明确改革总目标；注意与十九届三中全会等历次全会主题区分。"},{"id":"t1-23","sk":"xigai_66f8341e665bd0199b9bffc4","ch":"作业一","sec":"单选题","t":"single_choice","stem":"社会主义民主的实质是( )。","opts":[{"id":"A","text":"民主集中制"},{"id":"B","text":"人民当家作主"},{"id":"C","text":"人民代表大会制度"},{"id":"D","text":"中华民族大团结"}],"ans":["B"],"pas":"","rt":"社会主义民主的实质是人民当家作主","rb":"社会主义民主的实质是**人民当家作主**，人民是国家和社会的主人。","exp":"人民当家作主是社会主义民主政治的本质和核心；民主集中制是组织原则，人民代表大会制度是制度载体。"},{"id":"t1-24","sk":"xigai_372c7fd6fc89dce318425dbb","ch":"作业一","sec":"单选题","t":"single_choice","stem":"( )是党克敌制胜、执政兴国的重要法宝，是团结海内外全体中华儿女实现中华民族伟大复兴的重要法宝。","opts":[{"id":"A","text":"协商民主"},{"id":"B","text":"统一战线"},{"id":"C","text":"全过程人民民主"},{"id":"D","text":"实现中华民族伟大复兴"}],"ans":["B"],"pas":"","rt":"统一战线是党的重要法宝","rb":"**统一战线**是党克敌制胜、执政兴国的重要法宝，是团结海内外全体中华儿女实现中华民族伟大复兴的重要法宝。","exp":"统一战线凝聚人心、汇聚力量；协商民主是民主形式，全过程人民民主是民主实践，不能替代统一战线这一法宝。"},{"id":"t1-25","sk":"xigai_773525946947382754dff01a","ch":"作业一","sec":"单选题","t":"single_choice","stem":"全面依法治国最广泛、最深厚的基础是( )。","opts":[{"id":"A","text":"党的领导"},{"id":"B","text":"社会稳定"},{"id":"C","text":"人民"},{"id":"D","text":"社会主义民主"}],"ans":["C"],"pas":"","rt":"全面依法治国最深厚基础是人民","rb":"全面依法治国最广泛、最深厚的基础是**人民**，法治建设必须坚持为了人民、依靠人民。","exp":"人民是依法治国的主体和力量源泉；党的领导是根本保证，社会稳定是重要条件，不能与基础相混。"},{"id":"t1-26","sk":"xigai_19146378ca6c10051a693000","ch":"作业一","sec":"单选题","t":"single_choice","stem":"( )是党领导人民治理国家的基本方式。","opts":[{"id":"A","text":"以人民为中心"},{"id":"B","text":"绿色发展"},{"id":"C","text":"依法治国"},{"id":"D","text":"人民当家作主"}],"ans":["C"],"pas":"","rt":"依法治国是治理国家基本方式","rb":"**依法治国**是党领导人民治理国家的基本方式，必须在法治轨道上推进国家治理。","exp":"依法治国是基本方式，党的领导是根本保证，人民当家作主是本质要求，三者统一于社会主义民主政治。"},{"id":"t1-27","sk":"xigai_5311d1c7284d7b2786fb044f","ch":"作业一","sec":"单选题","t":"single_choice","stem":"( )是一个民族赖以维系的精神纽带，是一个国家共同的思想道德基础。","opts":[{"id":"A","text":"社会主义核心价值观"},{"id":"B","text":"核心价值观"},{"id":"C","text":"理想信念"},{"id":"D","text":"社会主义核心价值体系"}],"ans":["B"],"pas":"","rt":"核心价值观是民族精神纽带","rb":"**核心价值观**是一个民族赖以维系的精神纽带，是一个国家共同的思想道德基础。","exp":"核心价值观承载民族精神追求和国家价值取向；社会主义核心价值观是其集中体现，注意与核心价值体系区分。"},{"id":"t1-28","sk":"xigai_dac5b0213bdd609a631ac179","ch":"作业一","sec":"单选题","t":"single_choice","stem":"“一国两制”就是在统一的国家之内，国家主体实行( )，个别地区依法实行资本主义制度。","opts":[{"id":"A","text":"现代化"},{"id":"B","text":"军事工作"},{"id":"C","text":"社会主义制度"},{"id":"D","text":"资本主义制度"}],"ans":["C"],"pas":"","rt":"一国两制下国家主体实行社会主义","rb":"“一国两制”就是在统一的国家之内，国家主体实行**社会主义制度**，个别地区依法实行资本主义制度。","exp":"一国两制的前提和基础是一国，国家主体坚持社会主义制度，港澳等个别地区保持原有资本主义制度长期不变。"},{"id":"t1-29","sk":"xigai_316a1b067d64b73277454c3d","ch":"作业一","sec":"单选题","t":"single_choice","stem":"国家安全工作，归根结底是( )","opts":[{"id":"A","text":"实现世界和平"},{"id":"B","text":"保证国家稳定"},{"id":"C","text":"保障人民利益"},{"id":"D","text":"维护社会治安"}],"ans":["C"],"pas":"","rt":"国家安全工作归根结底是保障人民利益","rb":"国家安全工作归根结底是**保障人民利益**，国家安全一切为了人民、一切依靠人民。","exp":"国家安全以人民安全为宗旨，人民利益是出发点和落脚点；维护社会治安只是具体工作，不能替代根本目的。"},{"id":"t1-30","sk":"xigai_0b88d3fd25807ec79f2d6759","ch":"作业一","sec":"单选题","t":"single_choice","stem":"经过不懈努力，党找到了( )这一跳出治乱兴衰历史周期率的第二个答案，确保党永远不变质、不变色、不变味。","opts":[{"id":"A","text":"新发展理念"},{"id":"B","text":"自我革命"},{"id":"C","text":"自我完善"},{"id":"D","text":"总体国家安全观"}],"ans":["B"],"pas":"","rt":"自我革命是跳出历史周期率第二个答案","rb":"经过不懈努力，党找到了**自我革命**这一跳出治乱兴衰历史周期率的第二个答案，确保党永远不变质、不变色、不变味。","exp":"自我革命是党跳出历史周期率的第二个答案；第一个答案是人民监督，二者统一于党的长期执政能力建设。"},{"id":"t1-31","sk":"xigai_1f92e4b6e4bd0ffc98227b63","ch":"作业一","sec":"多选题","t":"multiple_choice","stem":"习近平新时代中国特色社会主义思想的主要内容包括( )。","opts":[{"id":"A","text":"“六个必须坚持”"},{"id":"B","text":"“十个明确”"},{"id":"C","text":"“十四个坚持”"},{"id":"D","text":"“十三个方面成就”"}],"ans":["A","B","C","D"],"pas":"","rt":"新思想主要内容","rb":"习近平新时代中国特色社会主义思想的主要内容，包括**“六个必须坚持”**、**“十个明确”**、**“十四个坚持”**、**“十三个方面成就”**。","exp":"“十个明确”“十四个坚持”“十三个方面成就”构成主要内容；“六个必须坚持”是其世界观和方法论。"},{"id":"t1-32","sk":"xigai_9e4685db561add3b2f76ddd7","ch":"作业一","sec":"多选题","t":"multiple_choice","stem":"“十四个坚持”，( )","opts":[{"id":"A","text":"是习近平新时代中国特色社会主义思想的重要组成部分"},{"id":"B","text":"构成了新时代坚持和发展中国特色社会主义的基本方略"},{"id":"C","text":"是在治国理政各方面作出的理论分析和政策指导"},{"id":"D","text":"在党的二十大首次提出"}],"ans":["A","B","C"],"pas":"","rt":"十四个坚持的定位与内容","rb":"**十四个坚持**是**习近平新时代中国特色社会主义思想**的重要组成部分，构成新时代坚持和发展中国特色社会主义的**基本方略**，是在**治国理政各方面**作出的理论分析和政策指导；其并非在**党的二十大**首次提出，首次提出是**党的十九大**。","exp":"十四个坚持是基本方略，属思想重要组成，覆盖治国理政各方面；易错在误认为党的二十大首次提出。"},{"id":"t1-33","sk":"xigai_497bf237bd20f8a069c5b98b","ch":"作业一","sec":"多选题","t":"multiple_choice","stem":"坚持把马克思主义基本原理同( )相结合，用马克思主义观察时代、把握时代、引领时代，继续发展当代中国马克思主义、21世纪马克思主义。","opts":[{"id":"A","text":"中国具体实际相结合"},{"id":"B","text":"中华优秀传统文化"},{"id":"C","text":"中国精神"},{"id":"D","text":"民族特色"}],"ans":["A","B"],"pas":"","rt":"马克思主义基本原理“两个结合”","rb":"坚持把马克思主义基本原理同**中国具体实际**相结合、同**中华优秀传统文化**相结合，用马克思主义观察时代、把握时代、引领时代，继续发展当代中国马克思主义、二十一世纪马克思主义。","exp":"强调“两个结合”是马克思主义中国化时代化的根本途径，需同时把握实际与传统文化。"},{"id":"t1-34","sk":"xigai_522f3f3d13f048e1ed7ca8ff","ch":"作业一","sec":"多选题","t":"multiple_choice","stem":"中国特色社会主义事业总体布局是“五位一体”、战略布局是“四个全面”，强调坚定( )。","opts":[{"id":"A","text":"道路自信"},{"id":"B","text":"理论自信"},{"id":"C","text":"制度自信"},{"id":"D","text":"文化自信"}],"ans":["A","B","C","D"],"pas":"","rt":"坚定“四个自信”","rb":"中国特色社会主义事业总体布局是**“五位一体”**、战略布局是**“四个全面”**，强调坚定**道路自信、理论自信、制度自信、文化自信**。","exp":"四个自信是中国特色社会主义事业的精神动力，需整体把握并统一于伟大实践。"},{"id":"t1-35","sk":"xigai_215e0a3b74e61544b6e594f6","ch":"作业一","sec":"多选题","t":"multiple_choice","stem":"发展是解决我国一切问题的基础和关键，发展必须是科学发展，必须坚定不移贯彻创新、( )的发展理念。","opts":[{"id":"A","text":"协调"},{"id":"B","text":"绿色"},{"id":"C","text":"开放"},{"id":"D","text":"共享"}],"ans":["A","B","C","D"],"pas":"","rt":"贯彻新发展理念","rb":"发展是解决我国一切问题的基础和关键，必须坚定不移贯彻**创新、协调、绿色、开放、共享**的发展理念。","exp":"新发展理念是管全局、管根本、管长远的导向，必须完整准确全面贯彻。"},{"id":"t1-36","sk":"xigai_814d38dbb3720e915bd4184e","ch":"作业一","sec":"多选题","t":"multiple_choice","stem":"建设一支( )的人民军队，是实现“两个一百年”奋斗目标、实现中华民族伟大复兴的战略支撑。","opts":[{"id":"A","text":"听党指挥"},{"id":"B","text":"能打胜仗"},{"id":"C","text":"作风优良"},{"id":"D","text":"全心全意为人民服务"}],"ans":["A","B","C"],"pas":"","rt":"党在新时代的强军目标","rb":"建设一支**听党指挥、能打胜仗、作风优良**的人民军队，是实现“两个一百年”奋斗目标、实现中华民族伟大复兴的战略支撑。","exp":"强军目标是听党指挥、能打胜仗、作风优良；全心全意为人民服务是根本宗旨，不是强军目标。"},{"id":"t1-37","sk":"xigai_8a17d7bff8e766a2a411f287","ch":"作业一","sec":"多选题","t":"multiple_choice","stem":"“两个确立”形成的依据是( )。","opts":[{"id":"A","text":"“两个确立”是中国共产党基于唯物史观两个基本原理所作出的必然选择"},{"id":"B","text":"“两个确立”是党的历史经验的总结运用"},{"id":"C","text":"“两个确立”是新时代十年实践形成的智慧结晶"},{"id":"D","text":"“两个确立”是战胜外部环境变化出现许多新的风险挑战、解决国内许多深层次矛盾和问题的需要"}],"ans":["A","B","C","D"],"pas":"","rt":"“两个确立”的形成依据","rb":"**“两个确立”**是中国共产党基于**唯物史观两个基本原理**作出的必然选择，是**党的历史经验的总结运用**，是**新时代十年实践形成的智慧结晶**，也是战胜外部风险挑战、解决国内深层次矛盾和问题的需要。","exp":"“两个确立”有理论、历史、实践和现实依据，是党在新时代取得的重大政治成果。"},{"id":"t1-38","sk":"xigai_03ced232ef781e9be83df0db","ch":"作业一","sec":"多选题","t":"multiple_choice","stem":"我国社会主要矛盾的变化( )。","opts":[{"id":"A","text":"没有改变我们对我国社会主义所处历史阶段的判断"},{"id":"B","text":"我国仍处于并将长期处于社会主义初级阶段的基本国情没有变"},{"id":"C","text":"我国是世界最大发展中国家的国际地位没有变"},{"id":"D","text":"我国已经步入发达国家行列"}],"ans":["A","B","C"],"pas":"","rt":"主要矛盾变化“三个没有变”","rb":"我国社会主要矛盾的变化，没有改变我们对我国社会主义所处**历史阶段**的判断，我国仍处于并将长期处于**社会主义初级阶段**的基本国情没有变，我国是**世界最大发展中国家**的国际地位没有变。","exp":"主要矛盾变化是历史性变化，但初级阶段基本国情和国际地位没有变，尚未步入发达国家行列。"},{"id":"t1-39","sk":"xigai_5387bc9523de74352d7729ea","ch":"作业一","sec":"多选题","t":"multiple_choice","stem":"习近平新时代中国特色社会主义思想是当代中国马克思主义、二十一世纪马克思主义，是( )的时代精华，实现了马克思主义中国化新的飞跃。","opts":[{"id":"A","text":"中华文化"},{"id":"B","text":"中华品格"},{"id":"C","text":"中国精神"},{"id":"D","text":"中国力量"}],"ans":["A","C"],"pas":"","rt":"习近平新时代中国特色社会主义思想定位","rb":"习近平新时代中国特色社会主义思想是当代中国马克思主义、二十一世纪马克思主义，是**中华文化**和**中国精神**的时代精华，实现了马克思主义中国化新的飞跃。","exp":"这一思想是中华文化和中国精神的时代精华，彰显文化自信与精神力量。"},{"id":"t1-40","sk":"xigai_36610102b026d5e3bd6237f0","ch":"作业一","sec":"多选题","t":"multiple_choice","stem":"党的二十大报告指出，十年来，我们经历了对党和人民事业具有重大现实意义和深远历史意义的三件大事，这三件大事是指( )","opts":[{"id":"A","text":"迎来中国共产党成立一百周年"},{"id":"B","text":"中国特色社会主义进入新时代"},{"id":"C","text":"完成脱贫攻坚、全面建成小康社会的历史任务，实现第一个百年奋斗目标"},{"id":"D","text":"基本实现现代化目标"}],"ans":["A","B","C"],"pas":"","rt":"新时代十年三件大事","rb":"党的二十大报告指出，十年来我们经历了对党和人民事业具有重大现实意义和深远历史意义的**三件大事**：迎来**中国共产党成立一百周年**，**中国特色社会主义进入新时代**，完成**脱贫攻坚、全面建成小康社会**的历史任务，实现**第一个百年奋斗目标**。","exp":"三件大事是党和人民取得的重大历史成就；基本实现现代化是未来目标，不是这十年已完成大事。"},{"id":"t1-41","sk":"xigai_4ed26c72a2e3e3cce1bc60e5","ch":"作业一","sec":"判断题","t":"true_false","stem":"组织路线始终是党的生命线和根本工作路线，是我们党永葆青春活力和战斗力的重要传家宝。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["B"],"pas":"","rt":"群众路线是党的生命线","rb":"**群众路线**始终是党的**生命线和根本工作路线**，是我们党永葆青春活力和战斗力的重要传家宝；题干误将“组织路线”当作生命线。","exp":"群众路线是党的生命线和根本工作路线；组织路线是党的建设重要内容，不能混淆。"},{"id":"t1-42","sk":"xigai_c1a582dedc71c9c12f3cfafe","ch":"作业一","sec":"判断题","t":"true_false","stem":"人民是我们党的生命之根、执政之基、力量之源。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"人民是党执政的根基","rb":"**人民**是我们党的**生命之根、执政之基、力量之源**。","exp":"人民立场是党的根本政治立场，人民群众是党执政兴国的最大底气和力量源泉。"},{"id":"t1-43","sk":"xigai_9808bd37c5858a28ea00ff9e","ch":"作业一","sec":"判断题","t":"true_false","stem":"我们要实现14亿人共同富裕，必须脚踏实地、久久为功，不是所有人都同时富裕，也不是所有地区同时达到一个富裕水准，不可能齐头并进。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"共同富裕不是同步富裕","rb":"实现**十四亿人**共同富裕必须**脚踏实地、久久为功**，不是所有人同时富裕，也不是所有地区同时达到同一富裕水准，不可能**齐头并进**。","exp":"共同富裕是逐步实现的过程，允许有先有后、有快有慢，不是整齐划一的平均主义。"},{"id":"t1-44","sk":"xigai_7aee1fb88ae006236b8fbb48","ch":"作业一","sec":"判断题","t":"true_false","stem":"新时代全面深化改革开放，就其艰巨性、复杂性和系统性来说，是一场深刻的革命。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"改革开放是一场深刻革命","rb":"新时代全面深化改革开放，就其**艰巨性、复杂性和系统性**来说，是一场**深刻的革命**。","exp":"改革开放只有进行时没有完成时，必须以更大勇气和智慧推进全面深化改革。"},{"id":"t1-45","sk":"xigai_f051e04a63215b719bde1007","ch":"作业一","sec":"判断题","t":"true_false","stem":"构建人类命运共同体是世界各国人民前途所在。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"人类命运共同体是前途所在","rb":"**构建人类命运共同体**是**世界各国人民前途所在**。","exp":"人类命运共同体理念回应各国人民对和平发展的共同期待，是人间正道。"},{"id":"t1-46","sk":"xigai_2103d08fb17dbb20725993b5","ch":"作业一","sec":"判断题","t":"true_false","stem":"中国对外开放，不是要一家唱独角戏，而是要欢迎各方共同参与;不是要谋求势力范围，而是要支持各国共同发展;不是要营造自己的后花园，而是要建设各国共享的百花园。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"中国开放不是独角戏","rb":"中国对外开放坚持**各方共同参与、各国共同发展**，建设各国共享的**百花园**，反对一家唱独角戏和谋求势力范围。","exp":"中国开放是合作共赢的开放，欢迎各国共同参与，推动建设共享的百花园。"},{"id":"t1-47","sk":"xigai_8a9958c92a692438564a4385","ch":"作业一","sec":"判断题","t":"true_false","stem":"我国国家制度和国家治理体系的显著优势，要坚持以人民为中心的发展思想，不断保障和改善民生、增进人民福祉，走共同富裕道路的显著优势。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"国家制度治理的人民优势","rb":"我国国家制度和国家治理体系具有坚持**以人民为中心的发展思想**，不断**保障和改善民生、增进人民福祉**，走**共同富裕道路**的显著优势。","exp":"这一显著优势体现我国制度坚持人民至上，把增进民生福祉和共同富裕作为价值追求。"},{"id":"t1-48","sk":"xigai_2b6b114989b4facd0dade65b","ch":"作业一","sec":"判断题","t":"true_false","stem":"我国构建互利共赢、多元平衡、安全高效的开放型经济体系，不断增强我国国际经济合作和竞争新优势。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"构建开放型经济体系","rb":"我国构建**互利共赢、多元平衡、安全高效**的开放型经济体系，不断增强我国**国际经济合作和竞争新优势**。","exp":"开放型经济体系强调互利共赢、多元平衡和安全高效，提升国际竞争合作优势。"},{"id":"t1-49","sk":"xigai_d90ed9b8c6e75cf27b0307ee","ch":"作业一","sec":"判断题","t":"true_false","stem":"共同富裕仅指物质生活的富裕。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["B"],"pas":"","rt":"共同富裕是全面富裕","rb":"共同富裕是**物质生活**和**精神生活**都富裕，并非仅指物质生活富裕。","exp":"共同富裕既要求物质富裕，也要求精神富有，不能把共同富裕简单等同于物质生活富裕。"},{"id":"t1-50","sk":"xigai_547284496fdc9b6685595186","ch":"作业一","sec":"判断题","t":"true_false","stem":"党的十一届三中全会是划时代的，开启了改革开放和社会主义现代化建设新时期。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"十一届三中全会是划时代的","rb":"党的十一届三中全会是**划时代**的，开启了**改革开放**和社会主义现代化建设新时期。","exp":"这次全会实现新中国成立以来党的历史上具有深远意义的伟大转折，开启改革开放新时期。"},{"id":"t2-1","sk":"xigai_66bef4f00cb518d6f1e5998e","ch":"期中","sec":"单选题","t":"single_choice","stem":"马克思主义中国化时代化这个重大命题本身就决定，我们决不能抛弃马克思主义这个魂脉，决不能抛弃( )这个根脉。","opts":[{"id":"A","text":"中华优秀传统文化"},{"id":"B","text":"科学社会主义文化"},{"id":"C","text":"中华传统文化"},{"id":"D","text":"革命传统文化"}],"ans":["A"],"pas":"","rt":"守好魂脉和根脉","rb":"马克思主义中国化时代化要求决不能抛弃**马克思主义**这个魂脉，决不能抛弃**中华优秀传统文化**这个根脉。","exp":"魂脉指马克思主义，根脉指中华优秀传统文化，二者共同构成理论创新的根基。"},{"id":"t2-2","sk":"xigai_2bb8f7cce57b4510347d337d","ch":"期中","sec":"单选题","t":"single_choice","stem":"中国特色社会主义制度最大优势征是( )。","opts":[{"id":"A","text":"人民共同富裕"},{"id":"B","text":"人民当家作主"},{"id":"C","text":"中国共产党领导"},{"id":"D","text":"社会主义现代化"}],"ans":["C"],"pas":"","rt":"制度最大优势是党的领导","rb":"**中国共产党领导**是中国特色社会主义制度的最大优势。","exp":"党的领导是中国特色社会主义最本质特征，也是制度最大优势，决定制度性质和方向。"},{"id":"t2-3","sk":"xigai_9d9309d867a6dd5483fe0822","ch":"期中","sec":"单选题","t":"single_choice","stem":"中华民族伟大复兴的中国梦是( )相统一的梦。","opts":[{"id":"A","text":"国家情怀、民族情怀、人民情怀"},{"id":"B","text":"国家情怀、民族情怀、社会情怀"},{"id":"C","text":"民族情怀、世界情怀、人民情怀"},{"id":"D","text":"国家情怀、家庭情怀、人民情怀"}],"ans":["A"],"pas":"","rt":"中国梦是三重情怀统一","rb":"中华民族伟大复兴的中国梦是**国家情怀**、**民族情怀**、**人民情怀**相统一的梦。","exp":"中国梦把国家、民族和人民利益统一起来，体现国家富强、民族振兴、人民幸福。"},{"id":"t2-4","sk":"xigai_1dbc9491582b02a2c3ff6161","ch":"期中","sec":"单选题","t":"single_choice","stem":"全面建设社会主义现代化国家进程中的第二个阶段，从2035年到本世纪中叶( )","opts":[{"id":"A","text":"把我国建成富强民主文明和谐美丽的社会主义现代化强国"},{"id":"B","text":"中国特色社会主义事业"},{"id":"C","text":"全面建成小康社会"},{"id":"D","text":"基本实现社会主义现代化"}],"ans":["A"],"pas":"","rt":"第二个阶段建成强国","rb":"从二〇三五年到本世纪中叶的第二个阶段，要把我国建成**富强民主文明和谐美丽**的社会主义现代化强国。","exp":"两步走战略安排中，第二个阶段目标是在本世纪中叶建成社会主义现代化强国。"},{"id":"t2-5","sk":"xigai_42be416fbad9bf94fc081b77","ch":"期中","sec":"单选题","t":"single_choice","stem":"如果把习近平新时代中国特色社会主义思想比作一座理论大厦，( )就是支撑整座大厦的主体部分。","opts":[{"id":"A","text":"“十个明确”"},{"id":"B","text":"“十四个坚持”"},{"id":"C","text":"五位一体"},{"id":"D","text":"四个全面"}],"ans":["A"],"pas":"","rt":"十个明确是理论大厦主体","rb":"习近平新时代中国特色社会主义思想理论大厦中，**“十个明确”**是支撑整座大厦的主体部分。","exp":"“十个明确”构成核心内容，是支撑理论大厦的主体；十四个坚持是基本方略。"},{"id":"t2-6","sk":"xigai_b492405d6323899522d1e531","ch":"期中","sec":"单选题","t":"single_choice","stem":"下列哪一项不是“中国梦”的本质( )","opts":[{"id":"A","text":"国家富强"},{"id":"B","text":"民族振兴"},{"id":"C","text":"社会和谐"},{"id":"D","text":"人民幸福"}],"ans":["C"],"pas":"","rt":"中国梦的本质","rb":"**国家富强**、**民族振兴**、**人民幸福**是中国梦的本质，社会和谐不属于中国梦本质的表述。","exp":"中国梦的本质是国家富强、民族振兴、人民幸福，社会和谐是和谐社会建设目标而非其本质。"},{"id":"t2-7","sk":"xigai_a92aaa1d9f87517ace5d01b5","ch":"期中","sec":"单选题","t":"single_choice","stem":"明确中国特色社会主义最本质的特征是( )，中国特色社会主义制度的最大优势是中国共产党领导，中国共产党是最高政治领导力量，全党必须增强“四个意识”、坚定“四个自信”、做到“两个维护”。","opts":[{"id":"A","text":"中国共产党领导"},{"id":"B","text":"以人民为中心"},{"id":"C","text":"为人民服务"},{"id":"D","text":"实事求是"}],"ans":["A"],"pas":"","rt":"最本质特征是党的领导","rb":"明确中国特色社会主义最本质的特征是**中国共产党领导**，中国特色社会主义制度的最大优势是中国共产党领导。","exp":"党的领导是最高政治领导力量，必须增强四个意识、坚定四个自信、做到两个维护。"},{"id":"t2-8","sk":"xigai_03aa990518e480b2f31d4cdf","ch":"期中","sec":"单选题","t":"single_choice","stem":"从现在起，中国共产党的中心任务的内容，下列哪一件不在其中( )","opts":[{"id":"A","text":"团结带领全国各族人民全面建成社会主义现代化强国"},{"id":"B","text":"实现第二个百年奋斗目标"},{"id":"C","text":"以中国式现代化全面推进中华民族伟大复兴"},{"id":"D","text":"完成脱贫攻坚、全面建成小康社会"}],"ans":["D"],"pas":"","rt":"新时代中心任务","rb":"从现在起，中国共产党的中心任务是团结带领全国各族人民**全面建成社会主义现代化强国**、实现**第二个百年奋斗目标**，以**中国式现代化**全面推进中华民族伟大复兴。","exp":"完成脱贫攻坚、全面建成小康社会已取得胜利，不属于新时代新征程的中心任务内容。"},{"id":"t2-9","sk":"xigai_19539b35b84f2f247eebe4dd","ch":"期中","sec":"单选题","t":"single_choice","stem":"明确中国特色社会主义事业总体布局是经济建设、政治建设、文化建设、社会建设、生态文明建设五位一体，( )是全面建设社会主义现代化国家、全面深化改革、全面依法治国、全面从严治党四个全面。","opts":[{"id":"A","text":"战略布局"},{"id":"B","text":"战略思维"},{"id":"C","text":"实践方案"},{"id":"D","text":"指导思想"}],"ans":["A"],"pas":"","rt":"五位一体与四个全面定位","rb":"中国特色社会主义事业总体布局是**五位一体**，**四个全面**是全面建设社会主义现代化国家、全面深化改革、全面依法治国、全面从严治党的**战略布局**。","exp":"五位一体是总体布局，四个全面是战略布局，二者统一于中国特色社会主义事业。"},{"id":"t2-10","sk":"xigai_845d5f3d8481db12f14f1336","ch":"期中","sec":"单选题","t":"single_choice","stem":"明确全面深化改革总目标是完善和发展中国特色社会主义制度、推进( )。","opts":[{"id":"A","text":"国家治理体系现代化"},{"id":"B","text":"国家治理体系和治理能力现代化"},{"id":"C","text":"治理能力现代化"},{"id":"D","text":"工业农业现代化"}],"ans":["B"],"pas":"","rt":"全面深化改革总目标","rb":"全面深化改革总目标是完善和发展中国特色社会主义制度、推进**国家治理体系和治理能力现代化**。","exp":"总目标包含制度建设和治理现代化两方面，强调治理体系与治理能力不能偏废。"},{"id":"t2-11","sk":"xigai_04b18c46b21081de407dc1ef","ch":"期中","sec":"单选题","t":"single_choice","stem":"下列哪一项不是习近平新时代中国特色社会主义思想的重要组成部分( )","opts":[{"id":"A","text":"习近平经济思想、习近平生态文明思想"},{"id":"B","text":"习近平法治思想"},{"id":"C","text":"习近平强军思想、习近平外交思想"},{"id":"D","text":"习近平社会思想"}],"ans":["D"],"pas":"","rt":"习近平社会思想是错误提法","rb":"**习近平经济思想、习近平生态文明思想、习近平法治思想、习近平强军思想、习近平外交思想**是习近平新时代中国特色社会主义思想的重要组成部分，不存在“习近平社会思想”这一组成部分表述。","exp":"习近平新时代中国特色社会主义思想的重要组成部分包括经济、生态、法治、强军、外交等思想，无社会思想提法。"},{"id":"t2-12","sk":"xigai_b43cbcf9a18e4bbe063148e2","ch":"期中","sec":"单选题","t":"single_choice","stem":"我们推进的现代化，是( )社会主义现代化，必须坚持以中国式现代化推进中华民族伟大复兴。","opts":[{"id":"A","text":"贫富差距的"},{"id":"B","text":"共产党领导的"},{"id":"C","text":"人民至上的"},{"id":"D","text":"实现农业现代化的"}],"ans":["B"],"pas":"","rt":"中国式现代化是共产党领导","rb":"我们推进的现代化，是**共产党领导**的社会主义现代化，必须坚持以**中国式现代化**推进中华民族伟大复兴。","exp":"中国式现代化是中国共产党领导的社会主义现代化，党的领导决定其根本性质。"},{"id":"t2-13","sk":"xigai_632a29c551d37d4685187bf0","ch":"期中","sec":"单选题","t":"single_choice","stem":"“六个必须坚持”是一个相互联系的有机整体，赋予了马克思主义世界观和方法论以新的( )，彰显了习近平新时代中国特色社会主义思想的理论品格和鲜明特征，是深刻理解这一思想必须牢牢把握的基本点，也是继续推进理论创新必须始终坚持的基本点。","opts":[{"id":"A","text":"时代内涵"},{"id":"B","text":"时代特征"},{"id":"C","text":"时代立场"},{"id":"D","text":"时代指导"}],"ans":["A"],"pas":"","rt":"六个必须坚持赋予时代内涵","rb":"**“六个必须坚持”**是一个相互联系的有机整体，赋予了马克思主义世界观和方法论以新的**时代内涵**，彰显了习近平新时代中国特色社会主义思想的理论品格和鲜明特征。","exp":"六个必须坚持是理解习近平新时代中国特色社会主义思想的基本点，也是推进理论创新的基本点。"},{"id":"t2-14","sk":"xigai_5d6edf9b06725a6655877697","ch":"期中","sec":"单选题","t":"single_choice","stem":"习近平提出人与自然是和谐共生的生命共同体，绿水青山就是金山银山，是对马克思主义( )的新发展。","opts":[{"id":"A","text":"自然观"},{"id":"B","text":"生命观"},{"id":"C","text":"生态观"},{"id":"D","text":"宇宙观"}],"ans":["A"],"pas":"","rt":"人与自然生命共同体","rb":"习近平提出人与自然是和谐共生的**生命共同体**，**绿水青山就是金山银山**，这是对马克思主义**自然观**的新发展。","exp":"这一理念继承发展马克思主义自然观，强调人与自然和谐共生和生态价值。"},{"id":"t2-15","sk":"xigai_559d134b98360efca217756f","ch":"期中","sec":"单选题","t":"single_choice","stem":"习近平提出坚持和完善社会主义基本经济制度，使市场在资源配置中起决定性作用和更好发挥政府作用等思想，提出把握新发展阶段，贯彻新发展理念，加快构建新发展格局，推动高质量发展，是对( )的新发展。","opts":[{"id":"A","text":"马克思主义经济学说"},{"id":"B","text":"马克思主义政治学说"},{"id":"C","text":"马克思主义文化学说"},{"id":"D","text":"马克思主义生态学说"}],"ans":["A"],"pas":"","rt":"对马克思主义经济学说的新发展","rb":"习近平提出坚持和完善社会主义基本经济制度、使市场在资源配置中起**决定性作用**和更好发挥**政府作用**等思想，是对**马克思主义经济学说**的新发展。","exp":"基本经济制度、市场决定性作用、政府作用均属经济领域，故对应马克思主义经济学说的新发展。"},{"id":"t2-16","sk":"xigai_8298ca4be2bb8613d963340b","ch":"期中","sec":"单选题","t":"single_choice","stem":"习近平提出坚持和完善中国特色社会主义制度、推进国家治理体系和治理能力现代化的思想，是对( )的新发展。","opts":[{"id":"A","text":"马克思主义现代化理论"},{"id":"B","text":"马克思主义建党学说"},{"id":"C","text":"马克思主义世界历史理论"},{"id":"D","text":"马克思主义国家学说"}],"ans":["D"],"pas":"","rt":"国家学说新发展的定位","rb":"习近平提出坚持和完善中国特色社会主义制度、推进**国家治理体系和治理能力现代化**的思想，是对**马克思主义国家学说**的新发展。","exp":"国家治理体系和治理能力现代化属于国家学说范畴，注意与现代化理论、建党学说相区分。"},{"id":"t2-17","sk":"xigai_213bdfd4a9f27b1d1f9c41be","ch":"期中","sec":"单选题","t":"single_choice","stem":"( )，是我们党的初心和使命，是党领导现代化建设的出发点和落脚点，也是新发展理念的“根”和“魂”。","opts":[{"id":"A","text":"为人民谋幸福，为民族谋复兴"},{"id":"B","text":"为人民谋复兴，为民族谋利益"},{"id":"C","text":"为民族谋复兴，为人民谋权力"},{"id":"D","text":"为民族谋复兴，为人民谋利益"}],"ans":["A"],"pas":"","rt":"党的初心使命与新发展理念根魂","rb":"**为人民谋幸福、为民族谋复兴**是我们党的初心和使命，是党领导现代化建设的出发点和落脚点，也是**新发展理念**的“根”和“魂”。","exp":"注意搭配：为人民谋幸福、为民族谋复兴，不可颠倒或替换为谋利益、谋权力等说法。"},{"id":"t2-18","sk":"xigai_ae7839e7bbae93a6afa4f553","ch":"期中","sec":"单选题","t":"single_choice","stem":"综合分析国际国内形势和我国发展条件，党的十九大提出我们要全面建成小康社会，实现第一个百年奋斗目标，然后再乘势而上开启( )新征程。","opts":[{"id":"A","text":"全面建成小康社会"},{"id":"B","text":"全面建设社会主义现代化国家"},{"id":"C","text":"基本实现社会主义现代化"},{"id":"D","text":"中国特色社会主义事业"}],"ans":["B"],"pas":"","rt":"第二个百年奋斗目标新征程","rb":"党的十九大提出，全面建成小康社会、实现**第一个百年奋斗目标**后，要乘势而上开启**全面建设社会主义现代化国家**新征程。","exp":"全面建成小康社会是第一个百年目标，实现之后开启的是全面建设社会主义现代化国家新征程。"},{"id":"t2-19","sk":"xigai_a40c18871a53643afd5a6a9c","ch":"期中","sec":"单选题","t":"single_choice","stem":"习近平新时代中国特色社会主义思想实现了马克思主义中国化时代化( )","opts":[{"id":"A","text":"第三次历史性飞跃"},{"id":"B","text":"第二次历史性飞跃"},{"id":"C","text":"新的飞跃"},{"id":"D","text":"大的飞跃"}],"ans":["C"],"pas":"","rt":"马克思主义中国化时代化新的飞跃","rb":"习近平新时代中国特色社会主义思想实现了马克思主义中国化时代化**新的飞跃**。","exp":"规范表述是“新的飞跃”，不能随意写成第三次历史性飞跃或大的飞跃。"},{"id":"t2-20","sk":"xigai_8b7fcd21bd01717eed796d0e","ch":"期中","sec":"单选题","t":"single_choice","stem":"习近平总书记在二十大报告指出，我们经过接续奋斗，实现了小康这个中华民族的千年梦想，打赢了人类历史上规模最大的( )，历史性地解决了绝对贫困问题，为全球减贫事业作出了重大贡献。","opts":[{"id":"A","text":"精准扶贫战"},{"id":"B","text":"脱贫攻坚战"},{"id":"C","text":"生态保护战"},{"id":"D","text":"战胜贫困战"}],"ans":["B"],"pas":"","rt":"打赢规模最大的脱贫攻坚战","rb":"我们实现了小康这个中华民族的千年梦想，打赢了人类历史上规模最大的**脱贫攻坚战**，历史性地解决了**绝对贫困**问题。","exp":"固定表述为脱贫攻坚战，不能写成精准扶贫战、战胜贫困战等，注意绝对贫困已历史性解决。"},{"id":"t2-21","sk":"xigai_856e91adfa65c7a6fb8a3751","ch":"期中","sec":"单选题","t":"single_choice","stem":"习近平总书记在二十大报告中指出，我们深入贯彻( )的发展思想，人民群众获得感、幸福感、安全感更加充实、更有保障、更可持续，共同富裕取得新成效。","opts":[{"id":"A","text":"为人民服务"},{"id":"B","text":"人民至上"},{"id":"C","text":"一切为了人民"},{"id":"D","text":"以人民为中心"}],"ans":["D"],"pas":"","rt":"贯彻以人民为中心的发展思想","rb":"我们深入贯彻**以人民为中心**的发展思想，人民群众**获得感、幸福感、安全感**更加充实、更有保障、更可持续。","exp":"“以人民为中心”是发展思想的标准表述，人民至上、为人民服务不能直接搭配“发展思想”。"},{"id":"t2-22","sk":"xigai_16db3bcd786d4141dace9f04","ch":"期中","sec":"单选题","t":"single_choice","stem":"习近平总书记在二十大报告中指出，我们贯彻( )，以坚定的意志品质维护国家主权、安全、发展利益，国家安全得到全面加强，扫黑除恶专项斗争取得阶段性成果，有力应对一系列重大自然灾害，平安中国建设迈向更高水平。","opts":[{"id":"A","text":"总体国家安全观"},{"id":"B","text":"高质量发展"},{"id":"C","text":"一切为了人民"},{"id":"D","text":"以人民为中心"}],"ans":["A"],"pas":"","rt":"贯彻总体国家安全观","rb":"我们贯彻**总体国家安全观**，以坚定的意志品质维护国家**主权、安全、发展利益**，国家安全得到全面加强。","exp":"维护国家主权、安全、发展利益对应总体国家安全观，高质量发展和以人民为中心均不合题意。"},{"id":"t2-23","sk":"xigai_dd84531c78eaa12bdbea9f7d","ch":"期中","sec":"单选题","t":"single_choice","stem":"( )体现了“周虽旧邦，其命维新”“苟日新，日日新，又日新”的变革思想，推动香港进入由乱到治走向由治及兴的新阶段，香港、澳门保持长期稳定发展良好态势。","opts":[{"id":"A","text":"坚持以人民为中心"},{"id":"B","text":"人与自然和谐共生"},{"id":"C","text":"推动构建人类命运共同体"},{"id":"D","text":"全面深化改革"}],"ans":["D"],"pas":"","rt":"全面深化改革推动港澳由治及兴","rb":"**全面深化改革**体现了“周虽旧邦，其命维新”“苟日新，日日新，又日新”的变革思想，推动香港进入**由乱到治**走向由治及兴的新阶段。","exp":"“变革思想”对应全面深化改革，港澳由乱到治、由治及兴是全面深化改革在制度层面的成效体现。"},{"id":"t2-24","sk":"xigai_14343b9b27567ffac15631f5","ch":"期中","sec":"单选题","t":"single_choice","stem":"( )是我们立党立国、兴党兴国的根本指导思想。","opts":[{"id":"A","text":"共产主义"},{"id":"B","text":"马克思主义"},{"id":"C","text":"社会主义"},{"id":"D","text":"毛泽东思想"}],"ans":["B"],"pas":"","rt":"马克思主义是根本指导思想","rb":"**马克思主义**是我们**立党立国、兴党兴国**的根本指导思想。","exp":"根本指导思想固定指马克思主义；共产主义是远大理想，社会主义是制度，不能混用。"},{"id":"t2-25","sk":"xigai_890d7f1ab673693e45c34357","ch":"期中","sec":"单选题","t":"single_choice","stem":"( )，是中国共产党领导的社会主义现代化，既有各国现代化的共同特征，更有基于自己国情的中国特色。","opts":[{"id":"A","text":"中国式现代化"},{"id":"B","text":"社会主义现代化"},{"id":"C","text":"西方现代化"},{"id":"D","text":"资本主义现代化"}],"ans":["A"],"pas":"","rt":"中国式现代化的中国特色","rb":"**中国式现代化**是中国共产党领导的社会主义现代化，既有各国现代化的**共同特征**，更有基于自己国情的**中国特色**。","exp":"注意“共同特征”与“中国特色”并提，中国式现代化是中国共产党领导的社会主义现代化。"},{"id":"t2-26","sk":"xigai_9b2bab39c7e148a96049595e","ch":"期中","sec":"单选题","t":"single_choice","stem":"我国共同富裕是( )","opts":[{"id":"A","text":"仅是人民物质富裕"},{"id":"B","text":"仅是人民精神富裕"},{"id":"C","text":"少数人富裕"},{"id":"D","text":"是全体人民共同富裕，是人民群众物质生活和精神生活都富裕"}],"ans":["D"],"pas":"","rt":"共同富裕是全体人民全面富裕","rb":"我国共同富裕是**全体人民共同富裕**，是人民群众**物质生活**和**精神生活**都富裕。","exp":"共同富裕不是少数人富裕，也不仅是物质或精神单方面富裕，而是全体人民物质精神都富裕。"},{"id":"t2-27","sk":"xigai_f314717c0f46eea9a195d242","ch":"期中","sec":"单选题","t":"single_choice","stem":"习近平总书记在二十大报告中指出，全面建成社会主义现代化强国，总的战略安排是分两步走:从二〇二〇年到二〇三五年基本实现社会主义现代化;从二〇三五年到本世纪中叶把我国建成富强民主文明和谐美丽的社会主义现代化强国。( )是全面建设社会主义现代化国家开局起步的关键时期。","opts":[{"id":"A","text":"未来三年"},{"id":"B","text":"未来五年"},{"id":"C","text":"未来十年"},{"id":"D","text":"未来十五年"}],"ans":["B"],"pas":"","rt":"全面建设现代化开局起步关键期","rb":"全面建成社会主义现代化强国分两步走，**未来五年**是全面建设社会主义现代化国家**开局起步**的关键时期。","exp":"按两步走战略安排，二〇二〇到二〇三五年基本实现现代化，未来五年是开局起步关键期。"},{"id":"t2-28","sk":"xigai_d941eb294023ee714533c01a","ch":"期中","sec":"单选题","t":"single_choice","stem":"( ) 是推动新时代党和国家事业取得历史性成就、发生历史性变革的根本原因，是实现新时代新征程各项目标任务的根本保证。","opts":[{"id":"A","text":"“两个维护”"},{"id":"B","text":"“两个确立”"},{"id":"C","text":"“四个意识”"},{"id":"D","text":"“六个必须”"}],"ans":["B"],"pas":"","rt":"两个确立是根本原因和根本保证","rb":"**“两个确立”**是推动新时代党和国家事业取得历史性成就、发生历史性变革的**根本原因**，是实现新时代新征程各项目标任务的**根本保证**。","exp":"注意“两个确立”与“两个维护”的区别：前者具有决定性意义，后者是实践要求，题干强调根本原因和根本保证。"},{"id":"t2-29","sk":"xigai_86a319b19ff40d39c533d9f2","ch":"期中","sec":"单选题","t":"single_choice","stem":"在马克思列宁主义基本原理同中国具体实际( )的卓越而艰辛的探索中，我们党取得了独创性理论成果和巨大成就，犯过这样那样的错误，经历过严重曲折，这些历程都映证了自己的路要自己走的历史必然性。","opts":[{"id":"A","text":"“第一次结合”"},{"id":"B","text":"“第二次结合”"},{"id":"C","text":"“第三次结合”"},{"id":"D","text":"“第四次结合”"}],"ans":["B"],"pas":"","rt":"马克思主义同中国实际的第二次结合","rb":"在马克思列宁主义基本原理同中国具体实际**“第二次结合”**的卓越而艰辛探索中，我们党取得了独创性理论成果和巨大成就，也经历过严重曲折。","exp":"“第二次结合”对应社会主义建设时期的探索；“第一次结合”指新民主主义革命时期的结合。"},{"id":"t2-30","sk":"xigai_5b29cd4e7a9cb3984cf0b2c9","ch":"期中","sec":"单选题","t":"single_choice","stem":"习近平新时代中国特色社会主义思想汲取中华优秀传统文化所蕴含的丰富哲学思想、人文精神、道德理念和政治智慧，有效激活了中华优秀传统文化的生命力，实现了中华优秀传统文化的( )。","opts":[{"id":"A","text":"可持续发展"},{"id":"B","text":"创造性转化、创新性发展"},{"id":"C","text":"创造性转化"},{"id":"D","text":"创新性发展"}],"ans":["B"],"pas":"","rt":"传统文化创造性转化创新性发展","rb":"习近平新时代中国特色社会主义思想汲取中华优秀传统文化中的哲学思想、人文精神、道德理念和政治智慧，实现了中华优秀传统文化的**创造性转化、创新性发展**。","exp":"“两创”即创造性转化、创新性发展，二者不可只留其一，也不能写成可持续发展。"},{"id":"t2-31","sk":"xigai_b35444c752ba72781f40fbd5","ch":"期中","sec":"单选题","t":"single_choice","stem":"二十大报告指出，全面推进乡村振兴，坚持农业农村优先发展，巩固拓展脱贫攻坚成果，加快建设农业强国，扎实推动乡村产业、人才、文化、生态、组织振兴，全方位夯实粮食安全根基，牢牢守住( )耕地红线，确保中国人的饭碗牢牢端在自己手中。","opts":[{"id":"A","text":"十亿亩"},{"id":"B","text":"二十亿亩"},{"id":"C","text":"十八亿亩"},{"id":"D","text":"十四亿亩"}],"ans":["C"],"pas":"","rt":"守住十八亿亩耕地红线","rb":"全面推进乡村振兴必须坚持农业农村优先发展，全方位夯实粮食安全根基，牢牢守住**十八亿亩耕地红线**，确保**中国人的饭碗牢牢端在自己手中**。","exp":"二十大报告强调全方位夯实粮食安全根基，必须牢牢守住十八亿亩耕地红线。"},{"id":"t2-32","sk":"xigai_433d0e2a695ff4ad1f4558bb","ch":"期中","sec":"单选题","t":"single_choice","stem":"社会主要矛盾变化，我国仍处于并将长期处于社会主义初级阶段的基本国情没有变，我国是世界上( )的地位没有变。","opts":[{"id":"A","text":"最可持续的国家"},{"id":"B","text":"最有发展能力国家"},{"id":"C","text":"最大发达国家"},{"id":"D","text":"最大发展中国家"}],"ans":["D"],"pas":"","rt":"基本国情与国际地位没有变","rb":"社会主要矛盾变化后，我国仍处于并将长期处于社会主义初级阶段的基本国情没有变，我国是**世界上最大发展中国家**的地位没有变。","exp":"社会主要矛盾变化没有改变我国基本国情，也没有改变我国最大发展中国家的国际地位。"},{"id":"t2-33","sk":"xigai_faf61d82ec6c7e1d252c0ea6","ch":"期中","sec":"单选题","t":"single_choice","stem":"中国特色社会主义道路是实现途径，中国特色社会主义理论是行动指南，中国特色社会主义制度是根本保障，中国特色社会主义文化是精神力量，四者统一于中国特色社会主义( )。","opts":[{"id":"A","text":"伟大理论"},{"id":"B","text":"伟大斗争"},{"id":"C","text":"伟大实践"},{"id":"D","text":"伟大征程"}],"ans":["C"],"pas":"","rt":"中国特色社会主义统一于伟大实践","rb":"中国特色社会主义道路是实现途径，理论是行动指南，制度是根本保障，文化是精神力量，四者统一于**中国特色社会主义伟大实践**。","exp":"道路、理论、制度、文化统一于中国特色社会主义伟大实践，不能割裂或抽象理解。"},{"id":"t2-34","sk":"xigai_c4bb50a016f5236fb0aeba95","ch":"期中","sec":"单选题","t":"single_choice","stem":"( )是国家的生命线、人民的幸福线。","opts":[{"id":"A","text":"党的基本方针"},{"id":"B","text":"党的基本路线"},{"id":"C","text":"党的基本理论"},{"id":"D","text":"党的基本思想"}],"ans":["B"],"pas":"","rt":"党的基本路线是生命线幸福线","rb":"**党的基本路线**是国家的生命线、人民的幸福线。","exp":"党的基本路线关系党和国家事业兴衰成败，是国家的生命线、人民的幸福线。"},{"id":"t2-35","sk":"xigai_ddf7a52ffa3d8b0ca6ffdee4","ch":"期中","sec":"单选题","t":"single_choice","stem":"社会主义初级阶段的( )是:领导和团结全国各族人民，以经济建设为中心，坚持四项基本原则，坚持改革开放，自力更生，艰苦创业，为把我国建设成为富强民主文明和谐美丽的社会主义现代化强国而奋斗。","opts":[{"id":"A","text":"基本改革"},{"id":"B","text":"基本思路"},{"id":"C","text":"基本发展"},{"id":"D","text":"基本路线"}],"ans":["D"],"pas":"","rt":"社会主义初级阶段基本路线","rb":"社会主义初级阶段的**基本路线**是：领导和团结全国各族人民，以经济建设为中心，坚持四项基本原则，坚持改革开放，自力更生，艰苦创业，为把我国建设成为富强民主文明和谐美丽的社会主义现代化强国而奋斗。","exp":"基本路线核心是“一个中心、两个基本点”，目标是建设社会主义现代化强国。"},{"id":"t2-36","sk":"xigai_1903718401e08dba6a9214a7","ch":"期中","sec":"单选题","t":"single_choice","stem":"( )对全面深化改革进行了总体擘画，确定了全面深化改革的总目标、战略重点、优先顺序、主攻方向、工作机制、推进方式和时间表、路线图，实现了改革理论和政策的一系列新的重大突破。","opts":[{"id":"A","text":"党的十八届三中全会"},{"id":"B","text":"党的十八届四中全会"},{"id":"C","text":"党的十八届五中全会"},{"id":"D","text":"党的十九届六中全会"}],"ans":["A"],"pas":"","rt":"十八届三中全会擘画改革","rb":"**党的十八届三中全会**对全面深化改革进行了总体擘画，确定了全面深化改革的总目标、战略重点、优先顺序、主攻方向、工作机制、推进方式和时间表、路线图，实现了改革理论和政策的一系列新的重大突破。","exp":"十八届三中全会实现改革理论和政策新突破，开启全面深化改革新征程。"},{"id":"t2-37","sk":"xigai_2314868bc51d51c0323d6739","ch":"期中","sec":"单选题","t":"single_choice","stem":"国家治理体系和治理能力现代化，是一个国家现代化的( )。","opts":[{"id":"A","text":"重要方面"},{"id":"B","text":"重要标准"},{"id":"C","text":"重要方向"},{"id":"D","text":"重要标志"}],"ans":["D"],"pas":"","rt":"国家治理现代化是重要标志","rb":"国家治理体系和治理能力现代化，是一个国家现代化的**重要标志**。","exp":"国家治理体系和治理能力现代化是国家现代化的重要标志，二者相辅相成。"},{"id":"t2-38","sk":"xigai_28047de1401da1f50d7bf0cb","ch":"期中","sec":"单选题","t":"single_choice","stem":"一个国家选择什么样的国家制度和国家治理体系，是由这个国家的历史文化、社会性质、( )决定的。","opts":[{"id":"A","text":"经济发展水平"},{"id":"B","text":"执政发展水平"},{"id":"C","text":"文化发展水平"},{"id":"D","text":"社会发展水平"}],"ans":["A"],"pas":"","rt":"国家制度选择由国情决定","rb":"一个国家选择什么样的国家制度和国家治理体系，是由这个国家的历史文化、社会性质、**经济发展水平**决定的。","exp":"国家制度和国家治理体系由历史文化、社会性质、经济发展水平等国情决定。"},{"id":"t2-39","sk":"xigai_b64f64431d822a3bb9aa7d78","ch":"期中","sec":"单选题","t":"single_choice","stem":"( )是现代化建设的三个重要支点，全面深化改革必须坚持三者的有机统一。","opts":[{"id":"A","text":"改革发展推进"},{"id":"B","text":"改革发展交流"},{"id":"C","text":"改革创新稳定"},{"id":"D","text":"改革发展稳定"}],"ans":["A"],"pas":"","rt":"改革发展稳定三个支点","rb":"**改革发展稳定**是现代化建设的三个重要支点，全面深化改革必须坚持三者有机统一。","exp":"改革发展稳定是现代化建设三个重要支点；改革是动力、发展是目的、稳定是前提。"},{"id":"t2-40","sk":"xigai_1bcada004ee6a2b12088d43d","ch":"期中","sec":"单选题","t":"single_choice","stem":"( )是决定当代中国命运的关键一招，也是决定实现“两个一百年”奋斗目标、实现中华民族伟大复兴的关键一招。","opts":[{"id":"A","text":"改革执行"},{"id":"B","text":"包容开放"},{"id":"C","text":"改革发展"},{"id":"D","text":"改革开放"}],"ans":["D"],"pas":"","rt":"改革开放是关键一招","rb":"**改革开放**是决定当代中国命运的关键一招，也是决定实现“两个一百年”奋斗目标、实现中华民族伟大复兴的关键一招。","exp":"改革开放是决定当代中国命运的关键一招，也是实现中华民族伟大复兴的关键一招。"},{"id":"t2-41","sk":"xigai_21f1ce1bf3d5a08f78627251","ch":"期中","sec":"多选题","t":"multiple_choice","stem":"“两个维护”( )","opts":[{"id":"A","text":"坚决维护习近平总书记党中央的核心、全党的核心地位"},{"id":"B","text":"坚决维护党中央权威和集中统一领导"},{"id":"C","text":"坚决维护习近平同志党中央的核心、全党的核心地位"},{"id":"D","text":"坚决维护习近平新时代中国特色社会主义思想的指导地位"}],"ans":["A","B"],"pas":"","rt":"两个维护的准确内涵","rb":"“两个维护”是指**坚决维护习近平总书记党中央的核心、全党的核心地位**，**坚决维护党中央权威和集中统一领导**。","exp":"两个维护理应完整准确理解，核心是坚决维护党中央权威和集中统一领导。"},{"id":"t2-42","sk":"xigai_a5392f6a52e6a44c14a3d698","ch":"期中","sec":"多选题","t":"multiple_choice","stem":"共同富裕是中国式现代化的重要特征( )","opts":[{"id":"A","text":"追求共同富裕贯穿于中国式现代化道路形成和拓展的历史过程"},{"id":"B","text":"追求共同富裕体现在中国式现代化不断丰富发展的奋斗目标中"},{"id":"C","text":"追求共同富裕明确了走中国式现代化道路的必然要求"},{"id":"D","text":"追求共同富裕彰显中国式现代化道路的深厚文化底蕴"}],"ans":["A","B","C","D"],"pas":"","rt":"共同富裕是中国式现代化特征","rb":"共同富裕是中国式现代化的重要特征：追求共同富裕**贯穿于中国式现代化道路形成和拓展的历史过程**，**体现在中国式现代化不断丰富发展的奋斗目标中**，**明确了走中国式现代化道路的必然要求**，**彰显中国式现代化道路的深厚文化底蕴**。","exp":"共同富裕贯穿中国式现代化道路形成和拓展全过程，并体现在奋斗目标中。"},{"id":"t2-43","sk":"xigai_2e7b1d949d4b0c02257bebe7","ch":"期中","sec":"多选题","t":"multiple_choice","stem":"国家政治体系是一个大系统，包括( )各方面具体的体制机制，涵盖国家机关、政党组织和各种政治主体。在这个大系统中，中国共产党处于统领地位。","opts":[{"id":"A","text":"根本政治制度"},{"id":"B","text":"基本政治制度"},{"id":"C","text":"国家治理"},{"id":"D","text":"国家领导"}],"ans":["A","B","C"],"pas":"","rt":"国家政治体系的构成","rb":"国家政治体系包括**根本政治制度**、**基本政治制度**、**国家治理**各方面具体的体制机制，涵盖国家机关、政党组织和各种政治主体；中国共产党处于统领地位。","exp":"根本政治制度、基本政治制度与国家治理各方面具体体制机制共同构成国家政治体系。"},{"id":"t2-44","sk":"xigai_ff14ee7937f0b235a8d7eae2","ch":"期中","sec":"多选题","t":"multiple_choice","stem":"中国共产党是中国特色社会主义事业的( )，团结带领人民开辟了中国特色社会主义道路，创立了中国特色社会主义理论，创建了中国特色社会主义制度，发展了中国特色社会主义文化。","opts":[{"id":"A","text":"开创者"},{"id":"B","text":"推动者"},{"id":"C","text":"引领者"},{"id":"D","text":"继承者"}],"ans":["A","B","C"],"pas":"","rt":"党是开创者推动者引领者","rb":"中国共产党是中国特色社会主义事业的**开创者**、**推动者**、**引领者**，团结带领人民开辟了中国特色社会主义道路，创立了中国特色社会主义理论，创建了中国特色社会主义制度，发展了中国特色社会主义文化。","exp":"党团结带领人民开辟道路、创立理论、创建制度、发展文化，是事业领导核心。"},{"id":"t2-45","sk":"xigai_389291e5de7f09897359d681","ch":"期中","sec":"多选题","t":"multiple_choice","stem":"党的领导，体现在党的科学理论和正确路线方针政策上，体现在党的执政能力和领导水平上，体现在党的( )，同时也体现在党的严密组织体系和强大组织能力上。","opts":[{"id":"A","text":"政治判断力"},{"id":"B","text":"政治领悟力"},{"id":"C","text":"政治执行力"},{"id":"D","text":"政治公信力"}],"ans":["A","B","C"],"pas":"","rt":"党的领导体现为三种政治能力","rb":"党的领导体现在党的科学理论和正确路线方针政策上，体现在党的执政能力和领导水平上，体现在党的**政治判断力**、**政治领悟力**、**政治执行力**上，同时也体现在党的严密组织体系和强大组织能力上。","exp":"党的领导体现在科学理论、正确路线方针政策、执政能力和领导水平及三种政治能力上。"},{"id":"t2-46","sk":"xigai_9c7480bf927249229b20c2e8","ch":"期中","sec":"多选题","t":"multiple_choice","stem":"2016年10月，党的十八届六中全会正式确立习近平总书记党中央的核心、全党的核心地位，要求全党必须牢固树立“四个意识”，“四个意识”是指( )。","opts":[{"id":"A","text":"政治意识"},{"id":"B","text":"大局意识"},{"id":"C","text":"核心意识"},{"id":"D","text":"看齐意识"}],"ans":["A","B","C","D"],"pas":"","rt":"牢固树立四个意识","rb":"“四个意识”是指**政治意识**、**大局意识**、**核心意识**、**看齐意识**，全党必须牢固树立。","exp":"政治意识、大局意识、核心意识、看齐意识构成四个意识，是全党必须牢固树立的意识。"},{"id":"t2-47","sk":"xigai_5d3bb3f7989f4b896eb11494","ch":"期中","sec":"多选题","t":"multiple_choice","stem":"2016年10月，党的十八届六中全会正式确立习近平总书记党中央的核心、全党的核心地位，要求全党必须牢固树立( )。","opts":[{"id":"A","text":"政治意识"},{"id":"B","text":"大局意识"},{"id":"C","text":"核心意识"},{"id":"D","text":"看齐意识"}],"ans":["A","B","C","D"],"pas":"","rt":"牢固树立四个意识","rb":"党的十八届六中全会正式确立习近平总书记党中央的核心、全党的核心地位，要求全党必须牢固树立**政治意识**、**大局意识**、**核心意识**、**看齐意识**。","exp":"四个意识是一个整体，核心意识是关键，看齐意识最终要落到向党中央看齐上，四个方面缺一不可。"},{"id":"t2-48","sk":"xigai_1e3521e0c48c7e2c98534e18","ch":"期中","sec":"多选题","t":"multiple_choice","stem":"我国有着悠久的历史传统和深厚的文化资源，在漫长的实践中形成了坚持共同的理想信念、价值理念、道德观念，弘扬( )，促进全体人民在思想上精神上紧紧团结在一起的显著优势。","opts":[{"id":"A","text":"中华优秀传统文化"},{"id":"B","text":"革命文化"},{"id":"C","text":"社会主义先进文化"},{"id":"D","text":"外来优秀文化"}],"ans":["A","B","C"],"pas":"","rt":"弘扬三种文化凝聚精神力量","rb":"我国在漫长实践中形成显著优势，即弘扬**中华优秀传统文化**、**革命文化**、**社会主义先进文化**，促进全体人民在思想上精神上紧紧团结在一起。","exp":"三种文化中不包括外来文化，易错点是误选外来优秀文化；三者共同构成文化资源优势。"},{"id":"t2-49","sk":"xigai_a1fbb8b69c8749c8dda3d126","ch":"期中","sec":"多选题","t":"multiple_choice","stem":"一百年前，中国共产党的先驱们创建了中国共产党，形成了( )的伟大建党精神，这是中国共产党的精神之源。","opts":[{"id":"A","text":"坚持真理、坚守理想"},{"id":"B","text":"践行初心、担当使命"},{"id":"C","text":"不怕牺牲、英勇斗争"},{"id":"D","text":"对党忠诚、不负人民"}],"ans":["A","B","C","D"],"pas":"","rt":"伟大建党精神的四句内涵","rb":"中国共产党的先驱们形成伟大建党精神，即**坚持真理、坚守理想**，**践行初心、担当使命**，**不怕牺牲、英勇斗争**，**对党忠诚、不负人民**，这是中国共产党的精神之源。","exp":"伟大建党精神四句三十二字是完整表述，不可遗漏或颠倒，它是党的精神之源。"},{"id":"t2-50","sk":"xigai_03aa85eb253c08f0c8edc1cd","ch":"期中","sec":"多选题","t":"multiple_choice","stem":"在人民民主的共同旗帜下，中国共产党与各民主党派( )","opts":[{"id":"A","text":"长期共存"},{"id":"B","text":"互相监督"},{"id":"C","text":"肝胆相照"},{"id":"D","text":"荣辱与共"}],"ans":["A","B","C","D"],"pas":"","rt":"多党合作十六字方针","rb":"在人民民主的共同旗帜下，中国共产党与各民主党派坚持**长期共存**、**互相监督**、**肝胆相照**、**荣辱与共**。","exp":"十六字方针体现中国共产党同民主党派的亲密关系，是新型政党制度的显著特征。"},{"id":"t2-51","sk":"xigai_99e73c95bedb47a8d493d0c6","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"习近平新时代中国特色社会主义思想，从理论和实践的结合上科学回答了新时代坚持和发展什么样的中国特色社会主义、怎样坚持和发展中国特色社会主义，建设什么样的社会主义现代化强国、怎样建设社会主义现代化强国，( )等重大时代课题，以崭新的思想内容丰富发展了马克思主义，形成了完整的科学体系。","opts":[{"id":"A","text":"新时代坚持和发展什么样的中国社会主义、怎样坚持和发展中国社会主义"},{"id":"B","text":"建设什么样的社会主义现代化国家、怎样建设社会主义现代化国家"},{"id":"C","text":"建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党"},{"id":"D","text":"建设什么样的社会主义国家、怎样建设社会主义现代化强国"}],"ans":["C"],"pas":"材料1\n时代课题是理论创新的驱动力。马克思、恩格斯、列宁等都是通过思考和回答时代课题来推进理论创新的。\n——习近平在经济社会领域专家座谈会上的讲话(2020年8月24日)(请回答51-55题，每题只有一个正确答案)","rt":"三大时代课题之党建课题","rb":"习近平新时代中国特色社会主义思想回答的第三个重大时代课题，是**建设什么样的长期执政的马克思主义政党、怎样建设长期执政的马克思主义政党**。","exp":"三个重大时代课题中，前两个分别是中国特色社会主义和社会主义现代化强国，第三个是长期执政的马克思主义政党。"},{"id":"t2-52","sk":"xigai_e1be4bead39f6da0d551f4b4","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"( )，是改革开放以来我们党全部理论和实践的鲜明主题。","opts":[{"id":"A","text":"坚持和发展中国特色社会主义"},{"id":"B","text":"坚持和发展社会主义思想"},{"id":"C","text":"坚持和发展社会主义建设"},{"id":"D","text":"坚持和发展社会主义体系"}],"ans":["A"],"pas":"材料1\n时代课题是理论创新的驱动力。马克思、恩格斯、列宁等都是通过思考和回答时代课题来推进理论创新的。\n——习近平在经济社会领域专家座谈会上的讲话(2020年8月24日)(请回答51-55题，每题只有一个正确答案)","rt":"改革开放以来的鲜明主题","rb":"**坚持和发展中国特色社会主义**，是改革开放以来我们党全部理论和实践的鲜明主题。","exp":"鲜明主题是坚持和发展中国特色社会主义，其他选项均属表述错误或偷换概念。"},{"id":"t2-53","sk":"xigai_9cb960f7e05a207dc27dcd5f","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"建设什么样的社会主义现代化强国、怎样建设社会主义现代化强国。在党的( )百年目标全面建成小康社会实现之后，我们开启全面建设社会主义现代化国家新征程。","opts":[{"id":"A","text":"第一个"},{"id":"B","text":"第二个"},{"id":"C","text":"第三个"},{"id":"D","text":"第四个"}],"ans":["A"],"pas":"材料1\n时代课题是理论创新的驱动力。马克思、恩格斯、列宁等都是通过思考和回答时代课题来推进理论创新的。\n——习近平在经济社会领域专家座谈会上的讲话(2020年8月24日)(请回答51-55题，每题只有一个正确答案)","rt":"第一个百年目标与新征程","rb":"党的**第一个**百年奋斗目标即全面建成小康社会实现之后，我们开启全面建设社会主义现代化国家新征程。","exp":"第一个百年目标即全面建成小康社会，实现后接续开启第二个百年奋斗目标新征程。"},{"id":"t2-54","sk":"xigai_bd6b386035c5738987e2eb9f","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"中国特色社会主义，讲的是( )问题，社会主义现代化强国，讲的是目标路径问题，长期执政的马克思主义政党，讲的是力量保证问题。","opts":[{"id":"A","text":"前途性质"},{"id":"B","text":"方向性质"},{"id":"C","text":"动力方向"},{"id":"D","text":"旗帜方向"}],"ans":["B"],"pas":"材料1\n时代课题是理论创新的驱动力。马克思、恩格斯、列宁等都是通过思考和回答时代课题来推进理论创新的。\n——习近平在经济社会领域专家座谈会上的讲话(2020年8月24日)(请回答51-55题，每题只有一个正确答案)","rt":"中国特色社会主义回答方向性质","rb":"中国特色社会主义讲的是**方向性质**问题，社会主义现代化强国讲的是目标路径问题，长期执政的马克思主义政党讲的是力量保证问题。","exp":"三者的定位对应关系：方向性质、目标路径、力量保证，考生容易把方向性质误答为前途性质。"},{"id":"t2-55","sk":"xigai_7da5c6a90d6b0223eb14994d","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"中国共产党作为百年大党，如何永葆先进性和纯洁性、永葆青春活力，如何永远得到人民拥护和支持，如何实现长期执政，是我们必须回答好、解决好的一个( )问题。","opts":[{"id":"A","text":"根本性"},{"id":"B","text":"方向性"},{"id":"C","text":"基本性"},{"id":"D","text":"建设性"}],"ans":["A"],"pas":"材料1\n时代课题是理论创新的驱动力。马克思、恩格斯、列宁等都是通过思考和回答时代课题来推进理论创新的。\n——习近平在经济社会领域专家座谈会上的讲话(2020年8月24日)(请回答51-55题，每题只有一个正确答案)","rt":"长期执政是根本性问题","rb":"中国共产党作为百年大党，如何永葆先进性和纯洁性、永葆青春活力，如何永远得到人民拥护和支持，如何实现长期执政，是我们必须回答好、解决好的一个**根本性**问题。","exp":"能否长期执政、永葆先进性纯洁性关系党的生死存亡，属于根本性问题而非一般建设性问题。"},{"id":"t2-56","sk":"xigai_84d0db89e7a93354b66ef133","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"“六个必须坚持”,就是必须坚持人民至上、必须坚持自信自立、必须坚持守正创新、必须坚持问题导向、必须坚持系统观念、必须坚持( )。","opts":[{"id":"A","text":"和而不同"},{"id":"B","text":"美美与共"},{"id":"C","text":"天下一家"},{"id":"D","text":"胸怀天下"}],"ans":["D"],"pas":"材料2\n科学的世界观和方法论是我们研究问题、解决问题的“总钥匙”。\n——习近平在二十届中央政治局第一次集体学习时的讲话(2022年10月25日)(请回答56-60题，每题只有一个正确答案)","rt":"六个必须坚持之胸怀天下","rb":"六个必须坚持就是必须坚持人民至上、必须坚持自信自立、必须坚持守正创新、必须坚持问题导向、必须坚持系统观念、必须坚持**胸怀天下**。","exp":"第六个必须坚持是胸怀天下，容易误选和而不同、美美与共、天下一家等相近表述。"},{"id":"t2-57","sk":"xigai_23a730b2b8c64200bef31bea","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"( )是马克思主义的本质属性，党的理论是来自人民、为了人民、造福人民的理论，人民的创造性实践是理论创新的不竭源泉。","opts":[{"id":"A","text":"人民性"},{"id":"B","text":"公共性"},{"id":"C","text":"普适性"},{"id":"D","text":"创造性"}],"ans":["A"],"pas":"材料2\n科学的世界观和方法论是我们研究问题、解决问题的“总钥匙”。\n——习近平在二十届中央政治局第一次集体学习时的讲话(2022年10月25日)(请回答56-60题，每题只有一个正确答案)","rt":"人民性是马克思主义本质属性","rb":"**人民性**是马克思主义的本质属性，党的理论是来自人民、为了人民、造福人民的理论，人民的创造性实践是理论创新的不竭源泉。","exp":"人民性是马克思主义最鲜明的本质属性，党的理论源于人民、服务人民、造福人民。"},{"id":"t2-58","sk":"xigai_af2d586cdac7ae800e42b156","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"坚持自信自立是内在精神特质，体现了( )和主观能动性的有机结合;党的百年奋斗成功道路是党领导人民独立自主探索开辟出来的，马克思主义的中国篇章是中国共产党人依靠自身力量实践出来的，贯穿其中的一个基本点就是中国的问题必须从中国基本国情出发，由中国人自己来解答。","opts":[{"id":"A","text":"基本规律性"},{"id":"B","text":"客观规律性"},{"id":"C","text":"主观规律性"},{"id":"D","text":"核心规律性"}],"ans":["B"],"pas":"材料2\n科学的世界观和方法论是我们研究问题、解决问题的“总钥匙”。\n——习近平在二十届中央政治局第一次集体学习时的讲话(2022年10月25日)(请回答56-60题，每题只有一个正确答案)","rt":"自信自立体现客观规律性","rb":"坚持自信自立是内在精神特质，体现了**客观规律性**和主观能动性的有机结合，中国的问题必须从中国基本国情出发、由中国人自己来解答。","exp":"自信自立是客观规律性与主观能动性的统一，不是主观规律性，易错点在于混淆两种规律性表述。"},{"id":"t2-59","sk":"xigai_9e832ac976c90ccccab6cc3d","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"坚持系统观念是基本思想和工作方法，体现了辩证唯物主义( )的原理;万事万物是相互联系、相互依存的。","opts":[{"id":"A","text":"普遍联系"},{"id":"B","text":"基本联系"},{"id":"C","text":"内在联系"},{"id":"D","text":"外在联系"}],"ans":["A"],"pas":"材料2\n科学的世界观和方法论是我们研究问题、解决问题的“总钥匙”。\n——习近平在二十届中央政治局第一次集体学习时的讲话(2022年10月25日)(请回答56-60题，每题只有一个正确答案)","rt":"系统观念体现普遍联系原理","rb":"坚持系统观念是基本思想和工作方法，体现了辩证唯物主义**普遍联系**的原理，万事万物是相互联系、相互依存的。","exp":"系统观念以辩证唯物主义普遍联系原理为基础，不能误答为内在联系或外在联系。"},{"id":"t2-60","sk":"xigai_c31fde6a99fb16f1ce3c27bb","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"坚持守正创新是鲜明( )品格，体现了变与不变、继承与发展的内在联系;我们从事的是前无古人的伟大事业，守正才能不迷失方向、不犯颠覆性错误，创新才能把握时代、引领时代。","opts":[{"id":"A","text":"理论"},{"id":"B","text":"实践"},{"id":"C","text":"时代"},{"id":"D","text":"现实"}],"ans":["A"],"pas":"材料2\n科学的世界观和方法论是我们研究问题、解决问题的“总钥匙”。\n——习近平在二十届中央政治局第一次集体学习时的讲话(2022年10月25日)(请回答56-60题，每题只有一个正确答案)","rt":"守正创新是鲜明理论品格","rb":"坚持守正创新是鲜明**理论**品格，体现了变与不变、继承与发展的内在联系，守正才能不迷失方向，创新才能把握时代、引领时代。","exp":"守正创新定位为鲜明理论品格，而非实践品格或时代品格，这是本题的易错辨析点。"},{"id":"t2-61","sk":"xigai_0c76be064dcdaa69fa4d03d6","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"中国特色社会主义之所以是社会主义，而不是其他什么主义，就是因为我们始终坚持( )基本原则，并根据新的时代条件赋予其鲜明的中国特色。","opts":[{"id":"A","text":"资本主义"},{"id":"B","text":"封建主义"},{"id":"C","text":"空想社会主义"},{"id":"D","text":"科学社会主义"}],"ans":["D"],"pas":"材料3\n当代中国的伟大社会变革，不是简单延续我国历史文化的母版，不是简单套用马克思主义经典作家设想的模板，不是其他国家社会主义实践的再版，也不是国外现代化发展的翻版。社会主义并没有定于一尊、一成不变的套路，只有把科学社会主义基本原则同本国具体实际、历史文化传统、时代要求紧密结合起来，在实践中不断探索总结，才能把蓝图变为美好现实。——习近平在纪念马克思诞辰200周年大会上的讲话(2018年5月4日)(请回答61-65，每题只有一个正确答案)","rt":"坚持科学社会主义基本原则","rb":"中国特色社会主义之所以是社会主义而不是其他什么主义，就在于始终坚持**科学社会主义**基本原则，并根据新的时代条件赋予其鲜明的中国特色。","exp":"中国特色社会主义坚持科学社会主义基本原则，而非资本主义、封建主义或空想社会主义。"},{"id":"t2-62","sk":"xigai_c87f53d9f346b43327603ed7","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"社会主义本质论、社会主义初级阶段论、社会主义市场经济论、全过程人民民主、人类命运共同体等，中国特色社会主义写出了科学社会主义的(“ ”)。","opts":[{"id":"A","text":"本国特色"},{"id":"B","text":"民主特色"},{"id":"C","text":"民族特色"},{"id":"D","text":"中国特色"}],"ans":["D"],"pas":"材料3\n当代中国的伟大社会变革，不是简单延续我国历史文化的母版，不是简单套用马克思主义经典作家设想的模板，不是其他国家社会主义实践的再版，也不是国外现代化发展的翻版。社会主义并没有定于一尊、一成不变的套路，只有把科学社会主义基本原则同本国具体实际、历史文化传统、时代要求紧密结合起来，在实践中不断探索总结，才能把蓝图变为美好现实。——习近平在纪念马克思诞辰200周年大会上的讲话(2018年5月4日)(请回答61-65，每题只有一个正确答案)","rt":"写出科学社会主义的中国特色","rb":"社会主义本质论、社会主义初级阶段论、社会主义市场经济论、全过程人民民主、人类命运共同体等，中国特色社会主义写出了科学社会主义的**中国特色**。","exp":"这些理论创新彰显的是中国特色，容易误选民族特色或本国特色，需注意规范表述。"},{"id":"t2-63","sk":"xigai_965f43469cacacb5778604d6","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"中国特色社会主义是中国共产党领导中国人民长期探索、不断坚持、接续发展的结果，根植于中国大地、反映中国人民意愿、( )。","opts":[{"id":"A","text":"适应中国和时代发展进步要求"},{"id":"B","text":"适合中国和时代发展进步要求"},{"id":"C","text":"顺应中国和时代发展进步要求"},{"id":"D","text":"满足中国和时代发展进步要求"}],"ans":["A"],"pas":"材料3\n当代中国的伟大社会变革，不是简单延续我国历史文化的母版，不是简单套用马克思主义经典作家设想的模板，不是其他国家社会主义实践的再版，也不是国外现代化发展的翻版。社会主义并没有定于一尊、一成不变的套路，只有把科学社会主义基本原则同本国具体实际、历史文化传统、时代要求紧密结合起来，在实践中不断探索总结，才能把蓝图变为美好现实。——习近平在纪念马克思诞辰200周年大会上的讲话(2018年5月4日)(请回答61-65，每题只有一个正确答案)","rt":"中国特色社会主义适应时代要求","rb":"中国特色社会主义根植于中国大地、反映中国人民意愿、**适应中国和时代发展进步要求**。","exp":"科学表述用“适应”，强调中国特色社会主义与中国和时代发展进步要求相契合，不可误用适合、顺应或满足。"},{"id":"t2-64","sk":"xigai_feb463192c3d335cd789583b","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"科学社会主义基本原则为中国特色社会主义奠定了( )。","opts":[{"id":"A","text":"思想前提和理论基础"},{"id":"B","text":"思想准备和理论基础"},{"id":"C","text":"思想准备和理论前提"},{"id":"D","text":"实践准备和思想基础"}],"ans":["A"],"pas":"材料3\n当代中国的伟大社会变革，不是简单延续我国历史文化的母版，不是简单套用马克思主义经典作家设想的模板，不是其他国家社会主义实践的再版，也不是国外现代化发展的翻版。社会主义并没有定于一尊、一成不变的套路，只有把科学社会主义基本原则同本国具体实际、历史文化传统、时代要求紧密结合起来，在实践中不断探索总结，才能把蓝图变为美好现实。——习近平在纪念马克思诞辰200周年大会上的讲话(2018年5月4日)(请回答61-65，每题只有一个正确答案)","rt":"科学社会主义奠定思想前提","rb":"科学社会主义基本原则为中国特色社会主义奠定了**思想前提和理论基础**。","exp":"科学社会主义基本原则提供的是思想前提和理论基础，思想准备、理论准备或实践准备等表述均不准确。"},{"id":"t2-65","sk":"xigai_b2f16e9bc722448f594ce44a","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"改革开放以来我们取得一切成绩和进步的根本原因，归结起来就是: 开辟了中国特色社会主义道路，形成了中国特色社会主义理论体系，确立了中国特色社会主义制度，发展了中国特色社会主义( )。","opts":[{"id":"A","text":"文化"},{"id":"B","text":"政治"},{"id":"C","text":"经济"},{"id":"D","text":"生态"}],"ans":["A"],"pas":"材料3\n当代中国的伟大社会变革，不是简单延续我国历史文化的母版，不是简单套用马克思主义经典作家设想的模板，不是其他国家社会主义实践的再版，也不是国外现代化发展的翻版。社会主义并没有定于一尊、一成不变的套路，只有把科学社会主义基本原则同本国具体实际、历史文化传统、时代要求紧密结合起来，在实践中不断探索总结，才能把蓝图变为美好现实。——习近平在纪念马克思诞辰200周年大会上的讲话(2018年5月4日)(请回答61-65，每题只有一个正确答案)","rt":"改革开放根本原因归结为四位一体","rb":"改革开放以来取得一切成绩和进步的根本原因，归结为开辟**中国特色社会主义道路**、形成**中国特色社会主义理论体系**、确立**中国特色社会主义制度**、发展**中国特色社会主义文化**。","exp":"根本原因包括道路、理论体系、制度、文化四个方面，构成中国特色社会主义四位一体，容易漏掉文化。"},{"id":"t2-66","sk":"xigai_680057343de3a02684a6b8b8","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"江山就是人民、人民就是江山。这是由( )决定的。","opts":[{"id":"A","text":"党的性质、路线"},{"id":"B","text":"党的原则、宗旨"},{"id":"C","text":"党的使命、前途"},{"id":"D","text":"党的性质、宗旨"}],"ans":["D"],"pas":"材料4\n江山就是人民、人民就是江山，打江山、守江山，守的是人民的心。中国共产党根基在人民、血脉在人民、力量在人民。\n——习近平在庆祝中国共产党成立100周年大会上的讲话(2021年7月1日)(请回答66-70，每题只有一个正确答案)","rt":"人民江山由党的性质宗旨决定","rb":"江山就是人民、人民就是江山，这是由**党的性质、宗旨**决定的。","exp":"党的性质和宗旨决定其人民立场，人民至上是党的根本价值取向，不能误为路线、原则、使命或前途。"},{"id":"t2-67","sk":"xigai_84b6c5956f1dd3fde0dca30b","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"这一论述深刻揭示了( )之间的辩证关系，闪耀着历史唯物主义的真理光芒，充分说明我国国体、政体的人民性。","opts":[{"id":"A","text":"利益与政权"},{"id":"B","text":"政党与政权"},{"id":"C","text":"国家与政权"},{"id":"D","text":"人民与政权"}],"ans":["D"],"pas":"材料4\n江山就是人民、人民就是江山，打江山、守江山，守的是人民的心。中国共产党根基在人民、血脉在人民、力量在人民。\n——习近平在庆祝中国共产党成立100周年大会上的讲话(2021年7月1日)(请回答66-70，每题只有一个正确答案)","rt":"人民与政权的辩证关系","rb":"该论述深刻揭示了**人民与政权**之间的辩证关系，闪耀着历史唯物主义真理光芒，充分说明我国国体、政体的人民性。","exp":"历史唯物主义强调人民是政权的根基，人民与政权关系体现我国国体、政体的人民性，非政党或国家与政权。"},{"id":"t2-68","sk":"xigai_f831754f5ac15c0d63c6ce59","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"人民是中国共产党执政兴国的最大底气，人民是我们党的( )。","opts":[{"id":"A","text":"生命之根、执政之基、力量之源"},{"id":"B","text":"生命之本、执政之根、力量之源"},{"id":"C","text":"生命之源、执政之基、力量之根"},{"id":"D","text":"生命之源、执政之本、力量之基"}],"ans":["A"],"pas":"材料4\n江山就是人民、人民就是江山，打江山、守江山，守的是人民的心。中国共产党根基在人民、血脉在人民、力量在人民。\n——习近平在庆祝中国共产党成立100周年大会上的讲话(2021年7月1日)(请回答66-70，每题只有一个正确答案)","rt":"人民是生命之根执政之基","rb":"人民是中国共产党执政兴国的最大底气，人民是我们党的**生命之根、执政之基、力量之源**。","exp":"人民是党生存发展的根本，生命之根、执政之基、力量之源三者统一且顺序固定，不能随意替换。"},{"id":"t2-69","sk":"xigai_795ab9be2afaf120df848b5f","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"为民造福是立党为公、执政为民的( )。","opts":[{"id":"A","text":"本质要求"},{"id":"B","text":"重要要求"},{"id":"C","text":"基本要求"},{"id":"D","text":"全部要求"}],"ans":["A"],"pas":"材料4\n江山就是人民、人民就是江山，打江山、守江山，守的是人民的心。中国共产党根基在人民、血脉在人民、力量在人民。\n——习近平在庆祝中国共产党成立100周年大会上的讲话(2021年7月1日)(请回答66-70，每题只有一个正确答案)","rt":"为民造福是本质要求","rb":"为民造福是立党为公、执政为民的**本质要求**。","exp":"为民造福体现党的根本宗旨，是立党为公、执政为民的本质要求，不是重要、基本或全部要求。"},{"id":"t2-70","sk":"xigai_7d9f67ca72b13668755e500b","ch":"期中","sec":"材料理解题","t":"single_choice","stem":"老百姓是地，老百姓是天，老百姓是共产党永远的挂念。对我们这样一个长期执政的政党而言，没有比忘记( )更大的危险。只要我们始终同人民生死相依、休戚与共，人民就会铁心跟党走，党就能长盛不衰。","opts":[{"id":"A","text":"友好协商、实事求是"},{"id":"B","text":"牢记信念、远离群众"},{"id":"C","text":"牢记初心、认真践行"},{"id":"D","text":"初心使命、脱离群众"}],"ans":["D"],"pas":"材料4\n江山就是人民、人民就是江山，打江山、守江山，守的是人民的心。中国共产党根基在人民、血脉在人民、力量在人民。\n——习近平在庆祝中国共产党成立100周年大会上的讲话(2021年7月1日)(请回答66-70，每题只有一个正确答案)","rt":"最大危险是忘初心脱离群众","rb":"对长期执政的党而言，没有比忘记**初心使命、脱离群众**更大的危险；始终同人民生死相依、休戚与共，人民就会铁心跟党走，党就能长盛不衰。","exp":"长期执政最大危险是脱离群众、忘记初心使命，保持同人民血肉联系才能长盛不衰，不可混淆其他表述。"},{"id":"t2-71","sk":"xigai_15f0d6a1e20dca044e0100da","ch":"期中","sec":"组合题","t":"multiple_choice","stem":"共同富裕是中国特色社会主义的本质要求( )","opts":[{"id":"A","text":"共同富裕是全体人民共同富裕"},{"id":"B","text":"是人民群众物质生活和精神生活都富裕"},{"id":"C","text":"不是少数人的富裕"},{"id":"D","text":"也不是整齐划一的平均主义"}],"ans":["A","B","C","D"],"pas":"","rt":"共同富裕的科学内涵","rb":"共同富裕是中国特色社会主义的本质要求，要求实现**全体人民共同富裕**，使人民群众**物质生活和精神生活都富裕**，反对**少数人的富裕**，反对**整齐划一的平均主义**。","exp":"共同富裕兼顾全体人民和物质精神两方面，既不是少数人富裕，也不是整齐划一的平均主义。"},{"id":"t2-73","sk":"xigai_f39eb4beaffade549489a39a","ch":"期中","sec":"组合题","t":"multiple_choice","stem":"关于中国梦的内涵理解正确的是( )。","opts":[{"id":"A","text":"核心内容是国家富强、民族振兴、人民幸福"},{"id":"B","text":"中国梦是国家的梦、民族的梦、归根到底是人民的梦"},{"id":"C","text":"国家富强、民族振兴是人民幸福的基础和保障"},{"id":"D","text":"人民幸福是国家富强、民族振兴的根本出发点和落脚点"}],"ans":["A","B","C","D"],"pas":"","rt":"中国梦的核心内涵","rb":"中国梦的核心内容是**国家富强、民族振兴、人民幸福**；中国梦是国家的梦、民族的梦，归根到底是**人民的梦**；**国家富强、民族振兴**是人民幸福的基础和保障，**人民幸福**是国家富强、民族振兴的根本出发点和落脚点。","exp":"中国梦核心内容是国家富强、民族振兴、人民幸福，国家民族之梦归根到底是人民之梦，人民幸福是落脚点。"},{"id":"t2-74","sk":"xigai_81d97bb62201b9c06de90d08","ch":"期中","sec":"组合题","t":"multiple_choice","stem":"中国梦是( )的梦，与世界各国人民的美好梦想相通。","opts":[{"id":"A","text":"和平"},{"id":"B","text":"发展"},{"id":"C","text":"合作"},{"id":"D","text":"共赢"}],"ans":["A","B","C","D"],"pas":"","rt":"中国梦与世界人民梦想相通","rb":"中国梦是**和平、发展、合作、共赢**的梦，与世界各国人民的美好梦想相通。","exp":"中国梦不仅属于中国，也同世界各国人民美好梦想相通，体现和平、发展、合作、共赢的理念。"},{"id":"t2-75","sk":"xigai_c27c2532870714192c2d729d","ch":"期中","sec":"组合题","t":"multiple_choice","stem":"党是最高政治领导力量，这( )","opts":[{"id":"A","text":"是由我国国家性质和国体政体所决定的"},{"id":"B","text":"是由国家宪法所确立的"},{"id":"C","text":"是经过中国革命、建设、改革伟大实践所检验的"},{"id":"D","text":"具有无可置疑的历史合理性、实践合理性和价值合理性"}],"ans":["A","B","C","D"],"pas":"","rt":"党最高政治领导力量的依据","rb":"党是最高政治领导力量，这是由**我国国家性质和国体政体**决定的，由**国家宪法**确立的，经过**中国革命、建设、改革伟大实践**检验的，具有无可置疑的**历史合理性、实践合理性和价值合理性**。","exp":"党的领导地位由国体政体决定、宪法确立、伟大实践检验，并具有历史、实践和价值三重合理性。"},{"id":"t2-76","sk":"xigai_c8d1e43c3d096836fa24c3e0","ch":"期中","sec":"组合题","t":"multiple_choice","stem":"党是最高政治领导力量，主要体现在( )","opts":[{"id":"A","text":"引领政治方向"},{"id":"B","text":"统领政治体系"},{"id":"C","text":"决断重大事项"},{"id":"D","text":"领导社会治理"}],"ans":["A","B","C","D"],"pas":"","rt":"党最高政治领导力量的体现","rb":"党是最高政治领导力量，主要体现在**引领政治方向**、**统领政治体系**、**决断重大事项**、**领导社会治理**。","exp":"最高政治领导力量体现在引领政治方向、统领政治体系、决断重大事项、领导社会治理四个方面，缺一不可。"},{"id":"t2-77","sk":"xigai_677a5a43a52b1c7ed880a32f","ch":"期中","sec":"组合题","t":"multiple_choice","stem":"关于中国特色社会主义，下面说法正确的有( )。","opts":[{"id":"A","text":"在对中华文明5000多年的传承发展中得来的"},{"id":"B","text":"在新中国成立70多年的持续探索中得来的"},{"id":"C","text":"在中国共产党领导人民进行伟大社会革命100多年的实践中得来的"},{"id":"D","text":"在近代以来中华民族由衰到盛180多年的历史进程中得来的"}],"ans":["A","B","C","D"],"pas":"","rt":"中国特色社会主义的历史来源","rb":"中国特色社会主义是在**中华文明五千多年**传承发展中得来的，是在**新中国成立七十多年**持续探索中得来的，是在**中国共产党领导人民进行伟大社会革命一百多年**实践中得来的，是在**近代以来中华民族由衰到盛一百八十多年**历史进程中得来的。","exp":"四个历史维度说明中国特色社会主义的来源，分别对应中华文明传承、新中国探索、党的社会革命和民族复兴历程。"},{"id":"t2-78","sk":"xigai_d19bd20a8d2e0c9f868e0f25","ch":"期中","sec":"组合题","t":"multiple_choice","stem":"中国特色社会主义坚持科学社会主义基本原则，并赋予其鲜明的中国特色,包括( )。","opts":[{"id":"A","text":"坚持人民代表大会制度的根本政治制度"},{"id":"B","text":"中国共产党领导的多党合作和政治协商制度"},{"id":"C","text":"坚持公有制为主体多种所有制经济共同发展"},{"id":"D","text":"坚持按劳分配为主体多种分配方式并存、坚持社会主义市场经济体制"}],"ans":["A","B","C","D"],"pas":"","rt":"中国特色社会主义的制度特色","rb":"中国特色社会主义坚持科学社会主义基本原则并赋予鲜明中国特色，包括坚持**人民代表大会制度**这一根本政治制度，坚持**中国共产党领导的多党合作和政治协商制度**，坚持**公有制为主体、多种所有制经济共同发展**，坚持**按劳分配为主体、多种分配方式并存**和**社会主义市场经济体制**。","exp":"四个选项分别从根本政治制度、政党制度、所有制结构、分配制度和市场经济体制体现中国特色社会主义的鲜明特色。"},{"id":"t3-1","sk":"xigai_ae945051310affb2ed3c40ab","ch":"作业三","sec":"单选题","t":"single_choice","stem":"2014年9月24日，习近平在纪念孔子诞辰2565周年国际学术研讨会暨国际儒学联合会第五届会员大会开幕会上的讲话中指出，( )特别是思想文化是一个国家、一个民族的灵魂。","opts":[{"id":"A","text":"文明"},{"id":"B","text":"民主"},{"id":"C","text":"社会"},{"id":"D","text":"制度"}],"ans":["A"],"pas":"","rt":"文明是国家和民族的灵魂","rb":"习近平指出，**文明**特别是**思想文化**是一个国家、一个民族的灵魂。","exp":"文明特别是思想文化关乎国家和民族灵魂，不能误选制度、民主或社会，该论断强调文明的精神根基作用。"},{"id":"t3-2","sk":"xigai_d29774e13e3eac0a3df2d6cb","ch":"作业三","sec":"单选题","t":"single_choice","stem":"中国共产党为什么能，中国特色社会主义为什么好，归根到底是马克思主义行，是( )。","opts":[{"id":"A","text":"改革开放行"},{"id":"B","text":"共产主义行"},{"id":"C","text":"封建主义行"},{"id":"D","text":"中国化时代化的马克思主义行"}],"ans":["D"],"pas":"","rt":"中国化时代化的马克思主义行","rb":"中国共产党为什么能、中国特色社会主义为什么好，归根到底是**马克思主义行**，是**中国化时代化的马克思主义行**。","exp":"强调马克思主义行，更强调其中国化时代化成果行；不能只说马克思主义一般原理行。"},{"id":"t3-3","sk":"xigai_7b46c132e3566a8f8b40c8d4","ch":"作业三","sec":"单选题","t":"single_choice","stem":"( )是更基础、更广泛、更深厚的自信，是一个国家、一个民族发展中最基本、最深沉、最持久的力量。","opts":[{"id":"A","text":"文化自信"},{"id":"B","text":"理论自信"},{"id":"C","text":"道路自信"},{"id":"D","text":"学术自信"}],"ans":["A"],"pas":"","rt":"文化自信是最基本力量","rb":"**文化自信**是更基础、更广泛、更深厚的自信，是一个国家、一个民族发展中最基本、最深沉、最持久的力量。","exp":"文化自信在四个自信中更基础更广泛更深厚，是国家和民族发展最基本最深沉最持久的力量。"},{"id":"t3-4","sk":"xigai_ca35d6de44105d78e373e2c9","ch":"作业三","sec":"单选题","t":"single_choice","stem":"党的十九届四中全会第一次明确提出了坚持( )在意识形态领域指导地位的根本制度。","opts":[{"id":"A","text":"资本主义"},{"id":"B","text":"马克思主义"},{"id":"C","text":"封建主义"},{"id":"D","text":"个人主义"}],"ans":["B"],"pas":"","rt":"坚持马克思主义指导地位根本制度","rb":"党的十九届四中全会第一次明确提出坚持**马克思主义**在意识形态领域指导地位的根本制度。","exp":"首次明确为根本制度的是马克思主义在意识形态领域的指导地位，不是其他主义。"},{"id":"t3-5","sk":"xigai_83db1af7ca91728a03414c9a","ch":"作业三","sec":"单选题","t":"single_choice","stem":"2018年5月4日，习近平在纪念马克思诞辰200周年大会上的讲话中指出，今天，我们纪念马克思，是为了向人类历史上最伟大的思想家致敬，也是为了宣示我们对( )的坚定信念。","opts":[{"id":"A","text":"自力更生精神"},{"id":"B","text":"艰苦创业精神"},{"id":"C","text":"改革开放"},{"id":"D","text":"马克思主义科学真理"}],"ans":["D"],"pas":"","rt":"纪念马克思宣示科学真理信念","rb":"纪念马克思，是为了向人类历史上最伟大的思想家致敬，也是为了宣示我们对**马克思主义科学真理**的坚定信念。","exp":"讲话强调纪念马克思旨在致敬思想家并宣示对马克思主义科学真理的坚定信念。"},{"id":"t3-6","sk":"xigai_d54091d944980e6064b00a55","ch":"作业三","sec":"单选题","t":"single_choice","stem":"一个国家的文化软实力，从根本上说，取决于其( )的生命力、凝聚力、感召力。","opts":[{"id":"A","text":"思想文化"},{"id":"B","text":"核心价值观"},{"id":"C","text":"文化体系"},{"id":"D","text":"文化制度"}],"ans":["B"],"pas":"","rt":"核心价值观决定文化软实力","rb":"一个国家的文化软实力，从根本上说，取决于其**核心价值观**的生命力、凝聚力、感召力。","exp":"文化软实力根本取决于核心价值观的生命力、凝聚力和感召力，而非文化形式或制度。"},{"id":"t3-7","sk":"xigai_c7d4871089974bbcfe8d85fe","ch":"作业三","sec":"单选题","t":"single_choice","stem":"2021年12月8日，习近平在中央经济工作会议上的讲话中指出，当年一些拉美国家搞民粹主义，高福利养了一批“懒人”和不劳而获者，结果国家财政不堪重负，落入( )，长期不能自拔。","opts":[{"id":"A","text":"“中高等收入陷阱”"},{"id":"B","text":"“中低等收入陷阱”"},{"id":"C","text":"“中等收入陷阱”"},{"id":"D","text":"“高等收入陷阱”"}],"ans":["C"],"pas":"","rt":"拉美民粹高福利陷入中等收入陷阱","rb":"一些拉美国家搞民粹主义、高福利养懒人，导致财政不堪重负，落入**中等收入陷阱**，长期不能自拔。","exp":"民粹主义和高福利养懒人会使财政不堪重负，导致落入中等收入陷阱而长期难以自拔。"},{"id":"t3-8","sk":"xigai_c3f86c2049ce1e62e00ceaee","ch":"作业三","sec":"单选题","t":"single_choice","stem":"2014年3月7日，习近平在参加( )贵州代表团审议时的讲话中提出“既要绿水青山，也要金山银山;绿水青山就是金山银山”。","opts":[{"id":"A","text":"十一届全国人大二次会议"},{"id":"B","text":"十二届全国人大二次会议"},{"id":"C","text":"十三届全国人大一次会议"},{"id":"D","text":"十三届全国人大二次会议"}],"ans":["B"],"pas":"","rt":"两山理念提出于十二届全国人大二次会议","rb":"习近平在参加**十二届全国人大二次会议**贵州代表团审议时提出，既要绿水青山，也要金山银山；绿水青山就是金山银山。","exp":"两山理念在参加十二届全国人大二次会议贵州代表团审议时提出，注意届次和会议名称。"},{"id":"t3-10","sk":"xigai_499795e90dd799b8e0164292","ch":"作业三","sec":"单选题","t":"single_choice","stem":"2020年8月24日，习近平在经济社会领域专家座谈会上的讲话中指出，( )是理论创新的驱动力。马克思、恩格斯、列宁等都是通过思考和回答时代课题来推进理论创新的。","opts":[{"id":"A","text":"时代课题"},{"id":"B","text":"历史课题"},{"id":"C","text":"世界难题"},{"id":"D","text":"社会难题"}],"ans":["A"],"pas":"","rt":"时代课题是理论创新驱动力","rb":"**时代课题**是理论创新的驱动力，马克思、恩格斯、列宁等都是通过思考和回答时代课题来推进理论创新的。","exp":"理论创新源于对时代课题的思考和回答，不是历史课题、世界难题或社会难题的泛称。"},{"id":"t3-11","sk":"xigai_d34ddfa13588ced08a9905de","ch":"作业三","sec":"单选题","t":"single_choice","stem":"“中国梦”的本质是国家富强、民族振兴、人民幸福，其中“国家富强”具体指( )","opts":[{"id":"A","text":"在全面建成小康社会的基础上，建设富强民主文明和谐美丽的社会主义现代化强国"},{"id":"B","text":"中华民族更加坚强有力地自立于世界民族之林，为人类作出新的更大的贡献"},{"id":"C","text":"坚持以人民为中心，增进人民福祉，促进人的全面发展，实现全体人民共同富裕"},{"id":"D","text":"中华民族团结奋斗的最大公约数和最大同心圆"}],"ans":["A"],"pas":"","rt":"中国梦国家富强的具体内涵","rb":"中国梦的本质是国家富强、民族振兴、人民幸福，其中**国家富强**指在全面建成小康社会的基础上，建设**富强民主文明和谐美丽的社会主义现代化强国**。","exp":"国家富强指向建设富强民主文明和谐美丽的社会主义现代化强国，民族振兴和人民幸福各有侧重。"},{"id":"t3-12","sk":"xigai_df62b2e29ae12048fc701f22","ch":"作业三","sec":"单选题","t":"single_choice","stem":"实现中国梦必须弘扬中国精神，中国精神包括了( )","opts":[{"id":"A","text":"以艰苦创业为核心的民族精神和以改革创新为核心的时代精神"},{"id":"B","text":"以爱国主义为核心的民族精神和以自力更生为核心的时代精神"},{"id":"C","text":"以社会主义为核心的民族精神和以改革创新为核心的时代精神"},{"id":"D","text":"以爱国主义为核心的民族精神和以改革创新为核心的时代精神"}],"ans":["D"],"pas":"","rt":"中国精神的两个核心","rb":"实现中国梦必须弘扬中国精神，中国精神包括以**爱国主义**为核心的民族精神和以**改革创新**为核心的时代精神。","exp":"中国精神以爱国主义为核心的民族精神和以改革创新为核心的时代精神为基本内容，核心不能混淆。"},{"id":"t3-13","sk":"xigai_dddfa1d8f9acea360b865310","ch":"作业三","sec":"单选题","t":"single_choice","stem":"党的( )以后，我们党深刻总结新中国成立以来正反两方面经验，深刻揭示社会主义本质，确立社会主义初级阶段基本路线，明确提出走自己的路、建设中国特色社会主义，科学回答了建设中国特色社会主义的一系列基本问题，成功开创、捍卫和发展了中国特色社会主义。","opts":[{"id":"A","text":"十四届三中全会"},{"id":"B","text":"十三届三中全会"},{"id":"C","text":"十一届三中全会"},{"id":"D","text":"十二届三中全会"}],"ans":["C"],"pas":"","rt":"十一届三中全会开创中国特色社会主义","rb":"党的**十一届三中全会**以后，我们党深刻总结新中国成立以来正反两方面经验，成功开创、捍卫和发展了中国特色社会主义。","exp":"十一届三中全会后，党总结正反经验，揭示社会主义本质，确立初级阶段基本路线，开创中国特色社会主义。"},{"id":"t3-14","sk":"xigai_ed14fa1e32cd8aa4224b6dc8","ch":"作业三","sec":"单选题","t":"single_choice","stem":"中国特色社会主义，既坚持了( )基本原则，又根据时代条件赋予其鲜明的中国特色。这就是说，中国特色社会主义是社会主义，不是别的什么主义。","opts":[{"id":"A","text":"科学社会主义"},{"id":"B","text":"资本主义"},{"id":"C","text":"封建主义"},{"id":"D","text":"达尔文主义"}],"ans":["A"],"pas":"","rt":"中国特色社会主义坚持科学社会主义","rb":"中国特色社会主义既坚持了**科学社会主义**基本原则，又根据时代条件赋予其鲜明中国特色，是社会主义而不是别的什么主义。","exp":"中国特色社会主义的本质是科学社会主义，不能因中国特色而误认为其他主义。"},{"id":"t3-15","sk":"xigai_88dfe39dc2284dae0f3be8a1","ch":"作业三","sec":"单选题","t":"single_choice","stem":"当前，世界百年未有之大变局加速演进，世界之变、时代之变、( )的特征更加明显。","opts":[{"id":"A","text":"主题之变"},{"id":"B","text":"战略之变"},{"id":"C","text":"政策之变"},{"id":"D","text":"历史之变"}],"ans":["D"],"pas":"","rt":"世界之变时代之变历史之变","rb":"当前世界百年未有之大变局加速演进，**世界之变、时代之变、历史之变**的特征更加明显。","exp":"百年变局加速演进表现为世界之变、时代之变、历史之变，三者并列不能漏掉历史之变。"},{"id":"t3-16","sk":"xigai_f80ca3a0ce1c209bc45b7e0a","ch":"作业三","sec":"单选题","t":"single_choice","stem":"( )是党永葆生机活力、走好新的赶考之路的必由之路。","opts":[{"id":"A","text":"加强执政能力"},{"id":"B","text":"全面从严治党"},{"id":"C","text":"强化战略举措"},{"id":"D","text":"增强理论学习"}],"ans":["B"],"pas":"","rt":"全面从严治党是必由之路","rb":"**全面从严治党**是党永葆生机活力、走好新的赶考之路的必由之路。","exp":"全面从严治党关系党永葆生机活力、走好新的赶考之路，是必由之路，不能替换为其他举措。"},{"id":"t3-17","sk":"xigai_f3a7210d92276dd85712157d","ch":"作业三","sec":"单选题","t":"single_choice","stem":"改革开放之初，邓小平同志首先用( )来诠释中国式现代化，明确提出到20世纪末“在中国建立一个小康社会”的奋斗目标。","opts":[{"id":"A","text":"“高质量小康”"},{"id":"B","text":"“低水平小康”"},{"id":"C","text":"“全面小康”"},{"id":"D","text":"“小康”"}],"ans":["D"],"pas":"","rt":"邓小平用小康诠释中国式现代化","rb":"改革开放之初，邓小平首先用**小康**来诠释中国式现代化，明确提出到二十世纪末在中国建立一个小康社会的奋斗目标。","exp":"改革开放初期邓小平用小康诠释中国式现代化，提出二十世纪末建立小康社会的目标。"},{"id":"t3-18","sk":"xigai_52181563e9bec86187fd8596","ch":"作业三","sec":"单选题","t":"single_choice","stem":"我国坚持和发展中国特色社会主义，推动物质文明、政治文明、精神文明、社会文明、生态文明协调发展，成功推进和拓展了中国式现代化，创造了( )。","opts":[{"id":"A","text":"人类文明新形态"},{"id":"B","text":"新奇迹"},{"id":"C","text":"新机遇"},{"id":"D","text":"新景象"}],"ans":["A"],"pas":"","rt":"中国式现代化创造人类文明新形态","rb":"我国坚持和发展中国特色社会主义，推动物质文明、政治文明、精神文明、社会文明、生态文明协调发展，成功推进和拓展中国式现代化，创造了**人类文明新形态**。","exp":"中国式现代化推动五个文明协调发展，创造人类文明新形态，不是简单的新奇迹或新景象。"},{"id":"t3-19","sk":"xigai_62cfec1bcb41b9809aec93f6","ch":"作业三","sec":"单选题","t":"single_choice","stem":"( )是回答和解决当今世界面临的“时代之问”的中国方案，也是给世界人民带来福祉的人间正道。","opts":[{"id":"A","text":"生态命运共同体理念"},{"id":"B","text":"健康命运共同体理念"},{"id":"C","text":"人类命运共同体理念"},{"id":"D","text":"人类文明新形态"}],"ans":["C"],"pas":"","rt":"人类命运共同体理念","rb":"**人类命运共同体理念**是回答和解决当今世界“时代之问”的中国方案，也是给世界人民带来福祉的**人间正道**。","exp":"人类命运共同体理念针对全球性挑战，提供中国方案，区别于生态、健康等具体共同体理念。"},{"id":"t3-21","sk":"xigai_b6e861234847babf9a1ff0ec","ch":"作业三","sec":"单选题","t":"single_choice","stem":"2019年5月15日，习近平在亚洲文明对话大会开幕式上的主旨演讲中指出，( )互鉴应该是对等的、平等的，应该是多元的、多向的，而不应该是强制的、强迫的，不应该是单一的、单向的。我们应该以海纳百川的宽广胸怀打破文化交往的壁垒，以兼收并蓄的态度汲取其他文明的养分，促进亚洲文明在交流互鉴中共同前进。","opts":[{"id":"A","text":"文明交流"},{"id":"B","text":"经济往来"},{"id":"C","text":"民族交流"},{"id":"D","text":"文化交流"}],"ans":["A"],"pas":"","rt":"文明交流互鉴原则","rb":"**文明交流**互鉴应该坚持对等平等、多元多向，摒弃强制强迫、单一单向，以海纳百川胸怀打破文化交往壁垒，以兼收并蓄态度汲取其他文明养分。","exp":"文明交流互鉴强调平等、多元、多向，反对强制、单一和单向，体现海纳百川胸怀。"},{"id":"t3-22","sk":"xigai_1665c2a5a111371a185f5274","ch":"作业三","sec":"单选题","t":"single_choice","stem":"推动构建( )，就是要秉持相互尊重、公平正义、合作共赢，摒弃传统的以强凌弱的丛林法则，走出一条对话而不对抗、结伴而不结盟的国与国交往新路。","opts":[{"id":"A","text":"新型国家关系"},{"id":"B","text":"新型国际关系"},{"id":"C","text":"新型盟友关系"},{"id":"D","text":"新型合作关系"}],"ans":["B"],"pas":"","rt":"推动构建新型国际关系","rb":"推动构建**新型国际关系**，就是要秉持**相互尊重、公平正义、合作共赢**，摒弃传统的以强凌弱的丛林法则，走出一条对话而不对抗、结伴而不结盟的国与国交往新路。","exp":"新型国际关系以相互尊重、公平正义、合作共赢为原则，走对话而不对抗、结伴而不结盟新路。"},{"id":"t3-23","sk":"xigai_d9e9c44e95513b4418ef30d0","ch":"作业三","sec":"单选题","t":"single_choice","stem":"中国必须有自己特色的大国外交。我们要在总结实践经验的基础上，丰富和发展对外工作理念，使我国对外工作有鲜明的( )。","opts":[{"id":"A","text":"中国文化、中国风格、中国气派"},{"id":"B","text":"中国特色、中国品位、中国气派"},{"id":"C","text":"中国特色、中国风格、中国气派"},{"id":"D","text":"中国色彩、中国风格、中国气派"}],"ans":["C"],"pas":"","rt":"中国特色大国外交","rb":"中国必须有自己特色的大国外交，使我国对外工作有鲜明的**中国特色、中国风格、中国气派**。","exp":"对外工作要总结实践经验，丰富发展理念，彰显中国特色、中国风格和中国气派。"},{"id":"t3-24","sk":"xigai_1c00d732bc2ee9d59e3ef990","ch":"作业三","sec":"单选题","t":"single_choice","stem":"党的二十大报告指出，十年来，我们经历了对党和人民事业具有重大现实意义和深远历史意义的三件大事:一是迎来中国共产党成立一百周年，二是中国特色社会主义( )，三是完成脱贫攻坚、全面建成小康社会的历史任务，实现第一个百年奋斗目标。","opts":[{"id":"A","text":"进入新时期"},{"id":"B","text":"进入新时代"},{"id":"C","text":"进入新发展阶段"},{"id":"D","text":"进入新起点"}],"ans":["B"],"pas":"","rt":"十年来三件大事","rb":"党的二十大报告指出，十年来我们经历了三件大事：迎来中国共产党成立一百周年，中国特色社会主义**进入新时代**，完成脱贫攻坚、全面建成小康社会的历史任务并实现第一个百年奋斗目标。","exp":"三件大事包括建党百年、中国特色社会主义进入新时代、完成脱贫攻坚并全面建成小康社会。"},{"id":"t3-25","sk":"xigai_99bf4e61a7af1d55f51b035c","ch":"作业三","sec":"单选题","t":"single_choice","stem":"党的二十大报告指出，我们加快推进科技自立自强，全社会研发经费支出从一万亿元增加到二万八千亿元，居世界第二位，研发人员总量居世界( )。","opts":[{"id":"A","text":"首位"},{"id":"B","text":"第二"},{"id":"C","text":"第三"},{"id":"D","text":"第四"}],"ans":["A"],"pas":"","rt":"研发人员总量居世界首位","rb":"我们加快推进科技自立自强，全社会研发经费支出从一万亿元增加到二万八千亿元，居世界第二位，研发人员总量居世界**首位**。","exp":"研发经费支出居世界第二，研发人员总量居世界首位，体现科技自立自强加快推进。"},{"id":"t3-29","sk":"xigai_58a47712c4822096d421c2d5","ch":"作业三","sec":"单选题","t":"single_choice","stem":"( )是全面建设社会主义现代化国家的首要任务。","opts":[{"id":"A","text":"全面发展"},{"id":"B","text":"高质量发展"},{"id":"C","text":"稳定发展"},{"id":"D","text":"协调发展"}],"ans":["B"],"pas":"","rt":"全面建设社会主义现代化国家首要任务","rb":"**高质量发展**是全面建设社会主义现代化国家的**首要任务**。","exp":"高质量发展是全面建设社会主义现代化国家的首要任务，区别于全面发展、稳定发展和协调发展。"},{"id":"t3-30","sk":"xigai_37ddd307a8500f6460bd64d6","ch":"作业三","sec":"单选题","t":"single_choice","stem":"习近平总书记在二十大报告中指出，建设现代化产业体系，坚持把发展经济的着力点放在( )，推进新型工业化，加快建设制造强国、质量强国、航天强国、交通强国、网络强国、数字中国。","opts":[{"id":"A","text":"网络经济上"},{"id":"B","text":"实体经济上"},{"id":"C","text":"文化产业上"},{"id":"D","text":"数字经经济上"}],"ans":["B"],"pas":"","rt":"着力点放在实体经济上","rb":"建设现代化产业体系，坚持把发展经济的着力点放在**实体经济上**，推进新型工业化，加快建设制造强国、质量强国、航天强国、交通强国、网络强国、数字中国。","exp":"发展经济着力点放在实体经济上，推进新型工业化，建设现代化产业体系。"},{"id":"t3-31","sk":"xigai_575ef88ec00c2b9fe5b0a105","ch":"作业三","sec":"多选题","t":"multiple_choice","stem":"中国特色社会主义“四个自信”是指( )","opts":[{"id":"A","text":"道路自信"},{"id":"B","text":"理论自信"},{"id":"C","text":"制度自信"},{"id":"D","text":"文化自信"}],"ans":["A","B","C","D"],"pas":"","rt":"中国特色社会主义四个自信","rb":"中国特色社会主义“四个自信”是指**道路自信、理论自信、制度自信、文化自信**。","exp":"四个自信包括道路、理论、制度、文化自信，是中国特色社会主义的重要内容。"},{"id":"t3-32","sk":"xigai_d60f94a5544eece52bd722e6","ch":"作业三","sec":"多选题","t":"multiple_choice","stem":"建成社会主义现代化强国的战略安排是( )","opts":[{"id":"A","text":"2035年，基本实现社会主义现代化"},{"id":"B","text":"本世纪中叶，建成富强民主文明和谐美丽的社会主义现代化强国"},{"id":"C","text":"2035年，实现共同富裕"},{"id":"D","text":"本世纪中叶，建成富强民主文明和谐的社会主义现代化强国"}],"ans":["A","B"],"pas":"","rt":"建成社会主义现代化强国战略安排","rb":"建成社会主义现代化强国的战略安排是：到**二〇三五年基本实现社会主义现代化**；到**本世纪中叶建成富强民主文明和谐美丽的社会主义现代化强国**。","exp":"战略安排分两步走，二〇三五年基本实现现代化，本世纪中叶建成富强民主文明和谐美丽强国。"},{"id":"t3-33","sk":"xigai_5d8281b67a1f6e32c077018e","ch":"作业三","sec":"多选题","t":"multiple_choice","stem":"党的领导是全面的，这里的“全面”是指( )","opts":[{"id":"A","text":"领导对象要全面覆盖"},{"id":"B","text":"领导内容要全面"},{"id":"C","text":"领导过程要全面"},{"id":"D","text":"领导方法要全面"}],"ans":["A","B","C","D"],"pas":"","rt":"党的领导全面性内涵","rb":"党的领导是全面的，这里的“全面”是指**领导对象要全面覆盖、领导内容要全面、领导过程要全面、领导方法要全面**。","exp":"党的领导全面性包括对象全覆盖、内容全面、过程全面和方法全面，体现党对一切工作的领导。"},{"id":"t3-34","sk":"xigai_33b26c4c575598ea285946d0","ch":"作业三","sec":"多选题","t":"multiple_choice","stem":"2016年10月，党的十八届六中全会正式确立习近平总书记党中央的核心、全党的核心地位，要求全党必须牢固树立( )","opts":[{"id":"A","text":"政治意识"},{"id":"B","text":"大局意识"},{"id":"C","text":"核心意识"},{"id":"D","text":"看齐意识"}],"ans":["A","B","C","D"],"pas":"","rt":"牢固树立四个意识","rb":"党的十八届六中全会正式确立习近平总书记党中央的核心、全党的核心地位，要求全党必须牢固树立**政治意识、大局意识、核心意识、看齐意识**。","exp":"四个意识即政治意识、大局意识、核心意识、看齐意识，维护党中央权威和集中统一领导。"},{"id":"t3-35","sk":"xigai_8800b1bd2ac1feaf5f9f9e1c","ch":"作业三","sec":"多选题","t":"multiple_choice","stem":"新发展理念主要内容是( )","opts":[{"id":"A","text":"创新发展、协调发展"},{"id":"B","text":"绿色发展、开放发展"},{"id":"C","text":"共享发展"},{"id":"D","text":"可持续发展"}],"ans":["A","B","C"],"pas":"","rt":"新发展理念主要内容","rb":"新发展理念主要内容是**创新、协调、绿色、开放、共享**的发展理念。","exp":"新发展理念包括创新、协调、绿色、开放、共享五个方面，可持续发展不是其规范表述。"},{"id":"t3-36","sk":"xigai_38a18ce861ffec3981ef235d","ch":"作业三","sec":"多选题","t":"multiple_choice","stem":"2021年12月8日，习近平在中央经济工作会议上的讲话中指出，要处理好效率和公平关系，构建( )协调配套的基础性制度安排。","opts":[{"id":"A","text":"初次分配"},{"id":"B","text":"再分配"},{"id":"C","text":"三次分配"},{"id":"D","text":"四次分配"}],"ans":["A","B","C"],"pas":"","rt":"构建分配协调配套制度","rb":"要处理好效率和公平关系，构建**初次分配、再分配、三次分配**协调配套的基础性制度安排。","exp":"分配制度安排包括初次分配、再分配和三次分配，三者协调配套，四次分配不是规范表述。"},{"id":"t3-37","sk":"xigai_86089a577c8d107c97fd7870","ch":"作业三","sec":"多选题","t":"multiple_choice","stem":"三大攻坚战是指( )","opts":[{"id":"A","text":"防范化解重大风险"},{"id":"B","text":"精准脱贫"},{"id":"C","text":"污染防治"},{"id":"D","text":"金融风险"}],"ans":["A","B","C"],"pas":"","rt":"三大攻坚战内容","rb":"三大攻坚战是指**防范化解重大风险、精准脱贫、污染防治**。","exp":"三大攻坚战包括防范化解重大风险、精准脱贫和污染防治，金融风险属于防范化解重大风险内容。"},{"id":"t3-38","sk":"xigai_0f3d1042c9299a625182fb09","ch":"作业三","sec":"多选题","t":"multiple_choice","stem":"2021年10月13日，习近平在中央人大工作会议上的讲话中指出，人民当家作主是社会主义民主政治的本质和核心，发展社会主义民主政治就是( )。","opts":[{"id":"A","text":"要体现人民意志"},{"id":"B","text":"保障人民权益"},{"id":"C","text":"激发人民创造活力"},{"id":"D","text":"用制度体系保证人民当家作主"}],"ans":["A","B","C","D"],"pas":"","rt":"发展社会主义民主政治要求","rb":"人民当家作主是社会主义民主政治的本质和核心，发展社会主义民主政治就是要**体现人民意志、保障人民权益、激发人民创造活力、用制度体系保证人民当家作主**。","exp":"发展社会主义民主政治要体现人民意志、保障权益、激发活力，并用制度体系保证人民当家作主。"},{"id":"t3-39","sk":"xigai_98a6253651a095022731d5dd","ch":"作业三","sec":"多选题","t":"multiple_choice","stem":"宪法是国家根本法，是党和人民意志的集中体现，是国家各种制度和法律法规的总依据，具有最高的法律地位、法律权威、法律效力，在国家和社会生活中具有( )。","opts":[{"id":"A","text":"总括性"},{"id":"B","text":"原则性"},{"id":"C","text":"纲领性"},{"id":"D","text":"方向性"}],"ans":["A","B","C","D"],"pas":"","rt":"宪法地位与作用","rb":"宪法是国家根本法，是党和人民意志的集中体现，是国家各种制度和法律法规的总依据，具有最高的法律地位、法律权威、法律效力，在国家和社会生活中具有**总括性**、**原则性**、**纲领性**、**方向性**。","exp":"宪法具有最高法律地位和效力，总括性、原则性、纲领性、方向性是其重要作用表述。"},{"id":"t3-40","sk":"xigai_2cd783e866c852d5ffcee676","ch":"作业三","sec":"多选题","t":"multiple_choice","stem":"2013年8月19日，习近平在全国宣传思想工作会议上的讲话中指出，一个政权的瓦解往往是从思想领域开始的，( )可能在一夜之间发生，但思想演化是个长期过程。思想防线被攻破了，其他防线就很难守住。","opts":[{"id":"A","text":"政治动荡"},{"id":"B","text":"政权更迭"},{"id":"C","text":"英勇斗争"},{"id":"D","text":"民不聊生"}],"ans":["A","B"],"pas":"","rt":"思想防线与政权安全","rb":"一个政权的瓦解往往是从**思想领域**开始的，**政治动荡**、**政权更迭**可能在一夜之间发生，但思想演化是长期过程；思想防线被攻破，其他防线就很难守住。","exp":"思想领域是政权瓦解先导，政治动荡、政权更迭可突发，但思想演化长期，须守牢思想防线。"},{"id":"t3-41","sk":"xigai_000b5307c2dbe9e06d1d0d3b","ch":"作业三","sec":"判断题","t":"true_false","stem":"改革开放后，我国社会主要矛盾是人民日益增长的物质文化需要同落后的社会生产之间的矛盾。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"改革开放后社会主要矛盾","rb":"改革开放后，我国社会主要矛盾是**人民日益增长的物质文化需要**同**落后的社会生产**之间的矛盾。","exp":"这是改革开放后至新时代前的社会主要矛盾表述；新时代已转化，注意阶段区分。"},{"id":"t3-42","sk":"xigai_121f8e6c5522486f5d7c88fa","ch":"作业三","sec":"判断题","t":"true_false","stem":"习近平在庆祝中国共产党成立100周年大会上的讲话中提出，坚持把马克思主义基本原理同中国具体实际相结合、同中华优秀传统文化相结合。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"马克思主义中国化两个结合","rb":"习近平在庆祝中国共产党成立一百周年大会上提出，坚持把**马克思主义基本原理**同**中国具体实际**相结合、同**中华优秀传统文化**相结合。","exp":"这是对马克思主义中国化规律的深刻总结，“两个结合”拓展了马克思主义中国化时代化路径。"},{"id":"t3-43","sk":"xigai_0c7e0938009974e1acd76af8","ch":"作业三","sec":"判断题","t":"true_false","stem":"毛泽东思想是马克思主义中国化的第一次历史性飞跃( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"毛泽东思想第一次历史性飞跃","rb":"**毛泽东思想**是马克思主义中国化的**第一次历史性飞跃**。","exp":"毛泽东思想实现马克思主义中国化第一次飞跃，注意与后续中国特色社会主义理论体系飞跃相区分。"},{"id":"t3-44","sk":"xigai_26990b2537c50dc6f2089cf1","ch":"作业三","sec":"判断题","t":"true_false","stem":"“两个确立”是指:确立习近平同志党中央的核心、全党的核心地位;确立习近平新时代中国特色社会主义思想的指导地位。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"两个确立核心内容","rb":"**两个确立**是指确立习近平同志**党中央的核心、全党的核心地位**，确立**习近平新时代中国特色社会主义思想**的指导地位。","exp":"两个确立是党在新时代的重大政治成果，对新时代党和国家事业发展具有决定性意义。"},{"id":"t3-45","sk":"xigai_6019eb0e4ec98639eeb86a28","ch":"作业三","sec":"判断题","t":"true_false","stem":"实现中华民族伟大复兴是党百年奋斗的主题。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"百年奋斗主题民族复兴","rb":"**实现中华民族伟大复兴**是党**百年奋斗的主题**。","exp":"党团结带领人民进行的一切奋斗、牺牲和创造，归结起来就是实现中华民族伟大复兴。"},{"id":"t3-46","sk":"xigai_733fdf2a9bd914d4c02877fa","ch":"作业三","sec":"判断题","t":"true_false","stem":"“中国梦”的本质是国家富强、民族振兴、人民幸福。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"中国梦的本质内涵","rb":"**中国梦**的本质是**国家富强**、**民族振兴**、**人民幸福**。","exp":"中国梦把国家、民族、人民三者利益统一起来，易错为仅理解为单一的国家富强。"},{"id":"t3-47","sk":"xigai_5dc69392715c0c52907322a1","ch":"作业三","sec":"判断题","t":"true_false","stem":"1956年4月25日，毛泽东同志在中共中央政治局扩大会议上发表了《论十大关系》的讲话，对适合中国情况的社会主义建设道路进行了初步的探索。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"《论十大关系》初步探索","rb":"一九五六年四月二十五日，毛泽东在中共中央政治局扩大会议上发表**《论十大关系》**讲话，对**适合中国情况的社会主义建设道路**进行初步探索。","exp":"《论十大关系》提出调动一切积极因素等方针，是探索中国社会主义建设道路的重要开端。"},{"id":"t3-48","sk":"xigai_46f3b47f6638a32ccce4b0bc","ch":"作业三","sec":"判断题","t":"true_false","stem":"中国共产党领导是中国特色社会主义最本质的特征，是中国特色社会主义制度的最大优势，党是最高政治领导力量。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["A"],"pas":"","rt":"党的领导最本质特征","rb":"**中国共产党领导**是中国特色社会主义**最本质的特征**，是中国特色社会主义制度**最大优势**，党是**最高政治领导力量**。","exp":"党的领导决定制度性质和方向，三个定位常考，注意“最本质”“最大”“最高”表述。"},{"id":"t3-49","sk":"xigai_5a64f3724c3a7afd1f899363","ch":"作业三","sec":"判断题","t":"true_false","stem":"坚持私有制为主体、多种所有制经济共同发展，坚持按劳分配为主体、多种分配方式并存，实行社会主义市场经济体制。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["B"],"pas":"","rt":"基本经济制度正确表述","rb":"正确表述是坚持**公有制为主体**、**多种所有制经济共同发展**，坚持**按劳分配为主体**、**多种分配方式并存**，实行**社会主义市场经济体制**；不能误说为“私有制为主体”。","exp":"公有制为主体是社会主义经济制度根基，不能误为私有制为主体，余项表述均为正确内容。"},{"id":"t3-50","sk":"xigai_0c6bc005b736ef1a2731cb26","ch":"作业三","sec":"判断题","t":"true_false","stem":"我国实行人民民主专政的政体。( )","opts":[{"id":"A","text":"对"},{"id":"B","text":"错"}],"ans":["B"],"pas":"","rt":"人民民主专政是国体","rb":"我国实行**人民民主专政**的**国体**，**人民代表大会制度**是我国的**政体**；易错说法误将人民民主专政称为政体。","exp":"国体规定国家性质，政体是政权组织形式；人民民主专政是国体，人民代表大会制度是政体。"}]</script>
+<script>
+(() => {
+  const ITEMS = JSON.parse(document.getElementById("bankData").textContent);
+  const BY_ID = Object.fromEntries(ITEMS.map(x => [x.id, x]));
+  const CHAPTERS = ["全部", "作业一", "期中", "作业三"];
+  const TYPE_LABELS = { single_choice: "单选题", multiple_choice: "多选题", true_false: "判断题" };
+  const STORAGE_KEY = "xigai_study_state_v1";
+
+  const defaultState = {
+    theme: window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light",
+    tab: "recite",
+    reciteChapter: "全部",
+    recitePos: {},
+    quizChapter: "全部",
+    quizType: "all",
+    quizRandom: false,
+    quizPos: {},
+    answers: {},
+    wrongIds: []
+  };
+
+  let state = (() => {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+      return { ...defaultState, ...saved, recitePos: { ...(saved.recitePos || {}) }, quizPos: { ...(saved.quizPos || {}) }, answers: { ...(saved.answers || {}) }, wrongIds: Array.isArray(saved.wrongIds) ? saved.wrongIds : [] };
+    } catch { return { ...defaultState }; }
+  })();
+
+  let randomOrderCache = {};
+  let multiDraft = new Set();
+
+  function save() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
+  }
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c]));
+  }
+
+  function renderMdHighlight(s) {
+    const html = esc(s).replace(/\*\*([^*]+)\*\*/g, "<mark>$1</mark>");
+    return html.replace(/\n/g, "<br>");
+  }
+
+  function applyTheme() {
+    document.documentElement.setAttribute("data-theme", state.theme);
+    document.getElementById("themeBtn").textContent = state.theme === "dark" ? "☀️" : "🌙";
+  }
+
+  function getReciteList() {
+    return state.reciteChapter === "全部" ? ITEMS : ITEMS.filter(x => x.ch === state.reciteChapter);
+  }
+
+  function getQuizKey() {
+    return `${state.quizChapter}__${state.quizType}`;
+  }
+
+  function getQuizBaseList() {
+    return ITEMS.filter(x => {
+      if (state.quizChapter !== "全部" && x.ch !== state.quizChapter) return false;
+      if (state.quizType === "wrong") return state.wrongIds.includes(x.id);
+      if (state.quizType !== "all" && x.t !== state.quizType) return false;
+      return true;
+    });
+  }
+
+  function getQuizList() {
+    const list = getQuizBaseList();
+    if (!state.quizRandom) return list;
+    const key = getQuizKey() + "__" + list.length;
+    if (!randomOrderCache[key]) {
+      const ids = list.map(x => x.id);
+      for (let i = ids.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [ids[i], ids[j]] = [ids[j], ids[i]];
+      }
+      randomOrderCache[key] = ids;
+    }
+    const idSet = new Set(list.map(x => x.id));
+    return randomOrderCache[key].filter(id => idSet.has(id)).map(id => BY_ID[id]);
+  }
+
+  function renderChapters(containerId, active, onPick, includeCounts) {
+    const el = document.getElementById(containerId);
+    el.innerHTML = CHAPTERS.map(ch => {
+      const count = ch === "全部" ? ITEMS.length : ITEMS.filter(x => x.ch === ch).length;
+      return `<button class="chip ${active === ch ? "active" : ""}" data-ch="${esc(ch)}" type="button">${esc(ch)}${includeCounts ? ` (${count})` : ""}</button>`;
+    }).join("");
+    el.querySelectorAll("button").forEach(btn => {
+      btn.onclick = () => onPick(btn.dataset.ch);
+    });
+  }
+
+  function renderRecite() {
+    renderChapters("reciteChapters", state.reciteChapter, ch => {
+      state.reciteChapter = ch;
+      save();
+      renderRecite();
+    }, true);
+
+    const list = getReciteList();
+    const key = state.reciteChapter;
+    let idx = state.recitePos[key] || 0;
+    if (idx >= list.length) idx = Math.max(0, list.length - 1);
+    if (idx < 0) idx = 0;
+    state.recitePos[key] = idx;
+
+    const item = list[idx];
+    document.getElementById("reciteStats").textContent = `第 ${idx + 1} / ${list.length} 张`;
+    document.getElementById("reciteProgress").style.width = `${list.length ? ((idx + 1) / list.length) * 100 : 0}%`;
+
+    const card = document.getElementById("reciteCard");
+    if (!item) {
+      card.innerHTML = `<div class="empty-state">当前筛选暂无卡片</div>`;
+    } else {
+      const optsText = item.opts.map(o => `${o.id}. ${o.text}`).join("<br>");
+      card.innerHTML = `
+        <div class="meta-row">
+          <div class="badges">
+            <span class="badge">${esc(item.ch)}</span>
+            <span class="badge sec">${esc(TYPE_LABELS[item.t])}</span>
+            <span class="badge sec">${esc(item.id)}</span>
+          </div>
+          <span class="counter">${idx + 1} / ${list.length}</span>
+        </div>
+        <h2 class="recite-title">${esc(item.rt)}</h2>
+        <div class="recite-body">${renderMdHighlight(item.rb)}</div>
+        <div class="exp-box"><span class="exp-label">考点精析：</span>${esc(item.exp)}</div>
+        <details class="raw-q">
+          <summary>查看原题与选项（答案：${esc(item.ans.join("、"))}）</summary>
+          <div class="raw-body">
+            <div><strong>题干：</strong>${esc(item.stem)}</div>
+            <div style="margin-top:6px">${optsText}</div>
+          </div>
+        </details>`;
+    }
+
+    const prev = document.getElementById("prevBtn");
+    const next = document.getElementById("nextBtn");
+    prev.textContent = "上一张";
+    next.textContent = "下一张";
+    prev.disabled = idx <= 0;
+    next.disabled = idx >= list.length - 1;
+  }
+
+  function renderQuiz() {
+    renderChapters("quizChapters", state.quizChapter, ch => {
+      state.quizChapter = ch;
+      multiDraft.clear();
+      save();
+      renderQuiz();
+    }, false);
+
+    const typeSpecs = [
+      ["all", "全部"],
+      ["single_choice", "单选"],
+      ["multiple_choice", "多选"],
+      ["true_false", "判断"],
+      ["wrong", `错题本 (${state.wrongIds.length})`]
+    ];
+    const typeEl = document.getElementById("quizTypes");
+    typeEl.innerHTML = typeSpecs.map(([k, label]) => {
+      const extra = k === "wrong" ? " warn-chip" : "";
+      return `<button class="chip${extra} ${state.quizType === k ? "active" : ""}" data-type="${k}" type="button">${esc(label)}</button>`;
+    }).join("");
+    typeEl.querySelectorAll("button").forEach(btn => {
+      btn.onclick = () => {
+        state.quizType = btn.dataset.type;
+        multiDraft.clear();
+        save();
+        renderQuiz();
+      };
+    });
+
+    const orderBtn = document.getElementById("orderBtn");
+    orderBtn.textContent = state.quizRandom ? "随机" : "顺序";
+    orderBtn.classList.toggle("active", state.quizRandom);
+
+    const list = getQuizList();
+    const key = getQuizKey();
+    let idx = state.quizPos[key] || 0;
+    if (idx >= list.length) idx = Math.max(0, list.length - 1);
+    if (idx < 0) idx = 0;
+    state.quizPos[key] = idx;
+
+    const answeredInList = list.filter(x => state.answers[x.id]);
+    const correctInList = answeredInList.filter(x => state.answers[x.id].ok);
+    document.getElementById("quizStats").textContent = list.length ? `第 ${idx + 1} / ${list.length} 题 · 已答 ${answeredInList.length}` : "0 / 0 题";
+    document.getElementById("quizAcc").textContent = answeredInList.length ? `正确率 ${Math.round(correctInList.length * 100 / answeredInList.length)}%` : "";
+    document.getElementById("quizProgress").style.width = `${list.length ? ((idx + 1) / list.length) * 100 : 0}%`;
+
+    const card = document.getElementById("quizCard");
+    const item = list[idx];
+    if (!item) {
+      card.innerHTML = state.quizType === "wrong"
+        ? `<div class="empty-state">错题本暂无题目，继续保持！</div>`
+        : `<div class="empty-state">当前筛选暂无题目</div>`;
+    } else {
+      const rec = state.answers[item.id];
+      const isMulti = item.t === "multiple_choice";
+      const passageHtml = item.pas ? `<details class="raw-q" style="margin:0 0 10px"><summary>查看背景材料（点击展开）</summary><div class="passage-box" style="margin-top:6px;margin-bottom:0">${esc(item.pas)}</div></details>` : "";
+
+      const optsHtml = item.opts.map(o => {
+        let cls = "opt-btn";
+        if (rec) {
+          const picked = rec.picked.includes(o.id);
+          const isAns = item.ans.includes(o.id);
+          if (picked && isAns) cls += " correct";
+          else if (picked && !isAns) cls += " wrong";
+          else if (!picked && isAns) cls += isMulti ? " missed" : " correct";
+        } else if (isMulti && multiDraft.has(o.id)) {
+          cls += " selected";
+        }
+        return `<button class="${cls}" data-oid="${esc(o.id)}" type="button"><span class="opt-id">${esc(o.id)}</span><span>${esc(o.text)}</span></button>`;
+      }).join("");
+
+      const submitHtml = (!rec && isMulti)
+        ? `<div class="submit-row"><button class="primary-btn" id="submitMultiBtn" type="button" ${multiDraft.size ? "" : "disabled"}>确认提交</button></div>`
+        : "";
+
+      let fbHtml = "";
+      if (rec) {
+        const removeWrongBtn = state.wrongIds.includes(item.id)
+          ? `<button class="mini-btn" id="removeWrongBtn" type="button">移出错题本</button>` : "";
+        const redoOneBtn = `<button class="mini-btn" id="redoOneBtn" type="button">重做本题</button>`;
+        fbHtml = `<div class="feedback ${rec.ok ? "ok" : "bad"}">
+          <div class="feedback-title">
+            <span>${rec.ok ? "✓ 回答正确" : `✗ 回答错误（你的选择：${esc(rec.picked.join("、"))}）`}</span>
+            <span style="display:flex;gap:6px">${removeWrongBtn}${redoOneBtn}</span>
+          </div>
+          <div><strong>正确答案：</strong>${esc(item.ans.join("、"))}</div>
+          <div style="margin-top:4px"><strong>考点解析：</strong>${esc(item.exp)}</div>
+        </div>`;
+      }
+
+      card.innerHTML = `
+        <div class="meta-row">
+          <div class="badges">
+            <span class="badge">${esc(item.ch)}</span>
+            <span class="badge sec">${esc(TYPE_LABELS[item.t])}</span>
+            <span class="badge sec">${esc(item.id)}</span>
+          </div>
+          <span class="counter">${idx + 1} / ${list.length}</span>
+        </div>
+        ${passageHtml}
+        <p class="stem">${esc(item.stem)}</p>
+        <div class="options">${optsHtml}</div>
+        ${submitHtml}
+        ${fbHtml}`;
+
+      if (!rec) {
+        card.querySelectorAll(".opt-btn").forEach(btn => {
+          btn.onclick = () => {
+            const oid = btn.dataset.oid;
+            if (isMulti) {
+              if (multiDraft.has(oid)) multiDraft.delete(oid);
+              else multiDraft.add(oid);
+              renderQuiz();
+            } else {
+              gradeAnswer(item, [oid]);
+            }
+          };
+        });
+        const submitBtn = document.getElementById("submitMultiBtn");
+        if (submitBtn) {
+          submitBtn.onclick = () => {
+            const picked = item.opts.map(o => o.id).filter(id => multiDraft.has(id));
+            if (picked.length) gradeAnswer(item, picked);
+          };
+        }
+      } else {
+        const redoBtn = document.getElementById("redoOneBtn");
+        if (redoBtn) redoBtn.onclick = () => {
+          delete state.answers[item.id];
+          multiDraft.clear();
+          save();
+          renderQuiz();
+        };
+        const rmBtn = document.getElementById("removeWrongBtn");
+        if (rmBtn) rmBtn.onclick = () => {
+          state.wrongIds = state.wrongIds.filter(id => id !== item.id);
+          save();
+          renderQuiz();
+        };
+      }
+    }
+
+    const prev = document.getElementById("prevBtn");
+    const next = document.getElementById("nextBtn");
+    prev.textContent = "上一题";
+    next.textContent = "下一题";
+    prev.disabled = idx <= 0;
+    next.disabled = idx >= list.length - 1;
+  }
+
+  function gradeAnswer(item, picked) {
+    const pSorted = [...picked].sort().join(",");
+    const aSorted = [...item.ans].sort().join(",");
+    const ok = pSorted === aSorted;
+    state.answers[item.id] = { picked, ok };
+    if (!ok && !state.wrongIds.includes(item.id)) {
+      state.wrongIds.push(item.id);
+    }
+    multiDraft.clear();
+    save();
+    renderQuiz();
+  }
+
+  function render() {
+    applyTheme();
+    const isRecite = state.tab === "recite";
+    document.getElementById("tabReciteBtn").classList.toggle("active", isRecite);
+    document.getElementById("tabQuizBtn").classList.toggle("active", !isRecite);
+    document.getElementById("recitePane").classList.toggle("hidden", !isRecite);
+    document.getElementById("quizPane").classList.toggle("hidden", isRecite);
+    if (isRecite) renderRecite();
+    else renderQuiz();
+  }
+
+  function step(delta) {
+    if (state.tab === "recite") {
+      const list = getReciteList();
+      const key = state.reciteChapter;
+      const cur = state.recitePos[key] || 0;
+      const nxt = Math.max(0, Math.min(list.length - 1, cur + delta));
+      state.recitePos[key] = nxt;
+      save();
+      renderRecite();
+    } else {
+      const list = getQuizList();
+      const key = getQuizKey();
+      const cur = state.quizPos[key] || 0;
+      const nxt = Math.max(0, Math.min(list.length - 1, cur + delta));
+      state.quizPos[key] = nxt;
+      multiDraft.clear();
+      save();
+      renderQuiz();
+    }
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  document.getElementById("tabReciteBtn").onclick = () => { state.tab = "recite"; save(); render(); };
+  document.getElementById("tabQuizBtn").onclick = () => { state.tab = "quiz"; save(); render(); };
+  document.getElementById("themeBtn").onclick = () => { state.theme = state.theme === "dark" ? "light" : "dark"; save(); applyTheme(); };
+  document.getElementById("prevBtn").onclick = () => step(-1);
+  document.getElementById("nextBtn").onclick = () => step(1);
+
+  document.getElementById("reciteJumpBtn").onclick = () => {
+    const list = getReciteList();
+    const val = prompt(`输入要跳转的序号（1 ~ ${list.length}）：`, String((state.recitePos[state.reciteChapter] || 0) + 1));
+    if (val === null) return;
+    const n = parseInt(val, 10);
+    if (Number.isFinite(n) && n >= 1 && n <= list.length) {
+      state.recitePos[state.reciteChapter] = n - 1;
+      save();
+      renderRecite();
+    }
+  };
+
+  document.getElementById("orderBtn").onclick = () => {
+    state.quizRandom = !state.quizRandom;
+    randomOrderCache = {};
+    state.quizPos[getQuizKey()] = 0;
+    multiDraft.clear();
+    save();
+    renderQuiz();
+  };
+
+  document.getElementById("retryWrongBtn").onclick = () => {
+    if (!state.wrongIds.length) {
+      alert("当前错题本为空！");
+      return;
+    }
+    state.quizChapter = "全部";
+    state.quizType = "wrong";
+    state.quizPos[getQuizKey()] = 0;
+    for (const id of state.wrongIds) delete state.answers[id];
+    multiDraft.clear();
+    save();
+    renderQuiz();
+  };
+
+  document.getElementById("resetQuizBtn").onclick = () => {
+    if (!confirm("确定清空所有刷题作答与错题记录吗？")) return;
+    state.answers = {};
+    state.wrongIds = [];
+    state.quizPos = {};
+    multiDraft.clear();
+    save();
+    renderQuiz();
+  };
+
+  document.addEventListener("keydown", e => {
+    if (e.target && ["INPUT", "TEXTAREA"].includes(e.target.tagName)) return;
+    if (e.key === "ArrowLeft") step(-1);
+    else if (e.key === "ArrowRight") step(1);
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

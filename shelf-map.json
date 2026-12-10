@@ -1,0 +1,433 @@
+{
+  "files": {
+    "catalog.json": {
+      "file": "static/58fe1e485afe3c3692cce6e1c20f3633bba261f9ae50a9a7ab3ac340c375bb63.json",
+      "sha256": "58fe1e485afe3c3692cce6e1c20f3633bba261f9ae50a9a7ab3ac340c375bb63",
+      "size": 10666
+    },
+    "downloads/MagicDream-latest.apk": {
+      "asset": "downloads--MagicDream-latest.apk",
+      "sha256": "253c2b87fc236653d0dfc8c44ac1508dbda12117e7745b34d3a049d3db95991c",
+      "size": 28815804,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "downloads/MagicDream-v1.5.7-21.apk": {
+      "asset": "downloads--MagicDream-v1.5.7-21.apk",
+      "sha256": "253c2b87fc236653d0dfc8c44ac1508dbda12117e7745b34d3a049d3db95991c",
+      "size": 28815804,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "downloads/app-version.json": {
+      "file": "static/4ae867242b41c39a0dea898c6e17f7e0772c9bd7e68b35c896bc2f66fc51c721.json",
+      "sha256": "4ae867242b41c39a0dea898c6e17f7e0772c9bd7e68b35c896bc2f66fc51c721",
+      "size": 388
+    },
+    "index.html": {
+      "file": "static/9aa9a51b815b1bcba420e6e391ab5571c7b6ed593121d733e25240a6925ec549.html",
+      "sha256": "9aa9a51b815b1bcba420e6e391ab5571c7b6ed593121d733e25240a6925ec549",
+      "size": 10250
+    },
+    "packs/pharmaceutics_all.mdpack": {
+      "asset": "packs--pharmaceutics_all.mdpack",
+      "sha256": "6a29fd0610c8c6bdc0cd52bfeaeb5ced774e879610124ee2319b403f8676da78",
+      "size": 56077739,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_all.zip": {
+      "asset": "packs--pharmaceutics_all.zip",
+      "sha256": "6a29fd0610c8c6bdc0cd52bfeaeb5ced774e879610124ee2319b403f8676da78",
+      "size": 56077739,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch01.mdpack": {
+      "asset": "packs--pharmaceutics_ch01.mdpack",
+      "sha256": "5987b378e61428a30cba8c5e12a8534e5387c0983a20d97d96fb5deb57e05779",
+      "size": 3417978,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch01.zip": {
+      "asset": "packs--pharmaceutics_ch01.zip",
+      "sha256": "5987b378e61428a30cba8c5e12a8534e5387c0983a20d97d96fb5deb57e05779",
+      "size": 3417978,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch02.mdpack": {
+      "asset": "packs--pharmaceutics_ch02.mdpack",
+      "sha256": "1c90ec9f83f355134a0398458dac51d46ce998740b9968b8f20a9a8e5e787283",
+      "size": 5989816,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch02.zip": {
+      "asset": "packs--pharmaceutics_ch02.zip",
+      "sha256": "1c90ec9f83f355134a0398458dac51d46ce998740b9968b8f20a9a8e5e787283",
+      "size": 5989816,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch03.mdpack": {
+      "asset": "packs--pharmaceutics_ch03.mdpack",
+      "sha256": "87b9ae58ae537502d67ca8b93a987c66a55c42534d3a19d0d6731d0db44d3769",
+      "size": 1961358,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch03.zip": {
+      "asset": "packs--pharmaceutics_ch03.zip",
+      "sha256": "87b9ae58ae537502d67ca8b93a987c66a55c42534d3a19d0d6731d0db44d3769",
+      "size": 1961358,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch04.mdpack": {
+      "asset": "packs--pharmaceutics_ch04.mdpack",
+      "sha256": "2973d6c626219e926464ebc939f93f72f5eff0fca29d72f4f770a217341b78bd",
+      "size": 4845896,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch04.zip": {
+      "asset": "packs--pharmaceutics_ch04.zip",
+      "sha256": "2973d6c626219e926464ebc939f93f72f5eff0fca29d72f4f770a217341b78bd",
+      "size": 4845896,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch05.mdpack": {
+      "asset": "packs--pharmaceutics_ch05.mdpack",
+      "sha256": "52d9df9a0ff3c6e9d4c23ce0ea8dfc5359aec329f78d2f88def7c873784a5bf7",
+      "size": 7224121,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch05.zip": {
+      "asset": "packs--pharmaceutics_ch05.zip",
+      "sha256": "52d9df9a0ff3c6e9d4c23ce0ea8dfc5359aec329f78d2f88def7c873784a5bf7",
+      "size": 7224121,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch06.mdpack": {
+      "asset": "packs--pharmaceutics_ch06.mdpack",
+      "sha256": "bfa0a57966a09ab14a4e58a8a317b20dcb6fb78ceb41ae0be74b77744f6dd21c",
+      "size": 2609946,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch06.zip": {
+      "asset": "packs--pharmaceutics_ch06.zip",
+      "sha256": "bfa0a57966a09ab14a4e58a8a317b20dcb6fb78ceb41ae0be74b77744f6dd21c",
+      "size": 2609946,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch07.mdpack": {
+      "asset": "packs--pharmaceutics_ch07.mdpack",
+      "sha256": "f4206ed235aca8c91ba7435d920ea9f94d2dbe2b011791cb29df07b211f59bf4",
+      "size": 2400076,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch07.zip": {
+      "asset": "packs--pharmaceutics_ch07.zip",
+      "sha256": "f4206ed235aca8c91ba7435d920ea9f94d2dbe2b011791cb29df07b211f59bf4",
+      "size": 2400076,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch08.mdpack": {
+      "asset": "packs--pharmaceutics_ch08.mdpack",
+      "sha256": "7793e5d7a6106dff72840a958762dc8a976d5ca069c984ace2b416b880d792bd",
+      "size": 2449257,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch08.zip": {
+      "asset": "packs--pharmaceutics_ch08.zip",
+      "sha256": "7793e5d7a6106dff72840a958762dc8a976d5ca069c984ace2b416b880d792bd",
+      "size": 2449257,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch09.mdpack": {
+      "asset": "packs--pharmaceutics_ch09.mdpack",
+      "sha256": "89ef042d5721536df44ce401ba12d344198f9427b8e7e6349f485beb5fd32245",
+      "size": 3600855,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch09.zip": {
+      "asset": "packs--pharmaceutics_ch09.zip",
+      "sha256": "89ef042d5721536df44ce401ba12d344198f9427b8e7e6349f485beb5fd32245",
+      "size": 3600855,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch10.mdpack": {
+      "asset": "packs--pharmaceutics_ch10.mdpack",
+      "sha256": "dbb2f0583e4ff16696378860fa674dbb70d910d0d3ded939a0c4d6d5e72a81e7",
+      "size": 2408092,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch10.zip": {
+      "asset": "packs--pharmaceutics_ch10.zip",
+      "sha256": "dbb2f0583e4ff16696378860fa674dbb70d910d0d3ded939a0c4d6d5e72a81e7",
+      "size": 2408092,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch11.mdpack": {
+      "asset": "packs--pharmaceutics_ch11.mdpack",
+      "sha256": "452830d1f1d8beda80ba4332a5faff26c6dd32c97f97ccc4ea8c78f6dfeae81b",
+      "size": 1232858,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch11.zip": {
+      "asset": "packs--pharmaceutics_ch11.zip",
+      "sha256": "452830d1f1d8beda80ba4332a5faff26c6dd32c97f97ccc4ea8c78f6dfeae81b",
+      "size": 1232858,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch12.mdpack": {
+      "asset": "packs--pharmaceutics_ch12.mdpack",
+      "sha256": "3075e9c1ef8775f47c3c2d9a5d63e26dc00f6c6019dec6e16dd52fbdb9440b9e",
+      "size": 4087130,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch12.zip": {
+      "asset": "packs--pharmaceutics_ch12.zip",
+      "sha256": "3075e9c1ef8775f47c3c2d9a5d63e26dc00f6c6019dec6e16dd52fbdb9440b9e",
+      "size": 4087130,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch13.mdpack": {
+      "asset": "packs--pharmaceutics_ch13.mdpack",
+      "sha256": "2be6ad97264a47ee079f84b60da1667d7d46774370aa56da628b7d6671ebbb7c",
+      "size": 987810,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch13.zip": {
+      "asset": "packs--pharmaceutics_ch13.zip",
+      "sha256": "2be6ad97264a47ee079f84b60da1667d7d46774370aa56da628b7d6671ebbb7c",
+      "size": 987810,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch14.mdpack": {
+      "asset": "packs--pharmaceutics_ch14.mdpack",
+      "sha256": "7c16a4372d41d242448f6afb862e6e4984551d13d66f75f168f631400400b414",
+      "size": 1151766,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch14.zip": {
+      "asset": "packs--pharmaceutics_ch14.zip",
+      "sha256": "7c16a4372d41d242448f6afb862e6e4984551d13d66f75f168f631400400b414",
+      "size": 1151766,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch15.mdpack": {
+      "asset": "packs--pharmaceutics_ch15.mdpack",
+      "sha256": "9d6e7f7c8f2f615eb95a6e35586722ea9bcd0091003d222d94ea9430cd1243e2",
+      "size": 1739542,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch15.zip": {
+      "asset": "packs--pharmaceutics_ch15.zip",
+      "sha256": "9d6e7f7c8f2f615eb95a6e35586722ea9bcd0091003d222d94ea9430cd1243e2",
+      "size": 1739542,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch16.mdpack": {
+      "asset": "packs--pharmaceutics_ch16.mdpack",
+      "sha256": "6244ee0225c0c6951240fbea6672ab6ae96cf2c8b45a91ae0ce3bff9fe0c4bdf",
+      "size": 1527106,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch16.zip": {
+      "asset": "packs--pharmaceutics_ch16.zip",
+      "sha256": "6244ee0225c0c6951240fbea6672ab6ae96cf2c8b45a91ae0ce3bff9fe0c4bdf",
+      "size": 1527106,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch17.mdpack": {
+      "asset": "packs--pharmaceutics_ch17.mdpack",
+      "sha256": "adf2700640d893bd8aecbb822553aa05217256478c2f60c0e466806dd5a6e5cf",
+      "size": 1589623,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch17.zip": {
+      "asset": "packs--pharmaceutics_ch17.zip",
+      "sha256": "adf2700640d893bd8aecbb822553aa05217256478c2f60c0e466806dd5a6e5cf",
+      "size": 1589623,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch18.mdpack": {
+      "asset": "packs--pharmaceutics_ch18.mdpack",
+      "sha256": "5c5e0306a39e781b99d26d591e37b285e13e2b936464a3aebb7a990baa647996",
+      "size": 3032802,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch18.zip": {
+      "asset": "packs--pharmaceutics_ch18.zip",
+      "sha256": "5c5e0306a39e781b99d26d591e37b285e13e2b936464a3aebb7a990baa647996",
+      "size": 3032802,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch19.mdpack": {
+      "asset": "packs--pharmaceutics_ch19.mdpack",
+      "sha256": "d460e28d1e9683c08d5178d763902b8bbb262ed10a04e06f37180d9a11f4488f",
+      "size": 3903276,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_ch19.zip": {
+      "asset": "packs--pharmaceutics_ch19.zip",
+      "sha256": "d460e28d1e9683c08d5178d763902b8bbb262ed10a04e06f37180d9a11f4488f",
+      "size": 3903276,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_dual-d0df027441cf05d7e707cf1ea82b73b75c3ae238db29b1f9d98cc7606c8a239b.mdpack": {
+      "asset": "packs--pharmaceutics_dual-d0df027441cf05d7e707cf1ea82b73b75c3ae238db29b1f9d98cc7606c8a239b.mdpack",
+      "sha256": "d0df027441cf05d7e707cf1ea82b73b75c3ae238db29b1f9d98cc7606c8a239b",
+      "size": 56099824,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/pharmaceutics_dual-d0df027441cf05d7e707cf1ea82b73b75c3ae238db29b1f9d98cc7606c8a239b.zip": {
+      "asset": "packs--pharmaceutics_dual-d0df027441cf05d7e707cf1ea82b73b75c3ae238db29b1f9d98cc7606c8a239b.zip",
+      "sha256": "d0df027441cf05d7e707cf1ea82b73b75c3ae238db29b1f9d98cc7606c8a239b",
+      "size": 56099824,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/xigai_quiz.mdpack": {
+      "asset": "packs--xigai_quiz.mdpack",
+      "sha256": "6f703f04882ee97187e565bc2366029530532bd9108e77f44e739c1dfaa4e2b4",
+      "size": 82313,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/xigai_quiz.zip": {
+      "asset": "packs--xigai_quiz.zip",
+      "sha256": "6f703f04882ee97187e565bc2366029530532bd9108e77f44e739c1dfaa4e2b4",
+      "size": 82313,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/xigai_recite.mdpack": {
+      "asset": "packs--xigai_recite.mdpack",
+      "sha256": "92e94eb6443e023677200fe41d67d8a40bcb47707348ccbf50c661a3f05a0ea2",
+      "size": 72793,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "packs/xigai_recite.zip": {
+      "asset": "packs--xigai_recite.zip",
+      "sha256": "92e94eb6443e023677200fe41d67d8a40bcb47707348ccbf50c661a3f05a0ea2",
+      "size": 72793,
+      "tag": "shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc"
+    },
+    "qr/catalog.png": {
+      "file": "static/ecaa067b91fa2543159e64c59dc84dbeb466e4b946a09fbff1e90d693eb16632.png",
+      "sha256": "ecaa067b91fa2543159e64c59dc84dbeb466e4b946a09fbff1e90d693eb16632",
+      "size": 734
+    },
+    "qr/pharmaceutics_all.png": {
+      "file": "static/9cf0083812c33f07ee668a51c219744ed850855fbad4c2cc4f76d5ed3f97bb81.png",
+      "sha256": "9cf0083812c33f07ee668a51c219744ed850855fbad4c2cc4f76d5ed3f97bb81",
+      "size": 870
+    },
+    "qr/pharmaceutics_ch01.png": {
+      "file": "static/05c48a26fa46b4f1c1a5a7ae1326a1661ceb635b3faf01e32198c60afd909eb6.png",
+      "sha256": "05c48a26fa46b4f1c1a5a7ae1326a1661ceb635b3faf01e32198c60afd909eb6",
+      "size": 835
+    },
+    "qr/pharmaceutics_ch02.png": {
+      "file": "static/9b2c082725af00df3451c9861b73504a772c9eceb778111ac56ebb665eccdb79.png",
+      "sha256": "9b2c082725af00df3451c9861b73504a772c9eceb778111ac56ebb665eccdb79",
+      "size": 799
+    },
+    "qr/pharmaceutics_ch03.png": {
+      "file": "static/a2fd0022fb23f1d9a6be7192285ad6f3012b8ceda7360839534f0dae08856b01.png",
+      "sha256": "a2fd0022fb23f1d9a6be7192285ad6f3012b8ceda7360839534f0dae08856b01",
+      "size": 846
+    },
+    "qr/pharmaceutics_ch04.png": {
+      "file": "static/b75ba062a7e9ec2c917b766160e18cf62e9b67554bdeb4521f9e825c286c911d.png",
+      "sha256": "b75ba062a7e9ec2c917b766160e18cf62e9b67554bdeb4521f9e825c286c911d",
+      "size": 832
+    },
+    "qr/pharmaceutics_ch05.png": {
+      "file": "static/47cd6ff75d8ad5bf8017f66a49178edeead7860fc8fd041f10b83578aa10cd9b.png",
+      "sha256": "47cd6ff75d8ad5bf8017f66a49178edeead7860fc8fd041f10b83578aa10cd9b",
+      "size": 875
+    },
+    "qr/pharmaceutics_ch06.png": {
+      "file": "static/68f08bb929cbd82b986f5ab156c433ef4cb8d8e725c6dae614b710fc1f18c14e.png",
+      "sha256": "68f08bb929cbd82b986f5ab156c433ef4cb8d8e725c6dae614b710fc1f18c14e",
+      "size": 862
+    },
+    "qr/pharmaceutics_ch07.png": {
+      "file": "static/3c752b89df3e84295ba477df45268a69111204f556a7b219e4e1cd48ba5aee42.png",
+      "sha256": "3c752b89df3e84295ba477df45268a69111204f556a7b219e4e1cd48ba5aee42",
+      "size": 849
+    },
+    "qr/pharmaceutics_ch08.png": {
+      "file": "static/8a2f6e5aa0613bf149955a62827f3b028585f0e25fcd7e929729ec90ee2a3ceb.png",
+      "sha256": "8a2f6e5aa0613bf149955a62827f3b028585f0e25fcd7e929729ec90ee2a3ceb",
+      "size": 852
+    },
+    "qr/pharmaceutics_ch09.png": {
+      "file": "static/a1bdd54159794204d95eb370412644948e49f7083c6dc2b9566ad3187e097afc.png",
+      "sha256": "a1bdd54159794204d95eb370412644948e49f7083c6dc2b9566ad3187e097afc",
+      "size": 823
+    },
+    "qr/pharmaceutics_ch10.png": {
+      "file": "static/45c195ba6463c517cc798703d4907e98e9458eead42d65fdb9556ae139e9b22f.png",
+      "sha256": "45c195ba6463c517cc798703d4907e98e9458eead42d65fdb9556ae139e9b22f",
+      "size": 811
+    },
+    "qr/pharmaceutics_ch11.png": {
+      "file": "static/c9e0b0e425266a83e6f5956e0837514ccde7661a87a2fcdcaa6746711a0e76ad.png",
+      "sha256": "c9e0b0e425266a83e6f5956e0837514ccde7661a87a2fcdcaa6746711a0e76ad",
+      "size": 857
+    },
+    "qr/pharmaceutics_ch12.png": {
+      "file": "static/3965ae05bc856f35f89238b3a6f8fcd46fc1f5ba59d9bce1c5503869d32c7d03.png",
+      "sha256": "3965ae05bc856f35f89238b3a6f8fcd46fc1f5ba59d9bce1c5503869d32c7d03",
+      "size": 822
+    },
+    "qr/pharmaceutics_ch13.png": {
+      "file": "static/3722439847119338c5b6496a48637615cdd0ff88f40ca98e253834f5cf40f589.png",
+      "sha256": "3722439847119338c5b6496a48637615cdd0ff88f40ca98e253834f5cf40f589",
+      "size": 857
+    },
+    "qr/pharmaceutics_ch14.png": {
+      "file": "static/f9dc1f7cb0ad6e6f1c512edfd04bb04fc7bd66ddbd9523165151ac19ed145237.png",
+      "sha256": "f9dc1f7cb0ad6e6f1c512edfd04bb04fc7bd66ddbd9523165151ac19ed145237",
+      "size": 848
+    },
+    "qr/pharmaceutics_ch15.png": {
+      "file": "static/529520b014a6b1957fc84544c3423e70ae1fdea42dbdc6d1a2d2f01bd7d911be.png",
+      "sha256": "529520b014a6b1957fc84544c3423e70ae1fdea42dbdc6d1a2d2f01bd7d911be",
+      "size": 866
+    },
+    "qr/pharmaceutics_ch16.png": {
+      "file": "static/c015648fff5d6a651a144aff90e5555f14eca5b84c9f360d0bbafa7b4746589e.png",
+      "sha256": "c015648fff5d6a651a144aff90e5555f14eca5b84c9f360d0bbafa7b4746589e",
+      "size": 818
+    },
+    "qr/pharmaceutics_ch17.png": {
+      "file": "static/25b4a81bdf9994953ff59be3e41a1b9e6b2b16513a3ad546455ec1d3b31feac9.png",
+      "sha256": "25b4a81bdf9994953ff59be3e41a1b9e6b2b16513a3ad546455ec1d3b31feac9",
+      "size": 861
+    },
+    "qr/pharmaceutics_ch18.png": {
+      "file": "static/38176e98382ab57cfac9da453a78c926a0d8444068831dc145e8cd6edfd37951.png",
+      "sha256": "38176e98382ab57cfac9da453a78c926a0d8444068831dc145e8cd6edfd37951",
+      "size": 817
+    },
+    "qr/pharmaceutics_ch19.png": {
+      "file": "static/06324ab7446651e6679cf41e48587aac2871a0fdd9f690d047e7942ea44b2faa.png",
+      "sha256": "06324ab7446651e6679cf41e48587aac2871a0fdd9f690d047e7942ea44b2faa",
+      "size": 876
+    },
+    "qr/pharmaceutics_dual-d0df027441cf05d7e707cf1ea82b73b75c3ae238db29b1f9d98cc7606c8a239b.png": {
+      "file": "static/e8bf204ff27ff3f2eca83fb4df6b75b5c8e7c2997980f75b0f172880c6a5e035.png",
+      "sha256": "e8bf204ff27ff3f2eca83fb4df6b75b5c8e7c2997980f75b0f172880c6a5e035",
+      "size": 1609
+    },
+    "qr/xigai_quiz.png": {
+      "file": "static/a26b5887cf22198576875ea3ace5e75e80009cd8ec154e573ed1bd351ed834b0.png",
+      "sha256": "a26b5887cf22198576875ea3ace5e75e80009cd8ec154e573ed1bd351ed834b0",
+      "size": 849
+    },
+    "qr/xigai_recite.png": {
+      "file": "static/324814be2205a7fd49450400d75418c36c9ef9c5b7f0eea504389e43afd1bdce.png",
+      "sha256": "324814be2205a7fd49450400d75418c36c9ef9c5b7f0eea504389e43afd1bdce",
+      "size": 925
+    },
+    "xigai.html": {
+      "file": "static/b981c6f2241f7835836995626638ac7a7edf35b53a065c6528737a0d1b3be061.html",
+      "sha256": "b981c6f2241f7835836995626638ac7a7edf35b53a065c6528737a0d1b3be061",
+      "size": 169926
+    }
+  },
+  "schema": 1
+}

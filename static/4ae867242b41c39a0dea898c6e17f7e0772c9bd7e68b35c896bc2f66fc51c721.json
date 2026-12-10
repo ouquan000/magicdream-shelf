@@ -1,0 +1,9 @@
+{
+  "versionCode": 21,
+  "versionName": "1.5.7",
+  "changelog": "星梦典藏支持 App 更新。\n同步私人密钥存入系统安全存储。",
+  "apkUrl": "https://shelf.ouquansdiary.cn/downloads/MagicDream-v1.5.7-21.apk",
+  "sha256": "253c2b87fc236653d0dfc8c44ac1508dbda12117e7745b34d3a049d3db95991c",
+  "publishedAt": "2026-12-10T16:21:47+08:00",
+  "sizeBytes": 28815804
+}

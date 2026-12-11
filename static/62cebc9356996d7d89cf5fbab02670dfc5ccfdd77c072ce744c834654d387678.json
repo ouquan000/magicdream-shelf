@@ -1,0 +1,15 @@
+{
+  "versionCode": 24,
+  "versionName": "1.5.7",
+  "changelog": "节点独立 FSRS 调度，支持超额精修。\n题目树精准路由至对应的知识枝。\n应用切回前台时保留滚动位置。\n背诵与刷题采用对称进出转场，优化星野与典藏动效。\nWindows 宽屏采用双栏布局。",
+  "apkUrl": "https://shelf.ouquansdiary.cn/downloads/MagicDream-v1.5.7-24.apk",
+  "sizeBytes": 29209240,
+  "sha256": "cfc280d420155de674a4086a7ef5cfb624032495e93ecbacb772ce5f4d21435e",
+  "publishedAt": "2026-12-11T13:30:49+08:00",
+  "windows": {
+    "zipUrl": "downloads/MagicDream-v1.5.7-24-windows-x64.zip",
+    "latestZipUrl": "downloads/MagicDream-latest-windows-x64.zip",
+    "sizeBytes": 14059412,
+    "sha256": "2150c85c4a93a54cd0f789c13d09cdabc6ffbe38727fb0afa0074f5df462b4d7"
+  }
+}

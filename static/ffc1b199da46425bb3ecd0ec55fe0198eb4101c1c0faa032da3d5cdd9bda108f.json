@@ -1,0 +1,15 @@
+{
+  "versionCode": 26,
+  "versionName": "1.5.8",
+  "changelog": "焕新织梦工坊流光皮肤与单槽 B 动效。优化星河滚动入场、章节星核与双树水瓶联动、暗琉璃翻卡及背面带背栏目；修正滚动恢复与新版卡背解析。",
+  "apkUrl": "https://shelf.ouquansdiary.cn/downloads/MagicDream-v1.5.8-26.apk",
+  "sizeBytes": 29467176,
+  "sha256": "1de13b284b545a664d811a3256540a3fac28f9508ad92a1ce39265b9dd1479dd",
+  "publishedAt": "2026-12-14T04:36:06+08:00",
+  "windows": {
+    "zipUrl": "downloads/MagicDream-v1.5.8-26-windows-x64.zip",
+    "latestZipUrl": "downloads/MagicDream-latest-windows-x64.zip",
+    "sizeBytes": 14204383,
+    "sha256": "45e0375121246eb13b918b92f5fbe4f2086350ba01aa1da5696d5eee8898d1a8"
+  }
+}

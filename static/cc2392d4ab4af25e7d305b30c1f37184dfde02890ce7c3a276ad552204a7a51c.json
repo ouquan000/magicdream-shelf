@@ -1,0 +1,15 @@
+{
+  "versionCode": 25,
+  "versionName": "1.5.8",
+  "changelog": "隔离同步记录与课包媒体，防止换服或重导时误用旧数据。\n新增 .mdbackup.zip 整机快照，包含进度、错题和原图，支持校验后原子恢复。恢复后进入本地模式，首次同步前提示历史记录的处理方式。\n优化 60 Hz 下的抽屉滑动，重做织梦工坊暗色界面。\n翻卡舱采用暗琉璃样式，挖空答案默认全遮，揭晓时以果冻动效错峰弹出。\n星野章节卡去灰，背诵树与题目树各有 6 种星核形态，流体沿相反方向运动。\n考前速背正面支持 Markdown 结构图，点击可看原图，多行题干保留换行。",
+  "apkUrl": "https://shelf.ouquansdiary.cn/downloads/MagicDream-v1.5.8-25.apk",
+  "sizeBytes": 29472264,
+  "sha256": "98829a40875caac8147979bd106d364626cb90e1becb89572cb109dc025b68d4",
+  "publishedAt": "2026-12-13T22:31:36+08:00",
+  "windows": {
+    "zipUrl": "downloads/MagicDream-v1.5.8-25-windows-x64.zip",
+    "latestZipUrl": "downloads/MagicDream-latest-windows-x64.zip",
+    "sizeBytes": 14190455,
+    "sha256": "d6fa0c726b8bb53d6ec21e63b9021dd3ab53f8e0b88a4c50f5cdf6e3a24ab3f4"
+  }
+}

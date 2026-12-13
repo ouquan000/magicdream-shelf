@@ -1,9 +1,9 @@
 {
   "files": {
     "catalog.json": {
-      "file": "static/80d5947d7a5796a4d14a20ab0cee2e420119897955f77a3f5482d1a4d181ea10.json",
-      "sha256": "80d5947d7a5796a4d14a20ab0cee2e420119897955f77a3f5482d1a4d181ea10",
-      "size": 12502
+      "file": "static/db29e4beb86c00ba1fdadb5cb6ca92bd250b4b7be95a5bef44cec57569f177f0.json",
+      "sha256": "db29e4beb86c00ba1fdadb5cb6ca92bd250b4b7be95a5bef44cec57569f177f0",
+      "size": 12513
     },
     "downloads/MagicDream-latest-windows-x64.zip": {
       "asset": "downloads--MagicDream-latest-windows-x64.zip",
@@ -104,6 +104,18 @@
       "sha256": "8ce09f69c2ff8ff72baaa3dfacb17e3dc92b0f00539a9e1ac0d84b9486c9731e",
       "size": 8036157,
       "tag": "shelf-e570cdeaa86cc511efb0c501f83690996931b66e33d1945c79fd835e5548add4"
+    },
+    "packs/medicinal_chemistry_dual-8f766c0616ef0164950d4037bf91654df1139c4cbfbeaeaeff2d9d85f3828595.mdpack": {
+      "asset": "packs--medicinal_chemistry_dual-8f766c0616ef0164950d4037bf91654df1139c4cbfbeaeaeff2d9d85f3828595.mdpack",
+      "sha256": "8f766c0616ef0164950d4037bf91654df1139c4cbfbeaeaeff2d9d85f3828595",
+      "size": 8315623,
+      "tag": "shelf-8ac7f0c499adebdf0416f10156c9482c02150465b7258e05a79d5be27885cf7a"
+    },
+    "packs/medicinal_chemistry_dual-8f766c0616ef0164950d4037bf91654df1139c4cbfbeaeaeff2d9d85f3828595.zip": {
+      "asset": "packs--medicinal_chemistry_dual-8f766c0616ef0164950d4037bf91654df1139c4cbfbeaeaeff2d9d85f3828595.zip",
+      "sha256": "8f766c0616ef0164950d4037bf91654df1139c4cbfbeaeaeff2d9d85f3828595",
+      "size": 8315623,
+      "tag": "shelf-8ac7f0c499adebdf0416f10156c9482c02150465b7258e05a79d5be27885cf7a"
     },
     "packs/pharmaceutics_all.mdpack": {
       "asset": "packs--pharmaceutics_all.mdpack",
@@ -395,6 +407,11 @@
       "file": "static/d50a63ee888177cd864c66f32f3dc2eb27eedab414183556ed3b62e44bc4cb32.png",
       "sha256": "d50a63ee888177cd864c66f32f3dc2eb27eedab414183556ed3b62e44bc4cb32",
       "size": 1629
+    },
+    "qr/medicinal_chemistry_dual-8f766c0616ef0164950d4037bf91654df1139c4cbfbeaeaeff2d9d85f3828595.png": {
+      "file": "static/72cceb606b7aae1448861bd2545795cc39d562b6358c08ae62fa3400d5e592b1.png",
+      "sha256": "72cceb606b7aae1448861bd2545795cc39d562b6358c08ae62fa3400d5e592b1",
+      "size": 1625
     },
     "qr/pharmaceutics_all.png": {
       "file": "static/9cf0083812c33f07ee668a51c219744ed850855fbad4c2cc4f76d5ed3f97bb81.png",

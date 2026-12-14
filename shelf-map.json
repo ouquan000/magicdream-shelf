@@ -1,21 +1,21 @@
 {
   "files": {
     "catalog.json": {
-      "file": "static/51237368dcd1e9ead6a726e73e9fb4a0b8cca2901f73a53ffea72624d28815f9.json",
-      "sha256": "51237368dcd1e9ead6a726e73e9fb4a0b8cca2901f73a53ffea72624d28815f9",
-      "size": 12723
+      "file": "static/4d0fd786589a060291789fcff291b2ba3f11b94ff291b094bbe738fc043bacea.json",
+      "sha256": "4d0fd786589a060291789fcff291b2ba3f11b94ff291b094bbe738fc043bacea",
+      "size": 12697
     },
     "downloads/MagicDream-latest-windows-x64.zip": {
       "asset": "downloads--MagicDream-latest-windows-x64.zip",
-      "sha256": "45e0375121246eb13b918b92f5fbe4f2086350ba01aa1da5696d5eee8898d1a8",
-      "size": 14204383,
-      "tag": "shelf-b00fae523847a99e7f504e29f1c04e429e5359d6ca25475d817b20c8cd33991e"
+      "sha256": "00e3c1e257d270bae62c4f78bbf6762c1fc6bc3248aaa5aba40fba854a4fd341",
+      "size": 14140375,
+      "tag": "shelf-9e75ef4dd8a406276f6544701c9806cc13ff5c27a772cde46abfe8acdb56bdea"
     },
     "downloads/MagicDream-latest.apk": {
       "asset": "downloads--MagicDream-latest.apk",
-      "sha256": "1de13b284b545a664d811a3256540a3fac28f9508ad92a1ce39265b9dd1479dd",
-      "size": 29467176,
-      "tag": "shelf-b00fae523847a99e7f504e29f1c04e429e5359d6ca25475d817b20c8cd33991e"
+      "sha256": "9e1f320a17c1e75addee29864b8f23fb91fc8f470a8647d276690fe1ea16828f",
+      "size": 29468012,
+      "tag": "shelf-9e75ef4dd8a406276f6544701c9806cc13ff5c27a772cde46abfe8acdb56bdea"
     },
     "downloads/MagicDream-v1.5.7-21.apk": {
       "asset": "downloads--MagicDream-v1.5.7-21.apk",
@@ -71,15 +71,27 @@
       "size": 29467176,
       "tag": "shelf-b00fae523847a99e7f504e29f1c04e429e5359d6ca25475d817b20c8cd33991e"
     },
+    "downloads/MagicDream-v1.5.8-27-windows-x64.zip": {
+      "asset": "downloads--MagicDream-v1.5.8-27-windows-x64.zip",
+      "sha256": "00e3c1e257d270bae62c4f78bbf6762c1fc6bc3248aaa5aba40fba854a4fd341",
+      "size": 14140375,
+      "tag": "shelf-9e75ef4dd8a406276f6544701c9806cc13ff5c27a772cde46abfe8acdb56bdea"
+    },
+    "downloads/MagicDream-v1.5.8-27.apk": {
+      "asset": "downloads--MagicDream-v1.5.8-27.apk",
+      "sha256": "9e1f320a17c1e75addee29864b8f23fb91fc8f470a8647d276690fe1ea16828f",
+      "size": 29468012,
+      "tag": "shelf-9e75ef4dd8a406276f6544701c9806cc13ff5c27a772cde46abfe8acdb56bdea"
+    },
     "downloads/app-version.json": {
-      "file": "static/ffc1b199da46425bb3ecd0ec55fe0198eb4101c1c0faa032da3d5cdd9bda108f.json",
-      "sha256": "ffc1b199da46425bb3ecd0ec55fe0198eb4101c1c0faa032da3d5cdd9bda108f",
-      "size": 769
+      "file": "static/bc7bcc8a61c87d84f083ceed97bc5941e28c534378094a626cf3f2b5e72a8c53.json",
+      "sha256": "bc7bcc8a61c87d84f083ceed97bc5941e28c534378094a626cf3f2b5e72a8c53",
+      "size": 730
     },
     "index.html": {
-      "file": "static/8e3a845a575ac52959a12804c9c1db1672ce9556542f65ba966b80cf40a2f219.html",
-      "sha256": "8e3a845a575ac52959a12804c9c1db1672ce9556542f65ba966b80cf40a2f219",
-      "size": 14690
+      "file": "static/7806cc30a52ce8d111095d2d836f67252e975f29e8ba40856240c0c49e1e08c1.html",
+      "sha256": "7806cc30a52ce8d111095d2d836f67252e975f29e8ba40856240c0c49e1e08c1",
+      "size": 14814
     },
     "packs/medchem_pilot_ch02_dual.mdpack": {
       "asset": "packs--medchem_pilot_ch02_dual.mdpack",

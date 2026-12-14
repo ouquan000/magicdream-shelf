@@ -1,9 +1,9 @@
 {
   "files": {
     "catalog.json": {
-      "file": "static/ea23f297653b2d004ccf79387393e86178ac9ef5a9a2a25ad9869d6202778b6f.json",
-      "sha256": "ea23f297653b2d004ccf79387393e86178ac9ef5a9a2a25ad9869d6202778b6f",
-      "size": 12868
+      "file": "static/b65509e30e5ca95dc054ea541b39e4db288e86e5950dd7f20134c0ff7bc08d36.json",
+      "sha256": "b65509e30e5ca95dc054ea541b39e4db288e86e5950dd7f20134c0ff7bc08d36",
+      "size": 12884
     },
     "downloads/MagicDream-latest-windows-x64.zip": {
       "asset": "downloads--MagicDream-latest-windows-x64.zip",

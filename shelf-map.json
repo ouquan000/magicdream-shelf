@@ -1,9 +1,9 @@
 {
   "files": {
     "catalog.json": {
-      "file": "static/1c4badba162fcf8853e6175bdfd62960a664118faa7a598844bd2428307d5144.json",
-      "sha256": "1c4badba162fcf8853e6175bdfd62960a664118faa7a598844bd2428307d5144",
-      "size": 12513
+      "file": "static/51237368dcd1e9ead6a726e73e9fb4a0b8cca2901f73a53ffea72624d28815f9.json",
+      "sha256": "51237368dcd1e9ead6a726e73e9fb4a0b8cca2901f73a53ffea72624d28815f9",
+      "size": 12723
     },
     "downloads/MagicDream-latest-windows-x64.zip": {
       "asset": "downloads--MagicDream-latest-windows-x64.zip",
@@ -77,9 +77,21 @@
       "size": 769
     },
     "index.html": {
-      "file": "static/3defb499b9691ad1d61ce90b6f5383869e7de5969df3538e38a93b9159cbdefe.html",
-      "sha256": "3defb499b9691ad1d61ce90b6f5383869e7de5969df3538e38a93b9159cbdefe",
-      "size": 14204
+      "file": "static/8e3a845a575ac52959a12804c9c1db1672ce9556542f65ba966b80cf40a2f219.html",
+      "sha256": "8e3a845a575ac52959a12804c9c1db1672ce9556542f65ba966b80cf40a2f219",
+      "size": 14690
+    },
+    "packs/medchem_pilot_ch02_dual.mdpack": {
+      "asset": "packs--medchem_pilot_ch02_dual.mdpack",
+      "sha256": "d9b129a6907b42b8c1d474e54c08568c25d5c9102ec029d4d9e4d2709d1077a2",
+      "size": 4370078,
+      "tag": "shelf-6da8406c5ee873ab01e9de9045d64d9ed0de4240a294d410a27bacf78f8d19ae"
+    },
+    "packs/medchem_pilot_ch02_dual.zip": {
+      "asset": "packs--medchem_pilot_ch02_dual.zip",
+      "sha256": "d9b129a6907b42b8c1d474e54c08568c25d5c9102ec029d4d9e4d2709d1077a2",
+      "size": 4370078,
+      "tag": "shelf-6da8406c5ee873ab01e9de9045d64d9ed0de4240a294d410a27bacf78f8d19ae"
     },
     "packs/medicinal_chemistry_dual-7ae9eaeb0f621468584b886b5a82220fa6fbe3c72ec90846f0c5a273bcf26c9a.mdpack": {
       "asset": "packs--medicinal_chemistry_dual-7ae9eaeb0f621468584b886b5a82220fa6fbe3c72ec90846f0c5a273bcf26c9a.mdpack",
@@ -397,6 +409,11 @@
       "file": "static/ecaa067b91fa2543159e64c59dc84dbeb466e4b946a09fbff1e90d693eb16632.png",
       "sha256": "ecaa067b91fa2543159e64c59dc84dbeb466e4b946a09fbff1e90d693eb16632",
       "size": 734
+    },
+    "qr/medchem_pilot_ch02_dual.png": {
+      "file": "static/84e2a236eea8d08c716d12c414818718a03f0355d6ac532249d99f8888d66a93.png",
+      "sha256": "84e2a236eea8d08c716d12c414818718a03f0355d6ac532249d99f8888d66a93",
+      "size": 1135
     },
     "qr/medicinal_chemistry_dual-7ae9eaeb0f621468584b886b5a82220fa6fbe3c72ec90846f0c5a273bcf26c9a.png": {
       "file": "static/92fbcb061e7129055d39382d3173384de67ae85408f96caf814ba528b0129e95.png",

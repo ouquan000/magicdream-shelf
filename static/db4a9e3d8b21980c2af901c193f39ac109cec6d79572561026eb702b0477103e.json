@@ -1,0 +1,15 @@
+{
+  "apkUrl": "https://shelf.ouquansdiary.cn/downloads/MagicDream-v1.5.8-28.apk",
+  "changelog": "修复均衡画质下返回前台、收起工坊抽屉或退出学习页后，背诵树背景长时间静止的问题。",
+  "publishedAt": "2026-12-14T22:51:48+08:00",
+  "sha256": "5a7c7076cee11c229ac59780cd9bfc33347e7fc0aa17dfe42b725cf7d70d55f5",
+  "sizeBytes": 29468012,
+  "versionCode": 28,
+  "versionName": "1.5.8",
+  "windows": {
+    "latestZipUrl": "downloads/MagicDream-latest-windows-x64.zip",
+    "sha256": "8de13228156efa8ae65542114da63f5188a4eff35102f25c75512f261b53b640",
+    "sizeBytes": 14140421,
+    "zipUrl": "downloads/MagicDream-v1.5.8-28-windows-x64.zip"
+  }
+}

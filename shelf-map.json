@@ -1,9 +1,9 @@
 {
   "files": {
     "catalog.json": {
-      "file": "static/4d0fd786589a060291789fcff291b2ba3f11b94ff291b094bbe738fc043bacea.json",
-      "sha256": "4d0fd786589a060291789fcff291b2ba3f11b94ff291b094bbe738fc043bacea",
-      "size": 12697
+      "file": "static/3c8ade06a1702404ac7562082cf5b097c440f1b28d9020dcc8241fcc6f84a978.json",
+      "sha256": "3c8ade06a1702404ac7562082cf5b097c440f1b28d9020dcc8241fcc6f84a978",
+      "size": 13743
     },
     "downloads/MagicDream-latest-windows-x64.zip": {
       "asset": "downloads--MagicDream-latest-windows-x64.zip",
@@ -89,9 +89,21 @@
       "size": 730
     },
     "index.html": {
-      "file": "static/7806cc30a52ce8d111095d2d836f67252e975f29e8ba40856240c0c49e1e08c1.html",
-      "sha256": "7806cc30a52ce8d111095d2d836f67252e975f29e8ba40856240c0c49e1e08c1",
-      "size": 14814
+      "file": "static/26387da48c65ea32500c8bc9b67ef6d9e136152cbea5e7b0de003513aed273c8.html",
+      "sha256": "26387da48c65ea32500c8bc9b67ef6d9e136152cbea5e7b0de003513aed273c8",
+      "size": 15570
+    },
+    "packs/medchem_lab_sprint_dual-899a6ddd528b70c5835f163148e6295202cb9cefdd36655cbdeab5c75184efe4.mdpack": {
+      "asset": "packs--medchem_lab_sprint_dual-899a6ddd528b70c5835f163148e6295202cb9cefdd36655cbdeab5c75184efe4.mdpack",
+      "sha256": "899a6ddd528b70c5835f163148e6295202cb9cefdd36655cbdeab5c75184efe4",
+      "size": 368800,
+      "tag": "shelf-8d687668a8be4805a7cafe3743dd955e123473785dddbacacdb693b357af989e"
+    },
+    "packs/medchem_lab_sprint_dual-899a6ddd528b70c5835f163148e6295202cb9cefdd36655cbdeab5c75184efe4.zip": {
+      "asset": "packs--medchem_lab_sprint_dual-899a6ddd528b70c5835f163148e6295202cb9cefdd36655cbdeab5c75184efe4.zip",
+      "sha256": "899a6ddd528b70c5835f163148e6295202cb9cefdd36655cbdeab5c75184efe4",
+      "size": 368800,
+      "tag": "shelf-8d687668a8be4805a7cafe3743dd955e123473785dddbacacdb693b357af989e"
     },
     "packs/medchem_pilot_ch02_dual.mdpack": {
       "asset": "packs--medchem_pilot_ch02_dual.mdpack",
@@ -421,6 +433,11 @@
       "file": "static/ecaa067b91fa2543159e64c59dc84dbeb466e4b946a09fbff1e90d693eb16632.png",
       "sha256": "ecaa067b91fa2543159e64c59dc84dbeb466e4b946a09fbff1e90d693eb16632",
       "size": 734
+    },
+    "qr/medchem_lab_sprint_dual-899a6ddd528b70c5835f163148e6295202cb9cefdd36655cbdeab5c75184efe4.png": {
+      "file": "static/f3cb30f601a983b282d08f5a472d3796a6ec9bc7feafa6d2861dfd148e2ca3d2.png",
+      "sha256": "f3cb30f601a983b282d08f5a472d3796a6ec9bc7feafa6d2861dfd148e2ca3d2",
+      "size": 1694
     },
     "qr/medchem_pilot_ch02_dual.png": {
       "file": "static/84e2a236eea8d08c716d12c414818718a03f0355d6ac532249d99f8888d66a93.png",

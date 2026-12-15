@@ -1,0 +1,17 @@
+{
+  "apkUrl": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29.apk",
+  "changelog": "安装包和课包新增备用下载源。启动时轻提示新版本，典藏红点提醒新课和课包更新，浏览书架后自动消除。",
+  "fallback_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29.apk",
+  "publishedAt": "2026-12-15T08:30:26Z",
+  "sha256": "44eb9ccfc70d83d3ed2b1a2331b0dd672c42560b802510ac16ce49a28233d461",
+  "sizeBytes": 29533548,
+  "versionCode": 29,
+  "versionName": "1.5.8",
+  "windows": {
+    "fallback_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29-windows-x64.zip",
+    "latestZipUrl": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29-windows-x64.zip",
+    "sha256": "8f0fc4e19872a219530ed1d42db9eee1677543eea60f7ecd29213cfccfa3e3b4",
+    "sizeBytes": 14148659,
+    "zipUrl": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29-windows-x64.zip"
+  }
+}

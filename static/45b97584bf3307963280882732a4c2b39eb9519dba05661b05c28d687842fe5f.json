@@ -1,0 +1,92 @@
+{
+  "app_release": {
+    "apkUrl": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29.apk",
+    "changelog": "安装包和课包新增备用下载源。启动时轻提示新版本，典藏红点提醒新课和课包更新，浏览书架后自动消除。",
+    "fallback_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29.apk",
+    "publishedAt": "2026-12-15T08:30:26Z",
+    "sha256": "44eb9ccfc70d83d3ed2b1a2331b0dd672c42560b802510ac16ce49a28233d461",
+    "sizeBytes": 29533548,
+    "versionCode": 29,
+    "versionName": "1.5.8",
+    "windows": {
+      "fallback_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29-windows-x64.zip",
+      "latestZipUrl": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29-windows-x64.zip",
+      "sha256": "8f0fc4e19872a219530ed1d42db9eee1677543eea60f7ecd29213cfccfa3e3b4",
+      "sizeBytes": 14148659,
+      "zipUrl": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29-windows-x64.zip"
+    }
+  },
+  "packs": [
+    {
+      "card_count": 398,
+      "download_url": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-8ccd41930eded0ff5b35e975b35b0396c7e22c718a9006bd1e9d1d111bdfda1d/medicinal_chemistry_dual-7f43946e571b1dd8023e152f4e72ddd6c247aa7f7fb7e70b491c3080bd26baf4.mdpack",
+      "dual_tree": "dual_tree.json",
+      "fallback_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-8ccd41930eded0ff5b35e975b35b0396c7e22c718a9006bd1e9d1d111bdfda1d/medicinal_chemistry_dual-7f43946e571b1dd8023e152f4e72ddd6c247aa7f7fb7e70b491c3080bd26baf4.mdpack",
+      "fallback_zip_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-5e7449836e138dd1a54f6f7f25f0dbc166a8a11b788e008a36bb8b8b838fa42c/packs--medicinal_chemistry_dual-7f43946e571b1dd8023e152f4e72ddd6c247aa7f7fb7e70b491c3080bd26baf4.zip",
+      "format": "mdpack",
+      "id": "medicinal_chemistry_dual",
+      "qr_url": "qr/medicinal_chemistry_dual-7f43946e571b1dd8023e152f4e72ddd6c247aa7f7fb7e70b491c3080bd26baf4.png",
+      "sha256": "7f43946e571b1dd8023e152f4e72ddd6c247aa7f7fb7e70b491c3080bd26baf4",
+      "size_bytes": 44702777,
+      "title": "药物化学 · 全册",
+      "updated_at": 1797256630156,
+      "version": "v3.0 · 12-14"
+    },
+    {
+      "card_count": 313,
+      "download_url": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-2352c2b3e6ebf4228df2a8a3eb708ca6c42b505feb1b374de7358ef0d0467900/pharmaceutics_dual-285ca89b4dca05012b05d4075e06e9cbf057fe22831bbdf91626ed1d4095f572.mdpack",
+      "dual_tree": "dual_tree.json",
+      "fallback_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-2352c2b3e6ebf4228df2a8a3eb708ca6c42b505feb1b374de7358ef0d0467900/pharmaceutics_dual-285ca89b4dca05012b05d4075e06e9cbf057fe22831bbdf91626ed1d4095f572.mdpack",
+      "format": "mdpack",
+      "id": "pharmaceutics_dual",
+      "qr_url": "qr/pharmaceutics_dual-285ca89b4dca05012b05d4075e06e9cbf057fe22831bbdf91626ed1d4095f572.png",
+      "sha256": "285ca89b4dca05012b05d4075e06e9cbf057fe22831bbdf91626ed1d4095f572",
+      "size_bytes": 7836080,
+      "title": "药剂学",
+      "updated_at": 1797527994860,
+      "version": "v2.1 · 12-19"
+    },
+    {
+      "card_count": 172,
+      "download_url": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-8ccd41930eded0ff5b35e975b35b0396c7e22c718a9006bd1e9d1d111bdfda1d/xigai_quiz-6f703f04882ee97187e565bc2366029530532bd9108e77f44e739c1dfaa4e2b4.mdpack",
+      "fallback_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-8ccd41930eded0ff5b35e975b35b0396c7e22c718a9006bd1e9d1d111bdfda1d/xigai_quiz-6f703f04882ee97187e565bc2366029530532bd9108e77f44e739c1dfaa4e2b4.mdpack",
+      "fallback_zip_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc/packs--xigai_quiz.zip",
+      "format": "mdpack",
+      "id": "xigai_quiz",
+      "sha256": "6f703f04882ee97187e565bc2366029530532bd9108e77f44e739c1dfaa4e2b4",
+      "size_bytes": 82313,
+      "title": "《习概 · 客观题刷题库》",
+      "updated_at": 1796575038919,
+      "version": "v1.0 · 12-07"
+    },
+    {
+      "card_count": 172,
+      "download_url": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-8ccd41930eded0ff5b35e975b35b0396c7e22c718a9006bd1e9d1d111bdfda1d/xigai_recite-92e94eb6443e023677200fe41d67d8a40bcb47707348ccbf50c661a3f05a0ea2.mdpack",
+      "fallback_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-8ccd41930eded0ff5b35e975b35b0396c7e22c718a9006bd1e9d1d111bdfda1d/xigai_recite-92e94eb6443e023677200fe41d67d8a40bcb47707348ccbf50c661a3f05a0ea2.mdpack",
+      "fallback_zip_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-ab02368fa49ad91dd1613e645912221dc00ab4300bf1a22e709bf6355c02f7dc/packs--xigai_recite.zip",
+      "format": "mdpack",
+      "id": "xigai_recite",
+      "sha256": "92e94eb6443e023677200fe41d67d8a40bcb47707348ccbf50c661a3f05a0ea2",
+      "size_bytes": 72793,
+      "title": "《习概 · 考前速背版》",
+      "updated_at": 1796575038919,
+      "version": "v1.0 · 12-07"
+    },
+    {
+      "card_count": 74,
+      "download_url": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-a7b03601fa1401eebf52a5b2d412ee5163b8653d09060cf8aeb681467b996b8d/medchem_lab_sprint_dual-9c834fa8d57cc1988336f765bb7772fe0650b99d441ea4d98ee7585c267bfd8f.mdpack",
+      "dual_tree": "dual_tree.json",
+      "fallback_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-a7b03601fa1401eebf52a5b2d412ee5163b8653d09060cf8aeb681467b996b8d/medchem_lab_sprint_dual-9c834fa8d57cc1988336f765bb7772fe0650b99d441ea4d98ee7585c267bfd8f.mdpack",
+      "format": "mdpack",
+      "id": "medchem_lab_sprint_dual",
+      "qr_url": "qr/medchem_lab_sprint_dual-9c834fa8d57cc1988336f765bb7772fe0650b99d441ea4d98ee7585c267bfd8f.png",
+      "sha256": "9c834fa8d57cc1988336f765bb7772fe0650b99d441ea4d98ee7585c267bfd8f",
+      "size_bytes": 417363,
+      "title": "药物化学实验 · 明日冲刺",
+      "updated_at": 1797336133307,
+      "version": "v2.0 · 12-15"
+    }
+  ],
+  "schema_version": 1,
+  "updated_at": "2026-12-19T08:06:23Z"
+}

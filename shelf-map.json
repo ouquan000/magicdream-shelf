@@ -1,9 +1,9 @@
 {
   "files": {
     "catalog.json": {
-      "file": "static/9c28d1a9f4e62047aa8feac933bc993c1b94842475efb814883cc7b0124ecc40.json",
-      "sha256": "9c28d1a9f4e62047aa8feac933bc993c1b94842475efb814883cc7b0124ecc40",
-      "size": 7681
+      "file": "static/d978d7145835f821aea542dc039aad780b0df6adeb676f3a3c619e6b1385a3c1.json",
+      "sha256": "d978d7145835f821aea542dc039aad780b0df6adeb676f3a3c619e6b1385a3c1",
+      "size": 5688
     },
     "downloads/MagicDream-latest-windows-x64.zip": {
       "asset": "MagicDream-v1.5.8-29-windows-x64.zip",
@@ -113,9 +113,9 @@
       "size": 1422
     },
     "index.html": {
-      "file": "static/b8579f8e48cc6e46f2072dfc56f96bdce1cd183535728bdcf8986472487be8cf.html",
-      "sha256": "b8579f8e48cc6e46f2072dfc56f96bdce1cd183535728bdcf8986472487be8cf",
-      "size": 6161
+      "file": "static/2eed9a823218e8c282cf763726308c1826b3d28a2d60614f1be9a3d96dad26f4.html",
+      "sha256": "2eed9a823218e8c282cf763726308c1826b3d28a2d60614f1be9a3d96dad26f4",
+      "size": 4605
     },
     "packs/medchem_lab_sprint_dual-899a6ddd528b70c5835f163148e6295202cb9cefdd36655cbdeab5c75184efe4.mdpack": {
       "asset": "packs--medchem_lab_sprint_dual-899a6ddd528b70c5835f163148e6295202cb9cefdd36655cbdeab5c75184efe4.mdpack",
@@ -670,5 +670,6 @@
       "size": 169926
     }
   },
-  "schema": 1
+  "schema": 1,
+  "updated_at": "2026-12-21T13:21:20Z"
 }

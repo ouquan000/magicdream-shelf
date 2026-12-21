@@ -1,9 +1,9 @@
 {
   "files": {
     "catalog.json": {
-      "file": "static/13fb381948f9e7adbd48a20d54e62892d7660542d53f5925f7f1ac0bf008890e.json",
-      "sha256": "13fb381948f9e7adbd48a20d54e62892d7660542d53f5925f7f1ac0bf008890e",
-      "size": 5759
+      "file": "static/791bb9788077edf140d15fa1333d5d2c240088b60acf7d9334e88d21cf9b0563.json",
+      "sha256": "791bb9788077edf140d15fa1333d5d2c240088b60acf7d9334e88d21cf9b0563",
+      "size": 5787
     },
     "downloads/MagicDream-latest-windows-x64.zip": {
       "asset": "MagicDream-v1.5.8-29-windows-x64.zip",
@@ -12,16 +12,22 @@
       "tag": "shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55"
     },
     "downloads/MagicDream-latest.apk": {
-      "asset": "MagicDream-v1.5.10-31.apk",
-      "sha256": "9c2441d8733016c15bc03c230b8bcf58690662089a45cbe122ef04c659d9c8e5",
+      "asset": "MagicDream-v1.5.11-32.apk",
+      "sha256": "e315e4086f9b26dd2e5f30784ce9a40360c73b4b7325afa301bbaf34de5f62f8",
       "size": 29599088,
-      "tag": "shelf-fc869976083d2a86ffffda64a9a6b997cc3499ddfe241a07c8993ae99ee6511a"
+      "tag": "shelf-718466824b1d31a492e7cb3ddef2531538e901c393f63cbd25fe31a14b4b34aa"
     },
     "downloads/MagicDream-v1.5.10-31.apk": {
       "asset": "MagicDream-v1.5.10-31.apk",
       "sha256": "9c2441d8733016c15bc03c230b8bcf58690662089a45cbe122ef04c659d9c8e5",
       "size": 29599088,
       "tag": "shelf-fc869976083d2a86ffffda64a9a6b997cc3499ddfe241a07c8993ae99ee6511a"
+    },
+    "downloads/MagicDream-v1.5.11-32.apk": {
+      "asset": "MagicDream-v1.5.11-32.apk",
+      "sha256": "e315e4086f9b26dd2e5f30784ce9a40360c73b4b7325afa301bbaf34de5f62f8",
+      "size": 29599088,
+      "tag": "shelf-718466824b1d31a492e7cb3ddef2531538e901c393f63cbd25fe31a14b4b34aa"
     },
     "downloads/MagicDream-v1.5.7-21.apk": {
       "asset": "downloads--MagicDream-v1.5.7-21.apk",
@@ -120,13 +126,13 @@
       "tag": "shelf-a2c412db11f7029b546164eb15a79c7e9ed55fbccf97a903cd8c05e0ccce90e2"
     },
     "downloads/app-version.json": {
-      "file": "static/924a804f934bc58450e70e373508218f46b36fbb67b00c60740a07cfad4eea60.json",
-      "sha256": "924a804f934bc58450e70e373508218f46b36fbb67b00c60740a07cfad4eea60",
-      "size": 1456
+      "file": "static/a7835a1d9aece6a1c0c4328a49b82034bfc3988e2185646b9497bae00585a00e.json",
+      "sha256": "a7835a1d9aece6a1c0c4328a49b82034bfc3988e2185646b9497bae00585a00e",
+      "size": 1484
     },
     "index.html": {
-      "file": "static/bc67b0fcfa3ca717ba7e115b5825ac8fa26d09c056eb91bc011456cf85a91a0e.html",
-      "sha256": "bc67b0fcfa3ca717ba7e115b5825ac8fa26d09c056eb91bc011456cf85a91a0e",
+      "file": "static/121efd4c4c1dffdfe4453c78615ddbe14d91738e5180dc1ad6db574f303da8e3.html",
+      "sha256": "121efd4c4c1dffdfe4453c78615ddbe14d91738e5180dc1ad6db574f303da8e3",
       "size": 4608
     },
     "packs/medchem_lab_sprint_dual-899a6ddd528b70c5835f163148e6295202cb9cefdd36655cbdeab5c75184efe4.mdpack": {

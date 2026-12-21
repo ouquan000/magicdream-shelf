@@ -1,0 +1,17 @@
+{
+  "apkUrl": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-718466824b1d31a492e7cb3ddef2531538e901c393f63cbd25fe31a14b4b34aa/MagicDream-v1.5.11-32.apk",
+  "changelog": "拖词填空升级 iOS 级 4 段弹簧物理手感（100ms 轻按蓄力拎起、微滞后阻尼跟随、速度甩入加速度飞进与弹性回弹）；背诵卡问题区白话引用升级正体排版。",
+  "fallback_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-718466824b1d31a492e7cb3ddef2531538e901c393f63cbd25fe31a14b4b34aa/MagicDream-v1.5.11-32.apk",
+  "publishedAt": "2026-12-21T16:01:46Z",
+  "sha256": "e315e4086f9b26dd2e5f30784ce9a40360c73b4b7325afa301bbaf34de5f62f8",
+  "sizeBytes": 29599088,
+  "versionCode": 32,
+  "versionName": "1.5.11",
+  "windows": {
+    "fallback_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29-windows-x64.zip",
+    "latestZipUrl": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29-windows-x64.zip",
+    "sha256": "8f0fc4e19872a219530ed1d42db9eee1677543eea60f7ecd29213cfccfa3e3b4",
+    "sizeBytes": 14148659,
+    "zipUrl": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29-windows-x64.zip"
+  }
+}

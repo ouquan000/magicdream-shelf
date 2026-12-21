@@ -1,0 +1,17 @@
+{
+  "apkUrl": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-a2c412db11f7029b546164eb15a79c7e9ed55fbccf97a903cd8c05e0ccce90e2/MagicDream-v1.5.9-30.apk",
+  "changelog": "典藏书架按生药学、药剂学、药物化学等学科独立分组展示，不再归入「其他资料」。",
+  "fallback_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-a2c412db11f7029b546164eb15a79c7e9ed55fbccf97a903cd8c05e0ccce90e2/MagicDream-v1.5.9-30.apk",
+  "publishedAt": "2026-12-21T13:46:25Z",
+  "sha256": "64de528f7156770f1960d302062e3b8c117bc6632ba61ccf9c1a6af705ce9da6",
+  "sizeBytes": 29533552,
+  "versionCode": 30,
+  "versionName": "1.5.9",
+  "windows": {
+    "fallback_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29-windows-x64.zip",
+    "latestZipUrl": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29-windows-x64.zip",
+    "sha256": "8f0fc4e19872a219530ed1d42db9eee1677543eea60f7ecd29213cfccfa3e3b4",
+    "sizeBytes": 14148659,
+    "zipUrl": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29-windows-x64.zip"
+  }
+}

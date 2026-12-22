@@ -1,9 +1,9 @@
 {
   "files": {
     "catalog.json": {
-      "file": "static/ebcb6085493e69d8c7b8de25e36d2bae169a4cbf68ec517913ed2fd357b644aa.json",
-      "sha256": "ebcb6085493e69d8c7b8de25e36d2bae169a4cbf68ec517913ed2fd357b644aa",
-      "size": 5787
+      "file": "static/7a762b3602efad5a7c02fc535df79072d7de2502b7cdc69fd215ae1c8517a808.json",
+      "sha256": "7a762b3602efad5a7c02fc535df79072d7de2502b7cdc69fd215ae1c8517a808",
+      "size": 5725
     },
     "downloads/MagicDream-latest-windows-x64.zip": {
       "asset": "MagicDream-v1.5.8-29-windows-x64.zip",
@@ -12,10 +12,10 @@
       "tag": "shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55"
     },
     "downloads/MagicDream-latest.apk": {
-      "asset": "MagicDream-v1.5.11-32.apk",
+      "asset": "MagicDream-v1.5.9-30.apk",
       "sha256": "e315e4086f9b26dd2e5f30784ce9a40360c73b4b7325afa301bbaf34de5f62f8",
       "size": 29599088,
-      "tag": "shelf-718466824b1d31a492e7cb3ddef2531538e901c393f63cbd25fe31a14b4b34aa"
+      "tag": "shelf-e315e4086f9b26dd2e5f30784ce9a40360c73b4b7325afa301bbaf34de5f62f8"
     },
     "downloads/MagicDream-v1.5.10-31.apk": {
       "asset": "MagicDream-v1.5.10-31.apk",
@@ -121,19 +121,19 @@
     },
     "downloads/MagicDream-v1.5.9-30.apk": {
       "asset": "MagicDream-v1.5.9-30.apk",
-      "sha256": "64de528f7156770f1960d302062e3b8c117bc6632ba61ccf9c1a6af705ce9da6",
-      "size": 29533552,
-      "tag": "shelf-a2c412db11f7029b546164eb15a79c7e9ed55fbccf97a903cd8c05e0ccce90e2"
+      "sha256": "e315e4086f9b26dd2e5f30784ce9a40360c73b4b7325afa301bbaf34de5f62f8",
+      "size": 29599088,
+      "tag": "shelf-e315e4086f9b26dd2e5f30784ce9a40360c73b4b7325afa301bbaf34de5f62f8"
     },
     "downloads/app-version.json": {
-      "file": "static/a7835a1d9aece6a1c0c4328a49b82034bfc3988e2185646b9497bae00585a00e.json",
-      "sha256": "a7835a1d9aece6a1c0c4328a49b82034bfc3988e2185646b9497bae00585a00e",
-      "size": 1484
+      "file": "static/50e25cbc85909ad971c9b0f96c8459d46def34d47db734007b64a1f10c397c68.json",
+      "sha256": "50e25cbc85909ad971c9b0f96c8459d46def34d47db734007b64a1f10c397c68",
+      "size": 1422
     },
     "index.html": {
-      "file": "static/8ca9d53ed432bcddb7e7d19d304817b7d40690887257d9b5f560d37098f00c6b.html",
-      "sha256": "8ca9d53ed432bcddb7e7d19d304817b7d40690887257d9b5f560d37098f00c6b",
-      "size": 4608
+      "file": "static/f365efe211d236c17b0b1690871bd81c3f95cb0ecb50ae7b363acf4552c447f6.html",
+      "sha256": "f365efe211d236c17b0b1690871bd81c3f95cb0ecb50ae7b363acf4552c447f6",
+      "size": 4605
     },
     "packs/medchem_lab_sprint_dual-899a6ddd528b70c5835f163148e6295202cb9cefdd36655cbdeab5c75184efe4.mdpack": {
       "asset": "packs--medchem_lab_sprint_dual-899a6ddd528b70c5835f163148e6295202cb9cefdd36655cbdeab5c75184efe4.mdpack",
@@ -711,5 +711,5 @@
     }
   },
   "schema": 1,
-  "updated_at": "2026-12-21T13:21:20Z"
+  "updated_at": "2026-12-22T02:27:00Z"
 }

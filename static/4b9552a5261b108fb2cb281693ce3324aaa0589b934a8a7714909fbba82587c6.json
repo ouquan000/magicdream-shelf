@@ -1,0 +1,17 @@
+{
+  "apkUrl": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-a62d203e562b64321ff31347550abdf2df15220e51a9fee18b46f7ff1f3ae51d/MagicDream-v1.5.12-33.apk",
+  "changelog": "卡片右上角新增定位编号胶囊（等宽数字、明暗克制呈现），轻点即可一键复制编号并柔切提示「✓ 已复制」（独立拦截手势不穿透翻面），全面覆盖翻卡正反面、速背卡、客观题与拖词填空卡。",
+  "fallback_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-a62d203e562b64321ff31347550abdf2df15220e51a9fee18b46f7ff1f3ae51d/MagicDream-v1.5.12-33.apk",
+  "publishedAt": "2026-12-22T08:59:57Z",
+  "sha256": "0b456baeeb79e81edeff07a17a8bdf719ee7aa4a7ff76ed25c66e52032cd1130",
+  "sizeBytes": 29599088,
+  "versionCode": 33,
+  "versionName": "1.5.12",
+  "windows": {
+    "fallback_url": "https://github.com/ouquan000/magicdream-shelf/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29-windows-x64.zip",
+    "latestZipUrl": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29-windows-x64.zip",
+    "sha256": "8f0fc4e19872a219530ed1d42db9eee1677543eea60f7ecd29213cfccfa3e3b4",
+    "sizeBytes": 14148659,
+    "zipUrl": "https://cnb.cool/ouquan000/magicdream-shelf/-/releases/download/shelf-5afdb7a34be6834f23cbb45cbee4848f679c49d878fca0fde5e159ccc47b5f55/MagicDream-v1.5.8-29-windows-x64.zip"
+  }
+}

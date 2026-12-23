@@ -1,8 +1,8 @@
 {
   "files": {
     "catalog.json": {
-      "file": "static/62c77415df56827753b50cd65915cfe5489db6f6213ef536096f640ce5186b3f.json",
-      "sha256": "62c77415df56827753b50cd65915cfe5489db6f6213ef536096f640ce5186b3f",
+      "file": "static/557d0942cd6067f1d41d61c46590bb1f4a08543f49187440125d51452ee04ca8.json",
+      "sha256": "557d0942cd6067f1d41d61c46590bb1f4a08543f49187440125d51452ee04ca8",
       "size": 5862
     },
     "downloads/MagicDream-latest-windows-x64.zip": {
@@ -143,8 +143,8 @@
       "size": 1559
     },
     "index.html": {
-      "file": "static/e1e29542bc6a34e2207a7053ad52b9adf645c351389d5ce6bbc6b1d091bba6fb.html",
-      "sha256": "e1e29542bc6a34e2207a7053ad52b9adf645c351389d5ce6bbc6b1d091bba6fb",
+      "file": "static/5661dbbb4999cd5e4f61727dfcde8fe6666909616c453d6422d375880d002b7d.html",
+      "sha256": "5661dbbb4999cd5e4f61727dfcde8fe6666909616c453d6422d375880d002b7d",
       "size": 4608
     },
     "packs/medchem_lab_sprint_dual-899a6ddd528b70c5835f163148e6295202cb9cefdd36655cbdeab5c75184efe4.mdpack": {
@@ -537,6 +537,12 @@
       "size": 5951820,
       "tag": "shelf-91f3703f2a9972a1fb275c755c991c1135cd2e7042f89c0754620171b9fcdf6a"
     },
+    "packs/pharmacognosy_dual-f49d9f662cee3bfe42261502cc3805d9fdc968396a9437ae29374b16a667b8f0.mdpack": {
+      "asset": "pharmacognosy_dual-f49d9f662cee3bfe42261502cc3805d9fdc968396a9437ae29374b16a667b8f0.mdpack",
+      "sha256": "f49d9f662cee3bfe42261502cc3805d9fdc968396a9437ae29374b16a667b8f0",
+      "size": 5994302,
+      "tag": "shelf-d2d0c4f9a5cc5b6e43a77d54d65da1a47e3b3789da7fa520974979b3c3fdbe54"
+    },
     "packs/xigai_quiz.mdpack": {
       "asset": "packs--xigai_quiz.mdpack",
       "sha256": "6f703f04882ee97187e565bc2366029530532bd9108e77f44e739c1dfaa4e2b4",
@@ -760,6 +766,11 @@
       "file": "static/e6603853d51ef9ceaab29b6c56a0acc9a7cea154c201e6d73bb0063d0fb5d34d.png",
       "sha256": "e6603853d51ef9ceaab29b6c56a0acc9a7cea154c201e6d73bb0063d0fb5d34d",
       "size": 1653
+    },
+    "qr/pharmacognosy_dual-f49d9f662cee3bfe42261502cc3805d9fdc968396a9437ae29374b16a667b8f0.png": {
+      "file": "static/14338cb111f4edacf630230eb557c21d93487a808c5b2f65aae6379531fcc8d1.png",
+      "sha256": "14338cb111f4edacf630230eb557c21d93487a808c5b2f65aae6379531fcc8d1",
+      "size": 1596
     },
     "qr/xigai_quiz.png": {
       "file": "static/a26b5887cf22198576875ea3ace5e75e80009cd8ec154e573ed1bd351ed834b0.png",

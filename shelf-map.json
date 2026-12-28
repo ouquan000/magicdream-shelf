@@ -1,9 +1,9 @@
 {
   "files": {
     "catalog.json": {
-      "file": "static/aad147fa294068686671d8a3b5a9b7cbf47e3b90487c0247c7af307be6eeeb9c.json",
-      "sha256": "aad147fa294068686671d8a3b5a9b7cbf47e3b90487c0247c7af307be6eeeb9c",
-      "size": 5473
+      "file": "static/b36fff0bbad5dd05e1b1ebb538fcc90f42c3f2bc02d6e1dc505caabc6b438b10.json",
+      "sha256": "b36fff0bbad5dd05e1b1ebb538fcc90f42c3f2bc02d6e1dc505caabc6b438b10",
+      "size": 5510
     },
     "downloads/MagicDream-latest-windows-x64.zip": {
       "asset": "MagicDream-v1.5.8-29-windows-x64.zip",
@@ -143,8 +143,8 @@
       "size": 1559
     },
     "index.html": {
-      "file": "static/6d4d5d08e940c8e02421d30679a523be6e62f6231975ff371a046b46fa968a22.html",
-      "sha256": "6d4d5d08e940c8e02421d30679a523be6e62f6231975ff371a046b46fa968a22",
+      "file": "static/1456029eb6ec25ac7720e6af81329dff727c20078bfeb05649891ae9b7fba23d.html",
+      "sha256": "1456029eb6ec25ac7720e6af81329dff727c20078bfeb05649891ae9b7fba23d",
       "size": 4564
     },
     "packs/medicinal_chemistry_dual-0f5f54e592459e3388c5a53d665652e9d242a539f329c2d21023843587ef6abd.mdpack": {
@@ -537,6 +537,12 @@
       "size": 5599954,
       "tag": "shelf-cdc1e62cd685798d41503ed79beba893096103ae43506cc659edc660df77ccef"
     },
+    "packs/pharmacology_dual-f8a7c7d8b64492bbb80e1a1a3740452cea766c88ab234fcf6270c228b7428f4b.mdpack": {
+      "asset": "pharmacology_dual-f8a7c7d8b64492bbb80e1a1a3740452cea766c88ab234fcf6270c228b7428f4b.mdpack",
+      "sha256": "f8a7c7d8b64492bbb80e1a1a3740452cea766c88ab234fcf6270c228b7428f4b",
+      "size": 5999646,
+      "tag": "shelf-2e33a4d188e8b44b5437b963210f933c803e64495169c2cc84d166a9f57026b4"
+    },
     "packs/xigai_quiz.mdpack": {
       "asset": "packs--xigai_quiz.mdpack",
       "sha256": "6f703f04882ee97187e565bc2366029530532bd9108e77f44e739c1dfaa4e2b4",
@@ -765,6 +771,11 @@
       "file": "static/8d32a5cc9215a7cc9415aa9c48611aca6268326026e9cf0084a401321d701770.png",
       "sha256": "8d32a5cc9215a7cc9415aa9c48611aca6268326026e9cf0084a401321d701770",
       "size": 1575
+    },
+    "qr/pharmacology_dual-f8a7c7d8b64492bbb80e1a1a3740452cea766c88ab234fcf6270c228b7428f4b.png": {
+      "file": "static/e66e08b5301d1babe0b2a96e86eff47f21f2df119881d970195b4de29751a6f3.png",
+      "sha256": "e66e08b5301d1babe0b2a96e86eff47f21f2df119881d970195b4de29751a6f3",
+      "size": 1566
     },
     "qr/xigai_quiz.png": {
       "file": "static/a26b5887cf22198576875ea3ace5e75e80009cd8ec154e573ed1bd351ed834b0.png",
